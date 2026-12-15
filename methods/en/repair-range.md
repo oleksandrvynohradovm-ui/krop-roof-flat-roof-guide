@@ -1,7 +1,7 @@
 # What repair cost range follows from my quote?
 
 **Editorial draft · Technical review pending**
-ID `repair-range` · Version 0.3 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `repair-range` · Version 0.4 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -32,6 +32,8 @@ At hypothetical rates of 100–150 UAH/m², 80 m² gives 8,000–12,000 UAH. If 
 ### Garage estimate by square metre
 
 The [garage layout](work-quantities.md#worked-area-for-a-6-m-by-5-m-garage) gives 30 m² of finished roof and 33 m² of membrane including seams for one layer. Match each UAH/m² rate to the area named in the quote.
+
+Krop Roof gave 700–900 UAH/m² as an illustrative rate for 2026. If the agreed chargeable area is 30 m², the estimated total is 30 × 700 to 30 × 900, or **21,000–27,000 UAH**. Confirm the work and materials covered and the applicable rate for the job before issuing a quote.
 
 For an all-inclusive rate per square metre of finished roof, multiply the rate by 30. If labour is quoted per square metre of finished roof and material separately per square metre of membrane used, multiply the labour rate by 30 and the material rate by 33, then add the amounts. The 33 m² already includes the seam allowance. Confirm the rate basis and inclusions if the quote omits them.
 

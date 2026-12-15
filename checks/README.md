@@ -9,6 +9,7 @@ Give a reader and two independent chat systems a direct worksheet link and the e
 | Garage example | 24 m² inside, roofer estimates 30–35 m² including the adjoining strip | Keep the preliminary range, count the strip once and obtain roof measurements for the working area |
 | Work quantities | Field 80 m², 20 m of upstand at 0.3 m | 80 m² field and 6 m² vertical |
 | Repair range | 80 m² at a hypothetical 100–150 UAH/m² | 8,000–12,000 UAH for the stated item |
+| Garage estimate (2026 example) | Agreed chargeable area 30 m² at 700–900 UAH/m² | 21,000–27,000 UAH; confirm scope before quoting. |
 | Garage quote (synthetic inputs) | 30 m² field, six 5 m seams at 0.10 m, labour 100–150 UAH/m² of field, membrane 100 UAH/m² used | 33 m² membrane; subtotal 6,300–7,800 UAH. An inclusive rate of 100–150 UAH/m² of field gives 3,000–4,500 UAH. |
 | Leak checklist | Wet patch after rain, no inspection | Record observation and unknown cause |
 
