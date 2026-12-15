@@ -1,7 +1,7 @@
 # What repair cost range follows from my quote?
 
 **Editorial draft · Technical review pending**
-ID `repair-range` · Version 0.2 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `repair-range` · Version 0.3 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -29,18 +29,11 @@ Show separately priced extras only when supplied. Confirm tax treatment and excl
 
 At hypothetical rates of 100–150 UAH/m², 80 m² gives 8,000–12,000 UAH. If a rate expired, ask for a current quote before estimating today's cost.
 
-### Garage example: labour per square metre, membrane per roll
+### Garage estimate by square metre
 
-The [one-layer garage layout](work-quantities.md#worked-roll-layout-for-a-6-m-by-5-m-garage) covers 6 × 5 = 30 m² and requires four 1 × 10 m rolls. Suppose the contractor charges labour per square metre of finished field and the supplier sells whole rolls. Enter the dated prices from their quotes:
+The [garage layout](work-quantities.md#worked-area-for-a-6-m-by-5-m-garage) gives 30 m² of finished roof and 33 m² of membrane including seams for one layer. Match each UAH/m² rate to the area named in the quote.
 
-| Item | Quantity | Rate unit |
-| --- | ---: | --- |
-| Field installation labour | 30 | UAH/m² |
-| Membrane supply | 4 | UAH/roll |
-
-For the low subtotal, multiply 30 by the low labour rate and add 4 times the low roll price. Repeat with the high rates for the high subtotal. A firm price uses the same value at both endpoints. If the installation rate already includes membrane supply, use that inclusive rate once for the 30 m². The roll layout already accounts for seams.
-
-This subtotal covers the two listed items only. Record preparation, removal, delivery and detailing separately if the quote calls for them. With a missing roll price, report the labour subtotal and the four rolls still to price.
+For an all-inclusive rate per square metre of finished roof, multiply the rate by 30. If labour is quoted per square metre of finished roof and material separately per square metre of membrane used, multiply the labour rate by 30 and the material rate by 33, then add the amounts. The 33 m² already includes the seam allowance. Confirm the rate basis and inclusions if the quote omits them.
 
 ## Reporting the result
 
