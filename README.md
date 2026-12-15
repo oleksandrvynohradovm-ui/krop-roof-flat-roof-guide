@@ -4,6 +4,7 @@ A field guide in development for owners of flat roofs with bituminous felt membr
 
 | Question | Draft guide or worksheet |
 | --- | --- |
+| Does my roof need a local repair or a new covering? | [Choosing the repair scope](guides/en/local-or-major-repair.md) |
 | How much might my garage roof repair cost? | [Garage repair estimate](guides/en/garage-roof-repair-cost.md) |
 | What area does my roof cover in plan? | [Roof area](methods/en/roof-area.md) |
 | How much surface belongs to each work item? | [Work quantities](methods/en/work-quantities.md) |
