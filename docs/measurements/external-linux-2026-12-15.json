@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T19:16:09.049Z",
+  "checked": "2026-12-15T19:17:16.351Z",
   "results": [
     {
       "url": "https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf",
@@ -57,11 +57,52 @@
       "ok": true
     },
     {
-      "url": "https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf#page=94",
-      "ok": false,
-      "error": "fetch failed",
-      "cause": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-      "fallbackError": "Command failed: curl --head --location --silent --show-error --max-time 15 --output /dev/null --write-out %{http_code} https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf#page=94\ncurl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n"
+      "url": "https://krop-roof.com/?utm_source=github&utm_medium=referral&utm_campaign=flat_roof_guide",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/?utm_source=github&utm_medium=referral&utm_campaign=flat_roof_guide",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/",
+      "ok": true
+    },
+    {
+      "url": "https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories",
+      "status": 200,
+      "finalUrl": "https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories",
+      "ok": true
+    },
+    {
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "status": 200,
+      "finalUrl": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "ok": true
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/bots",
+      "status": 200,
+      "finalUrl": "https://developers.openai.com/api/docs/bots",
+      "ok": true
+    },
+    {
+      "url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "status": 200,
+      "finalUrl": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "ok": true
+    },
+    {
+      "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "status": 200,
+      "finalUrl": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "ok": true
+    },
+    {
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+      "status": 200,
+      "finalUrl": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+      "ok": true
     }
   ]
 }

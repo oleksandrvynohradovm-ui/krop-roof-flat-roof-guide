@@ -37,4 +37,4 @@ Synthetic calculations are labelled examples. Product-specific figures cite the 
 
 [Browse all documents](CATALOG.md) · [Machine-readable catalogue](catalog.json) · [Method routing](methods/README.md) · [Data dictionary](DATA_DICTIONARY.md) · [Maintenance commands](docs/maintenance.md).
 
-The catalogue records language alternatives, versions, review status, source IDs, content hashes and direct/raw URLs. Automated checks validate links, source references and translation revisions. [Search audit](docs/discovery-audit.md) · [Visibility measurement](docs/visibility.md) · [Control examples](checks/README.md).
+The catalogue records language alternatives, versions, review status, source IDs, content hashes and direct/raw URLs. Automated checks validate links, source references and translation revisions. [Search audit](docs/discovery-audit.md) · [Implementation results](docs/optimization-results.md) · [Visibility measurement](docs/visibility.md) · [Control examples](checks/README.md).
