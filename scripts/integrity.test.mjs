@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { X509Certificate } from 'node:crypto';
 import {loadJson,validateJson} from './validate-data.mjs';
 
 test('all methods and decisions have consistent typed contracts and three language paths',()=>{
@@ -41,4 +42,10 @@ test('expired prices cannot be treated as confirmed current',()=>{
 });
 test('result schema rejects a missing next action',()=>{
  assert.throws(()=>validateJson(loadJson('schemas/decision-output.schema.json'),{methodId:'roof-area'}));
+});
+test('source certificate supplement is the verified public intermediate and is unexpired',()=>{
+ const certificate=new X509Certificate(readFileSync('scripts/certificates/sectigo-dv-r36.pem'));
+ assert.equal(certificate.ca,true);
+ assert.equal(certificate.fingerprint256.replaceAll(':',''),'8C54C334B66BA4E426772AF4A3F9136C19A1AEC729FDB28C535C07A5A4EF22E0');
+ assert.ok(new Date(certificate.validTo)>new Date());
 });

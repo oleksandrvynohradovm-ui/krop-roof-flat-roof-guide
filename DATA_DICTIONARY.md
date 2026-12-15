@@ -8,6 +8,10 @@ Each entry in [relationships.yaml](data/relationships.yaml) has a unique questio
 
 ## Content records
 
+Catalogue schema version 2 also includes methodContracts from data/method-contracts.json. These declare language-specific intents and paths, typed input descriptors, unknown handling, review state, source references and the common decision-result schema. Input descriptors provide types and units; cross-field validity and evidence gates are defined in the method text. workflows and decisions are additional document kinds.
+
+The data/support-content.json and data/workflows.json records are the editorial source of generated lifecycle documents. The field-data schema validates observed datasets, while templates have an explicit template state. Benchmarks contain authored expected outcomes. External AI answer logs and local arithmetic results are separate evidence types.
+
 The generated [catalogue](catalog.json) joins data/documents.json and data/sources.json. Each record has an ID, language, version, summary, cluster, source IDs, example IDs and publication status. Language code uk denotes Ukrainian. The alternatives map provides the available editions, and related lists document IDs linked from the visible content. SHA-256 records identify the exact indexed text. Translation sourceHash values identify the English revision that was reviewed. See [maintenance](docs/maintenance.md) for regeneration and checks.
 
 Methods carry their ID, version, authorship, revision date and review status. Approval requires the named technical reviewer and date. Guide paths identify the homeowner explanations. Case records state the location at city or district level, reported problem, findings, work and documented outcome. Missing area, cost or follow-up stays explicitly unknown.

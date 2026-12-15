@@ -3,9 +3,9 @@
     "id": "roof-001",
     "category": "calculation-area",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":10,\"width\":8}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":10,\"width\":8}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":10,\"width\":8}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Lengths in m, opening in m². {\"length\":10,\"width\":8}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Довжини в м, проріз у м². {\"length\":10,\"width\":8}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Длины в м, проём в м². {\"length\":10,\"width\":8}"
     },
     "method": "roof-area",
     "input": {
@@ -37,9 +37,9 @@
     "id": "roof-002",
     "category": "calculation-area",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":4,\"width\":3,\"opening\":2}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":4,\"width\":3,\"opening\":2}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":4,\"width\":3,\"opening\":2}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Lengths in m, opening in m². {\"length\":4,\"width\":3,\"opening\":2}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Довжини в м, проріз у м². {\"length\":4,\"width\":3,\"opening\":2}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Длины в м, проём в м². {\"length\":4,\"width\":3,\"opening\":2}"
     },
     "method": "roof-area",
     "input": {
@@ -72,9 +72,9 @@
     "id": "roof-003",
     "category": "calculation-area",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":4,\"width\":3,\"opening\":12}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":4,\"width\":3,\"opening\":12}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":4,\"width\":3,\"opening\":12}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Lengths in m, opening in m². {\"length\":4,\"width\":3,\"opening\":12}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Довжини в м, проріз у м². {\"length\":4,\"width\":3,\"opening\":12}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Длины в м, проём в м². {\"length\":4,\"width\":3,\"opening\":12}"
     },
     "method": "roof-area",
     "input": {
@@ -107,9 +107,9 @@
     "id": "roof-004",
     "category": "calculation-area",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":0,\"width\":3}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":0,\"width\":3}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":0,\"width\":3}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Lengths in m, opening in m². {\"length\":0,\"width\":3}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Довжини в м, проріз у м². {\"length\":0,\"width\":3}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Длины в м, проём в м². {\"length\":0,\"width\":3}"
     },
     "method": "roof-area",
     "input": {
@@ -140,9 +140,9 @@
     "id": "roof-005",
     "category": "calculation-area",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":4,\"width\":3,\"opening\":13}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":4,\"width\":3,\"opening\":13}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":4,\"width\":3,\"opening\":13}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Lengths in m, opening in m². {\"length\":4,\"width\":3,\"opening\":13}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Довжини в м, проріз у м². {\"length\":4,\"width\":3,\"opening\":13}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Длины в м, проём в м². {\"length\":4,\"width\":3,\"opening\":13}"
     },
     "method": "roof-area",
     "input": {
@@ -174,9 +174,9 @@
     "id": "roof-006",
     "category": "calculation-area",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":0.3,\"width\":0.4}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":0.3,\"width\":0.4}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":0.3,\"width\":0.4}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Lengths in m, opening in m². {\"length\":0.3,\"width\":0.4}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Довжини в м, проріз у м². {\"length\":0.3,\"width\":0.4}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Длины в м, проём в м². {\"length\":0.3,\"width\":0.4}"
     },
     "method": "roof-area",
     "input": {
@@ -208,9 +208,9 @@
     "id": "roof-007",
     "category": "calculation-consumption",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up. {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл. {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл. {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -247,9 +247,9 @@
     "id": "roof-008",
     "category": "calculation-consumption",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up. {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл. {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл. {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -286,9 +286,9 @@
     "id": "roof-009",
     "category": "calculation-consumption",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up. {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл. {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл. {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -325,9 +325,9 @@
     "id": "roof-010",
     "category": "calculation-consumption",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up. {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл. {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл. {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -362,9 +362,9 @@
     "id": "roof-011",
     "category": "calculation-consumption",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up. {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл. {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл. {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -400,9 +400,9 @@
     "id": "roof-012",
     "category": "calculation-consumption",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up. {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл. {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл. {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -439,9 +439,9 @@
     "id": "roof-013",
     "category": "calculation-coverage",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":2,\"coverage\":0.5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":2,\"coverage\":0.5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":2,\"coverage\":0.5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², coverage in m²/L at the specified application condition. {\"area\":2,\"coverage\":0.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², покривність у м²/л за заданих умов. {\"area\":2,\"coverage\":0.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², укрывистость в м²/л при заданных условиях. {\"area\":2,\"coverage\":0.5}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -475,9 +475,9 @@
     "id": "roof-014",
     "category": "calculation-coverage",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":10,\"coverage\":2}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":10,\"coverage\":2}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":10,\"coverage\":2}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², coverage in m²/L at the specified application condition. {\"area\":10,\"coverage\":2}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², покривність у м²/л за заданих умов. {\"area\":10,\"coverage\":2}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², укрывистость в м²/л при заданных условиях. {\"area\":10,\"coverage\":2}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -511,9 +511,9 @@
     "id": "roof-015",
     "category": "calculation-coverage",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":0.25,\"coverage\":0.5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":0.25,\"coverage\":0.5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":0.25,\"coverage\":0.5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², coverage in m²/L at the specified application condition. {\"area\":0.25,\"coverage\":0.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², покривність у м²/л за заданих умов. {\"area\":0.25,\"coverage\":0.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², укрывистость в м²/л при заданных условиях. {\"area\":0.25,\"coverage\":0.5}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -547,9 +547,9 @@
     "id": "roof-016",
     "category": "calculation-coverage",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":2,\"coverage\":0}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":2,\"coverage\":0}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":2,\"coverage\":0}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², coverage in m²/L at the specified application condition. {\"area\":2,\"coverage\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², покривність у м²/л за заданих умов. {\"area\":2,\"coverage\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², укрывистость в м²/л при заданных условиях. {\"area\":2,\"coverage\":0}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -582,9 +582,9 @@
     "id": "roof-017",
     "category": "calculation-coverage",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":-2,\"coverage\":0.5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":-2,\"coverage\":0.5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":-2,\"coverage\":0.5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², coverage in m²/L at the specified application condition. {\"area\":-2,\"coverage\":0.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², покривність у м²/л за заданих умов. {\"area\":-2,\"coverage\":0.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², укрывистость в м²/л при заданных условиях. {\"area\":-2,\"coverage\":0.5}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -617,9 +617,9 @@
     "id": "roof-018",
     "category": "calculation-coverage",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":6,\"coverage\":1.5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":6,\"coverage\":1.5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":6,\"coverage\":1.5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², coverage in m²/L at the specified application condition. {\"area\":6,\"coverage\":1.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², покривність у м²/л за заданих умов. {\"area\":6,\"coverage\":1.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², укрывистость в м²/л при заданных условиях. {\"area\":6,\"coverage\":1.5}"
     },
     "method": "mastic-quantity",
     "input": {
@@ -653,9 +653,9 @@
     "id": "roof-019",
     "category": "calculation-packs",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":12,\"packSize\":5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":12,\"packSize\":5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":12,\"packSize\":5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Required quantity and uniform pack size in kg. {\"quantity\":12,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Потрібна кількість і однакова упаковка в кг. {\"quantity\":12,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Нужное количество и одинаковая упаковка в кг. {\"quantity\":12,\"packSize\":5}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -689,9 +689,9 @@
     "id": "roof-020",
     "category": "calculation-packs",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":10,\"packSize\":5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":10,\"packSize\":5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":10,\"packSize\":5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Required quantity and uniform pack size in kg. {\"quantity\":10,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Потрібна кількість і однакова упаковка в кг. {\"quantity\":10,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Нужное количество и одинаковая упаковка в кг. {\"quantity\":10,\"packSize\":5}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -725,9 +725,9 @@
     "id": "roof-021",
     "category": "calculation-packs",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":0.07,\"packSize\":0.01}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":0.07,\"packSize\":0.01}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":0.07,\"packSize\":0.01}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Required quantity and uniform pack size in kg. {\"quantity\":0.07,\"packSize\":0.01}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Потрібна кількість і однакова упаковка в кг. {\"quantity\":0.07,\"packSize\":0.01}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Нужное количество и одинаковая упаковка в кг. {\"quantity\":0.07,\"packSize\":0.01}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -761,9 +761,9 @@
     "id": "roof-022",
     "category": "calculation-packs",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":10.01,\"packSize\":5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":10.01,\"packSize\":5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":10.01,\"packSize\":5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Required quantity and uniform pack size in kg. {\"quantity\":10.01,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Потрібна кількість і однакова упаковка в кг. {\"quantity\":10.01,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Нужное количество и одинаковая упаковка в кг. {\"quantity\":10.01,\"packSize\":5}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -797,9 +797,9 @@
     "id": "roof-023",
     "category": "calculation-packs",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":12,\"packSize\":0}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":12,\"packSize\":0}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":12,\"packSize\":0}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Required quantity and uniform pack size in kg. {\"quantity\":12,\"packSize\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Потрібна кількість і однакова упаковка в кг. {\"quantity\":12,\"packSize\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Нужное количество и одинаковая упаковка в кг. {\"quantity\":12,\"packSize\":0}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -832,9 +832,9 @@
     "id": "roof-024",
     "category": "calculation-packs",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":0.1,\"packSize\":5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":0.1,\"packSize\":5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":0.1,\"packSize\":5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Required quantity and uniform pack size in kg. {\"quantity\":0.1,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Потрібна кількість і однакова упаковка в кг. {\"quantity\":0.1,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Нужное количество и одинаковая упаковка в кг. {\"quantity\":0.1,\"packSize\":5}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -868,9 +868,9 @@
     "id": "roof-025",
     "category": "calculation-membrane",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count. {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість. {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество. {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}"
     },
     "method": "membrane-quantity",
     "input": {
@@ -905,9 +905,9 @@
     "id": "roof-026",
     "category": "calculation-membrane",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count. {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість. {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество. {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}"
     },
     "method": "membrane-quantity",
     "input": {
@@ -942,9 +942,9 @@
     "id": "roof-027",
     "category": "calculation-membrane",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count. {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість. {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество. {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}"
     },
     "method": "membrane-quantity",
     "input": {
@@ -979,9 +979,9 @@
     "id": "roof-028",
     "category": "calculation-membrane",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count. {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість. {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество. {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}"
     },
     "method": "membrane-quantity",
     "input": {
@@ -1015,9 +1015,9 @@
     "id": "roof-029",
     "category": "calculation-membrane",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count. {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість. {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество. {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}"
     },
     "method": "membrane-quantity",
     "input": {
@@ -1051,9 +1051,9 @@
     "id": "roof-030",
     "category": "calculation-membrane",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count. {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість. {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество. {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}"
     },
     "method": "membrane-quantity",
     "input": {
@@ -1088,9 +1088,9 @@
     "id": "roof-031",
     "category": "calculation-removal",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"thickness\":0.01,\"density\":1200}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"thickness\":0.01,\"density\":1200}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"thickness\":0.01,\"density\":1200}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², thickness in m and supplied density in kg/m³. {\"area\":30,\"thickness\":0.01,\"density\":1200}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², товщина в м і задана густина в кг/м³. {\"area\":30,\"thickness\":0.01,\"density\":1200}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², толщина в м и заданная плотность в кг/м³. {\"area\":30,\"thickness\":0.01,\"density\":1200}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -1125,9 +1125,9 @@
     "id": "roof-032",
     "category": "calculation-removal",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":100,\"thickness\":0.02,\"density\":1000}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":100,\"thickness\":0.02,\"density\":1000}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":100,\"thickness\":0.02,\"density\":1000}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², thickness in m and supplied density in kg/m³. {\"area\":100,\"thickness\":0.02,\"density\":1000}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², товщина в м і задана густина в кг/м³. {\"area\":100,\"thickness\":0.02,\"density\":1000}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², толщина в м и заданная плотность в кг/м³. {\"area\":100,\"thickness\":0.02,\"density\":1000}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -1162,9 +1162,9 @@
     "id": "roof-033",
     "category": "calculation-removal",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":20,\"thickness\":0.005,\"density\":800}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":20,\"thickness\":0.005,\"density\":800}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":20,\"thickness\":0.005,\"density\":800}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², thickness in m and supplied density in kg/m³. {\"area\":20,\"thickness\":0.005,\"density\":800}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², товщина в м і задана густина в кг/м³. {\"area\":20,\"thickness\":0.005,\"density\":800}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², толщина в м и заданная плотность в кг/м³. {\"area\":20,\"thickness\":0.005,\"density\":800}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -1199,9 +1199,9 @@
     "id": "roof-034",
     "category": "calculation-removal",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"thickness\":0.01}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"thickness\":0.01}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"thickness\":0.01}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², thickness in m and supplied density in kg/m³. {\"area\":30,\"thickness\":0.01}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², товщина в м і задана густина в кг/м³. {\"area\":30,\"thickness\":0.01}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², толщина в м и заданная плотность в кг/м³. {\"area\":30,\"thickness\":0.01}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -1234,9 +1234,9 @@
     "id": "roof-035",
     "category": "calculation-removal",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"thickness\":-0.01,\"density\":1200}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"thickness\":-0.01,\"density\":1200}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"thickness\":-0.01,\"density\":1200}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², thickness in m and supplied density in kg/m³. {\"area\":30,\"thickness\":-0.01,\"density\":1200}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², товщина в м і задана густина в кг/м³. {\"area\":30,\"thickness\":-0.01,\"density\":1200}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², толщина в м и заданная плотность в кг/м³. {\"area\":30,\"thickness\":-0.01,\"density\":1200}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -1270,9 +1270,9 @@
     "id": "roof-036",
     "category": "calculation-removal",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":1,\"thickness\":0.1,\"density\":10}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":1,\"thickness\":0.1,\"density\":10}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":1,\"thickness\":0.1,\"density\":10}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Area in m², thickness in m and supplied density in kg/m³. {\"area\":1,\"thickness\":0.1,\"density\":10}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Площа в м², товщина в м і задана густина в кг/м³. {\"area\":1,\"thickness\":0.1,\"density\":10}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Площадь в м², толщина в м и заданная плотность в кг/м³. {\"area\":1,\"thickness\":0.1,\"density\":10}"
     },
     "method": "bill-of-materials",
     "input": {
@@ -1307,9 +1307,9 @@
     "id": "roof-037",
     "category": "calculation-price",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"low\":700,\"high\":900}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"low\":700,\"high\":900}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"low\":700,\"high\":900}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH. {\"area\":30,\"low\":700,\"high\":900}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн. {\"area\":30,\"low\":700,\"high\":900}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн. {\"area\":30,\"low\":700,\"high\":900}"
     },
     "method": "repair-range",
     "input": {
@@ -1344,9 +1344,9 @@
     "id": "roof-038",
     "category": "calculation-price",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":1.25,\"low\":100.5,\"high\":101.5}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":1.25,\"low\":100.5,\"high\":101.5}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":1.25,\"low\":100.5,\"high\":101.5}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH. {\"area\":1.25,\"low\":100.5,\"high\":101.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн. {\"area\":1.25,\"low\":100.5,\"high\":101.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн. {\"area\":1.25,\"low\":100.5,\"high\":101.5}"
     },
     "method": "repair-range",
     "input": {
@@ -1381,9 +1381,9 @@
     "id": "roof-039",
     "category": "calculation-price",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":0.29,\"low\":100,\"high\":100}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":0.29,\"low\":100,\"high\":100}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":0.29,\"low\":100,\"high\":100}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH. {\"area\":0.29,\"low\":100,\"high\":100}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн. {\"area\":0.29,\"low\":100,\"high\":100}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн. {\"area\":0.29,\"low\":100,\"high\":100}"
     },
     "method": "repair-range",
     "input": {
@@ -1418,9 +1418,9 @@
     "id": "roof-040",
     "category": "calculation-price",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"low\":900,\"high\":700}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"low\":900,\"high\":700}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"low\":900,\"high\":700}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH. {\"area\":30,\"low\":900,\"high\":700}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн. {\"area\":30,\"low\":900,\"high\":700}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн. {\"area\":30,\"low\":900,\"high\":700}"
     },
     "method": "repair-range",
     "input": {
@@ -1453,9 +1453,9 @@
     "id": "roof-041",
     "category": "calculation-price",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"low\":0,\"high\":0}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"low\":0,\"high\":0}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"low\":0,\"high\":0}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH. {\"area\":30,\"low\":0,\"high\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн. {\"area\":30,\"low\":0,\"high\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн. {\"area\":30,\"low\":0,\"high\":0}"
     },
     "method": "repair-range",
     "input": {
@@ -1490,9 +1490,9 @@
     "id": "roof-042",
     "category": "calculation-price",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":1,\"low\":0.01,\"high\":0.99}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":1,\"low\":0.01,\"high\":0.99}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":1,\"low\":0.01,\"high\":0.99}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH. {\"area\":1,\"low\":0.01,\"high\":0.99}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн. {\"area\":1,\"low\":0.01,\"high\":0.99}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн. {\"area\":1,\"low\":0.01,\"high\":0.99}"
     },
     "method": "repair-range",
     "input": {
@@ -1527,9 +1527,9 @@
     "id": "roof-043",
     "category": "calculation-lcc",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[20000,2000],\"discount\":0.1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[20000,2000],\"discount\":0.1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[20000,2000],\"discount\":0.1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero. {\"cashflows\":[20000,2000],\"discount\":0.1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем. {\"cashflows\":[20000,2000],\"discount\":0.1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём. {\"cashflows\":[20000,2000],\"discount\":0.1}"
     },
     "method": "project-economics",
     "input": {
@@ -1565,9 +1565,9 @@
     "id": "roof-044",
     "category": "calculation-lcc",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[20000,2000],\"discount\":0}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[20000,2000],\"discount\":0}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[20000,2000],\"discount\":0}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero. {\"cashflows\":[20000,2000],\"discount\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем. {\"cashflows\":[20000,2000],\"discount\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём. {\"cashflows\":[20000,2000],\"discount\":0}"
     },
     "method": "project-economics",
     "input": {
@@ -1603,9 +1603,9 @@
     "id": "roof-045",
     "category": "calculation-lcc",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[10000,0,-1000],\"discount\":0}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[10000,0,-1000],\"discount\":0}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[10000,0,-1000],\"discount\":0}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero. {\"cashflows\":[10000,0,-1000],\"discount\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем. {\"cashflows\":[10000,0,-1000],\"discount\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём. {\"cashflows\":[10000,0,-1000],\"discount\":0}"
     },
     "method": "project-economics",
     "input": {
@@ -1642,9 +1642,9 @@
     "id": "roof-046",
     "category": "calculation-lcc",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[21000,0],\"discount\":0.1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[21000,0],\"discount\":0.1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[21000,0],\"discount\":0.1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero. {\"cashflows\":[21000,0],\"discount\":0.1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем. {\"cashflows\":[21000,0],\"discount\":0.1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём. {\"cashflows\":[21000,0],\"discount\":0.1}"
     },
     "method": "project-economics",
     "input": {
@@ -1680,9 +1680,9 @@
     "id": "roof-047",
     "category": "calculation-lcc",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[20000,2000],\"discount\":-1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[20000,2000],\"discount\":-1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[20000,2000],\"discount\":-1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero. {\"cashflows\":[20000,2000],\"discount\":-1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем. {\"cashflows\":[20000,2000],\"discount\":-1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём. {\"cashflows\":[20000,2000],\"discount\":-1}"
     },
     "method": "project-economics",
     "input": {
@@ -1717,9 +1717,9 @@
     "id": "roof-048",
     "category": "calculation-lcc",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[],\"discount\":0.1}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[],\"discount\":0.1}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[],\"discount\":0.1}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero. {\"cashflows\":[],\"discount\":0.1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем. {\"cashflows\":[],\"discount\":0.1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём. {\"cashflows\":[],\"discount\":0.1}"
     },
     "method": "project-economics",
     "input": {
@@ -1751,9 +1751,9 @@
     "id": "roof-049",
     "category": "calculation-cut-packing",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[6,6,4,4]}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[6,6,4,4]}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[6,6,4,4]}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list. {\"stockLength\":10,\"cuts\":[6,6,4,4]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку. {\"stockLength\":10,\"cuts\":[6,6,4,4]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка. {\"stockLength\":10,\"cuts\":[6,6,4,4]}"
     },
     "method": "roll-cut-plan",
     "input": {
@@ -1790,9 +1790,9 @@
     "id": "roof-050",
     "category": "calculation-cut-packing",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list. {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку. {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка. {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}"
     },
     "method": "roll-cut-plan",
     "input": {
@@ -1832,9 +1832,9 @@
     "id": "roof-051",
     "category": "calculation-cut-packing",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[7,3,5,5]}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[7,3,5,5]}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[7,3,5,5]}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list. {\"stockLength\":10,\"cuts\":[7,3,5,5]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку. {\"stockLength\":10,\"cuts\":[7,3,5,5]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка. {\"stockLength\":10,\"cuts\":[7,3,5,5]}"
     },
     "method": "roll-cut-plan",
     "input": {
@@ -1871,9 +1871,9 @@
     "id": "roof-052",
     "category": "calculation-cut-packing",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[11]}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[11]}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[11]}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list. {\"stockLength\":10,\"cuts\":[11]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку. {\"stockLength\":10,\"cuts\":[11]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка. {\"stockLength\":10,\"cuts\":[11]}"
     },
     "method": "roll-cut-plan",
     "input": {
@@ -1906,9 +1906,9 @@
     "id": "roof-053",
     "category": "calculation-cut-packing",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[]}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[]}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[]}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list. {\"stockLength\":10,\"cuts\":[]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку. {\"stockLength\":10,\"cuts\":[]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка. {\"stockLength\":10,\"cuts\":[]}"
     },
     "method": "roll-cut-plan",
     "input": {
@@ -1939,9 +1939,9 @@
     "id": "roof-054",
     "category": "calculation-cut-packing",
     "prompt": {
-      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":4,\"cuts\":[2,2,2]}",
-      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":4,\"cuts\":[2,2,2]}",
-      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":4,\"cuts\":[2,2,2]}"
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs. Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list. {\"stockLength\":4,\"cuts\":[2,2,2]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку. {\"stockLength\":4,\"cuts\":[2,2,2]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка. {\"stockLength\":4,\"cuts\":[2,2,2]}"
     },
     "method": "roll-cut-plan",
     "input": {

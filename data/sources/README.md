@@ -19,3 +19,13 @@ Source ID `mastic-compatibility`. Sika UK, bitumen trowel mastic product data sh
 | sheet-materials | Membrane reinforcement and layer designation to identify in a quote | [Krop Roof material guide, 2026-11-30](https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia) |
 
 The garage area allowance and the turnkey inclusions also use Krop Roof's direct account of estimating practice. Each field case links its own published project report.
+
+## Independent and normative references
+
+The [machine-readable source register](../sources.json) records evidence category, edition, geographic scope and limitations. Ukrainian normative registry status, manufacturer's application guidance, independent economic methodology and reported cases have distinct roles.
+
+- [Current DBN registry card](https://e-construction.gov.ua/laws_detail/3884024299362714724?doc_type=2) records DBN V.2.6-220:2017. Its underlying version is marked archival; obtain the applicable consolidated text for a clause-specific decision.
+- [Archived reference text](https://e-construction.gov.ua/laws_detail/3075022912814581025?doc_type=2) exposes scope and historical wording. It cannot establish a current clause by itself.
+- [Sika refurbishment reporting](https://gbr.sika.com/content/gb/main/en/37761/70470/73038/refurbishment-roofs.html) supports survey-dependent selection between overlay, partial stripping and full replacement. UK manufacturer guidance is not represented as Ukrainian law.
+- [HSE roof work](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm) supports hazard awareness and competent protected access. UK legal duties are not transferred to the Ukrainian jurisdiction.
+- [NIST Handbook 135, August 2025, equation 5-1](https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf) supports present-value arithmetic. Economic assumptions are supplied for the client's scenario.

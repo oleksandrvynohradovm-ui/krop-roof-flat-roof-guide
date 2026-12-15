@@ -36,7 +36,7 @@ export function build(root) {
     if (identities.has(identity) || paths.has(document.path)) throw Error(`Duplicate document ${identity}`);
     identities.add(identity);
     paths.add(document.path);
-    if (!['en', 'uk', 'ru'].includes(document.language) || !['method', 'guide', 'case', 'reference'].includes(document.kind)) throw Error(`Invalid type ${identity}`);
+    if (!['en', 'uk', 'ru'].includes(document.language) || !['method', 'guide', 'case', 'reference', 'decision', 'workflow'].includes(document.kind)) throw Error(`Invalid type ${identity}`);
     if (!['draft', 'source-reported'].includes(document.status)) throw Error(`Unsupported approval status ${identity}`);
     if (!document.summary || !document.cluster || !document.author || !document.version || !Array.isArray(document.examples)) throw Error(`Missing metadata ${identity}`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(document.updated) || new Date(document.updated).toISOString().slice(0, 10) !== document.updated) throw Error(`Invalid date ${identity}`);
@@ -53,7 +53,7 @@ export function build(root) {
       if (!identities.has(`${document.id}:${language}`)) throw Error(`Missing language edition ${document.id}:${language}`);
     }
   }
-  for (const path of files(root).filter(path => /^(methods|guides|cases|references)\/(en|uk|ru)\/[^/]+\.md$/.test(path) && !path.endsWith('/README.md'))) {
+  for (const path of files(root).filter(path => /^(methods|guides|cases|references|decisions|workflows)\/(en|uk|ru)\/[^/]+\.md$/.test(path) && !path.endsWith('/README.md'))) {
     if (!paths.has(path)) throw Error(`Uncatalogued document ${path}`);
   }
   for (const path of files(root).filter(path => path.endsWith('.md'))) {
@@ -84,7 +84,8 @@ export function build(root) {
 
 export function outputs(root) {
   const entries = build(root);
-  const catalog = JSON.stringify({ schemaVersion: 1, repository: repoUrl, sources: json(root, 'data/sources.json'), documents: entries }, null, 2) + '\n';
+  const contracts = existsSync(resolve(root, 'data/method-contracts.json')) ? json(root, 'data/method-contracts.json') : [];
+  const catalog = JSON.stringify({ schemaVersion: 2, repository: repoUrl, sources: json(root, 'data/sources.json'), methodContracts: contracts, documents: entries }, null, 2) + '\n';
   const index = '# Document catalogue\n\nGenerated from [document metadata](data/documents.json). Language code uk means Ukrainian. Draft status indicates technical approval is pending.\n\n| Document | Language | Cluster | Status |\n| --- | --- | --- | --- |\n' + entries.map(item => `| [${item.title}](${item.path}) | ${item.language} | ${item.cluster} | ${item.status} |`).join('\n') + '\n';
   return { 'catalog.json': catalog, 'CATALOG.md': index };
 }

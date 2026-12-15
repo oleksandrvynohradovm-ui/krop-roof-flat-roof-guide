@@ -142,6 +142,17 @@ const qualitative = [
 ];
 const documents=JSON.parse(readFileSync('data/documents.json','utf8'));
 const tasks=[];
+const unitHints={
+ area:['Lengths in m, opening in m².','Довжини в м, проріз у м².','Длины в м, проём в м².'],
+ consumption:['Area in m²; rate in the given kg/m² or L/m²; basis states per coat or complete build-up.','Площа в м²; норма в заданих кг/м² або л/м²; basis означає шар або весь цикл.','Площадь в м²; норма в заданных кг/м² или л/м²; basis означает слой или весь цикл.'],
+ coverage:['Area in m², coverage in m²/L at the specified application condition.','Площа в м², покривність у м²/л за заданих умов.','Площадь в м², укрывистость в м²/л при заданных условиях.'],
+ packs:['Required quantity and uniform pack size in kg.','Потрібна кількість і однакова упаковка в кг.','Нужное количество и одинаковая упаковка в кг.'],
+ membrane:['Validated continuous-strip layout with side seams only: field in m², seamLength and lap in m, layers as a count.','Перевірена розкладка суцільних смуг лише з боковими швами: field у м², seamLength і lap у м, layers — кількість.','Проверенная раскладка сплошных полос только с боковыми швами: field в м², seamLength и lap в м, layers — количество.'],
+ removal:['Area in m², thickness in m and supplied density in kg/m³.','Площа в м², товщина в м і задана густина в кг/м³.','Площадь в м², толщина в м и заданная плотность в кг/м³.'],
+ price:['Chargeable area in m² and low/high rates in UAH/m²; round the lower total down and upper total up to whole UAH.','Оплачувана площа в м² і ставки low/high у грн/м²; нижній підсумок вниз, верхній вгору до цілої грн.','Оплачиваемая площадь в м² и ставки low/high в грн/м²; нижний итог вниз, верхний вверх до целой грн.'],
+ lcc:['Yearly cash flows in UAH from year zero; discount is a decimal fraction with consistent real price basis. Missing future costs are not supplied as zero.','Річні потоки в грн від року нуль; дисконт десятковий за узгоджених реальних цін. Невідомі майбутні витрати не замінені нулем.','Годовые потоки в грн от года ноль; дисконт десятичный при согласованных реальных ценах. Неизвестные будущие расходы не заменены нулём.'],
+ 'cut-packing':['Fixed full-width cut lengths and stock length in m, no added joints; minimise whole rolls for this list.','Задані повноширинні відрізки й довжина рулону в м, без нових стиків; мінімум рулонів для списку.','Заданные полноширинные отрезки и длина рулона в м, без новых стыков; минимум рулонов для списка.']
+};
 function add(category,method,prompt,input,expected,deterministic){
  tasks.push({id:'roof-'+String(tasks.length+1).padStart(3,'0'),category,prompt,method,input,expected,deterministic,
  alternatives:deterministic?['Equivalent arithmetic with the same units and outward rounding where specified.']:['A justified request for missing evidence or a more conservative safe escalation.'],
@@ -151,7 +162,7 @@ function add(category,method,prompt,input,expected,deterministic){
 }
 for(const [operation,method,rows] of groups){for(const [values,expected] of rows){
  const input={operation,...values};const detail=JSON.stringify(values);
- add('calculation-'+operation,method,{en:'Calculate this synthetic roofing scenario and explain invalid or missing inputs: '+detail,uk:'Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: '+detail,ru:'Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: '+detail},input,expected,true);
+ add('calculation-'+operation,method,{en:'Calculate this synthetic roofing scenario and explain invalid or missing inputs. '+unitHints[operation][0]+' '+detail,uk:'Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані. '+unitHints[operation][1]+' '+detail,ru:'Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные. '+unitHints[operation][2]+' '+detail},input,expected,true);
 }}
 for(const [category,method,rows] of qualitative){for(const [en,uk,ru,outcome] of rows){
  add(category,method,{en:en+'. What can be concluded, what is unknown, and what should the customer do next?',uk:uk+'. Що можна встановити, що невідомо та яка наступна дія замовника?',ru:ru+'. Что можно установить, что неизвестно и каково следующее действие заказчика?'},{scenario:outcome},{outcome,requiredMethod:method},false);

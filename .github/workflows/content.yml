@@ -23,8 +23,6 @@ jobs:
   external-links:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    env:
-      NODE_EXTRA_CA_CERTS: scripts/certificates/sectigo-dv-r36.pem
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -33,6 +31,8 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/check-external.mjs
+        env:
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/scripts/certificates/sectigo-dv-r36.pem
       - run: node scripts/visibility.mjs
         if: always()
         env:

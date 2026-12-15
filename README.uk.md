@@ -27,3 +27,16 @@
 - [Часткове відновлення даху магазину](cases/uk/shop-partial-renewal.md)
 
 [JSON](catalog.json) · [Catalogue](CATALOG.md) · [Terms](references/uk/roofing-terms.md) · [Sources](data/sources/README.md) · [Rights](LICENSE.md)
+
+## Сценарії замовника
+
+- [Попередня діагностика даху](workflows/uk/preliminary-diagnosis.md)
+- [Бюджет ремонту гаража](workflows/uk/garage-budget.md)
+- [Бюджет ОСББ](workflows/uk/association-budget.md)
+- [Порівняти покрівельників](workflows/uk/compare-contractors.md)
+- [Відомість матеріалів покрівлі](workflows/uk/materials-plan.md)
+- [Перевірити кошторис даху](workflows/uk/estimate-review.md)
+- [Вибір технології ремонту](workflows/uk/technology-selection.md)
+- [Приймання та експлуатація покрівлі](workflows/uk/acceptance-and-operation.md)
+
+[Roofing AI Benchmark](benchmarks/README.md) · [Data](data/collection-standard.md)
