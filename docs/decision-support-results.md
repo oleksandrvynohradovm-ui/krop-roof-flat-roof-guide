@@ -12,7 +12,7 @@ Baseline 923febf. Implementation reviewed on 2026-12-15. All technical and trans
 | Source diversity | Nine sources, including commercial case reports and two manufacturer references | Fourteen sources, including Ukrainian registry evidence, manufacturer survey guidance, safety authority guidance and NIST economic methodology |
 | Data collection | Case prose | Eight schema-defined empty datasets, project template, consent/de-identification rules and a defect taxonomy |
 | AI evaluation | A few example questions | 108 trilingual fixtures, authored expected results, three-mode protocol and explicit unmeasured-run handling |
-| Calculation regression | Seven broad regression tests | 75 tests, including all 54 numerical/invalid-input benchmark fixtures |
+| Calculation regression | Seven broad regression tests | 76 tests, including all 54 numerical/invalid-input benchmark fixtures |
 | External source monitoring | Failed checks produced a warning within Success | Strict failing job, saved artifact and verified public intermediate completing the source TLS chain |
 | Catalogue | Documents and sources | 111 language editions across 37 content groups, semantic links and embedded method contracts |
 
@@ -30,7 +30,7 @@ The added material examples remain synthetic. No local default density, primer c
 
 ## Automation results
 
-All 75 local tests passed. All internal targets, heading anchors, catalogue records, language editions and declared source references passed. The renderer's check mode verified the generated lifecycle documents. The [strict manual CI run](https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/actions/runs/49631629507) passed both jobs, including 23 of 23 external source addresses. The source certificate supplement was verified against an installed CA bundle before publication; its fingerprint and expiry are regression checked. TLS and hostname verification remain enabled.
+All 76 local tests passed. All internal targets, heading anchors, catalogue records, language editions and declared source references passed. The renderer's check mode verified the generated lifecycle documents. The [strict manual CI run](https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/actions/runs/49631629507) passed both jobs, including 23 of 23 external source addresses. The source certificate supplement was verified against an installed CA bundle before publication; its fingerprint and expiry are regression checked. TLS and hostname verification remain enabled.
 
 The benchmark contains 54 deterministic calculation/input-rejection fixtures and 54 qualitative decision fixtures. The first 54 pass the local reference implementation. The other fixtures specify expected method choices, limitations and critical errors for reviewed model answers. External ChatGPT, Claude, Gemini and Perplexity evaluation is unperformed. The scoring template returns measured=false, null rates and accepted=false for an empty run.
 

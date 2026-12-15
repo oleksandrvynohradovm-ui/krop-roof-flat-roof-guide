@@ -6,8 +6,9 @@ const load = path => JSON.parse(readFileSync(path, 'utf8'));
 const methods = load('data/support-content.json');
 const workflows = load('data/workflows.json');
 const sources = load('data/sources.json');
-const documents = load('data/documents.json').filter(item => !methods.some(method => method.id === item.id) && !workflows.some(flow => flow.id === item.id));
-const originalTexts = new Map(load('data/documents.json').map(item => [item.path, existsSync(item.path) ? readFileSync(item.path, 'utf8') : null]));
+const previousDocuments = load('data/documents.json');
+const documents = previousDocuments.filter(item => !methods.some(method => method.id === item.id) && !workflows.some(flow => flow.id === item.id));
+const originalTexts = new Map(previousDocuments.map(item => [item.path, existsSync(item.path) ? readFileSync(item.path, 'utf8').replaceAll('\r\n','\n') : null]));
 const planned = new Map();
 const languages = ['en', 'uk', 'ru'];
 const labels = {
@@ -52,6 +53,10 @@ for (const item of [...methods, ...workflows]) {
     }
     body += '\n[EN](../en/' + item.id + '.md) · [UK](../uk/' + item.id + '.md) · [RU](../ru/' + item.id + '.md)\n';
     const englishPath = path.replace(`/${language}/`, '/en/');
+    const previous = previousDocuments.find(document => document.id === item.id && document.language === 'en');
+    if (language === 'en' && originalTexts.get(path) && originalTexts.get(path) !== body && previous?.version === version) {
+      throw Error(`Increase version before changing source content: ${item.id}`);
+    }
     if (language !== 'en' && originalTexts.get(englishPath) && originalTexts.get(englishPath) !== planned.get(englishPath) && originalTexts.get(path) === body) {
       throw Error(`Review translated content before rendering changed source: ${path}`);
     }
