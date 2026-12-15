@@ -23,3 +23,27 @@ questions:
     cases: [garage-adjoining-roof, apartment-building-roof-renewal]
     sources: [leak-observations]
     prices: []
+  - id: question-roofer-enquiry
+    method: methods/en/roofer-enquiry.md
+    guides: [guides/en/garage-leak-after-rain.md]
+    cases: []
+    sources: [leak-observations]
+    prices: []
+  - id: question-quote-check
+    method: methods/en/quote-check.md
+    guides: [guides/en/garage-roof-repair-cost.md]
+    cases: []
+    sources: [local-prices]
+    prices: [partial-repair-order, major-repair-area]
+  - id: question-membrane-quantity
+    method: methods/en/membrane-quantity.md
+    guides: [guides/en/roofing-materials.md]
+    cases: []
+    sources: [membrane-laps]
+    prices: []
+  - id: question-mastic-quantity
+    method: methods/en/mastic-quantity.md
+    guides: [guides/en/roofing-materials.md]
+    cases: []
+    sources: [mastic-compatibility]
+    prices: []

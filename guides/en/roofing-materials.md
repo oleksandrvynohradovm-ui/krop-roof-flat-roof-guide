@@ -6,9 +6,11 @@ Krop Roof uses euroruberoid and roofing mastic. Euroruberoid is the local name f
 
 ## Measure each item in the unit quoted
 
-For membrane, record the finished field area, layer count and the layout allowance for seams. For example, six seams each 5 m long and 0.10 m wide add 3 m² of membrane in one layer. Confirm the lap for the chosen system in its installation manual. [Work quantities](../../methods/en/work-quantities.md)
+For membrane, record the finished field area, layer count and the layout allowance for seams. For example, six seams each 5 m long and 0.10 m wide add 3 m² of membrane in one layer. Confirm the lap for the chosen system in its installation manual. [Membrane usage worksheet](../../methods/en/membrane-quantity.md)
 
 For mastic, identify the detail being repaired and check that the product data sheet lists the existing substrate and intended use. A stain on a ceiling provides neither the defect dimensions nor the product consumption. If a sheet gives a consumption in kg/m² for the specified build-up, multiply that figure by the measured treatment area to estimate kilograms. If the sheet specifies consumption per metre of joint, use the joint length and stated joint dimensions. Ask for missing data before estimating a quantity. [Manufacturer reference and applicability](../../data/sources/README.md#mastic-compatibility)
+
+[Calculate mastic quantity with your product data](../../methods/en/mastic-quantity.md).
 
 ## Read the price basis
 

@@ -14,3 +14,16 @@ Reproduce the calculations below and check that incomplete inputs remain explici
 | Garage estimate (2026 example) | Agreed chargeable area 30 m² at 700–900 UAH/m² | 21,000–27,000 UAH turnkey, including delivery, installation, partial removal, materials and consumables. Count each once. |
 | Garage quote (synthetic inputs) | 30 m² field, six 5 m seams at 0.10 m, labour 100–150 UAH/m² of field, membrane 100 UAH/m² used | 33 m² membrane; subtotal 6,300–7,800 UAH. An inclusive rate of 100–150 UAH/m² of field gives 3,000–4,500 UAH. |
 | Leak checklist | Wet patch after rain, no inspection | Record observation and unknown cause |
+
+## Customer worksheet examples
+
+| Worksheet | Inputs | Expected result |
+| --- | --- | --- |
+| Enquiry | Garage, Kropyvnytskyi, wet patch after rain, 24 m² inside | Message retains 24 m² as interior area and requests inspection; roof area and cause remain unknown. |
+| Quote check | 30 m² at 800 UAH/m² turnkey plus 3,300 UAH for the same included membrane | Written 27,300 UAH, 3,300 UAH flagged for clarification, corrected 24,000 UAH if overlap confirmed. |
+| Membrane quantity | Six 1 m strips plus one 0.6 m strip, all 5 m long, six 0.10 m side laps | 6 m finished width; 33 m² membrane per layer. |
+| Mastic quantity | 4 m², 1.5 kg/m² per coat, two coats, 5 kg packs | 12 kg, three packs. If rate covers entire build-up, 6 kg, two packs. |
+| Mastic coverage | 2 m² at 0.5 m²/L | 4 L for the stated product specification. |
+| Incomplete material input | Unknown lap or product consumption | Request the matching specification before estimating material. |
+
+[Choose a customer worksheet](../methods/README.md)

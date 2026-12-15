@@ -1,9 +1,13 @@
 # Krop Roof | Flat bituminous roofing guide
 
-Krop Roof repairs flat roofs in Kropyvnytskyi and Kirovohrad Oblast, Ukraine, using euroruberoid (bitumen-polymer roofing membrane) and roofing mastic. Start with a question. Each worksheet can be read on GitHub or shared by link in a chat.
+Krop Roof repairs flat roofs in Kropyvnytskyi and Kirovohrad Oblast, Ukraine, using euroruberoid (bitumen-polymer roofing membrane) and roofing mastic. Start with a question or use the [six customer worksheets](methods/README.md). Each worksheet can be read on GitHub or shared by link in a chat.
 
 | Question | Draft guide or worksheet |
 | --- | --- |
+| How do I prepare a message to a roofer? | [Prepare an enquiry](methods/en/roofer-enquiry.md) |
+| Does my estimate add up? | [Check a quote](methods/en/quote-check.md) |
+| How much euroruberoid is needed? | [Membrane quantity](methods/en/membrane-quantity.md) |
+| How much mastic is needed? | [Mastic quantity](methods/en/mastic-quantity.md) |
 | Why might a roof leak after rain? | [Possible entry routes](guides/en/why-flat-roofs-leak.md) |
 | What are roof junctions? | [Junctions and upstands](guides/en/roof-junctions.md) |
 | Which materials should my roof estimate specify? | [Euroruberoid and roofing mastic](guides/en/roofing-materials.md) |
