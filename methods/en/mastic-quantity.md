@@ -1,7 +1,7 @@
 # Estimate roofing mastic quantity
 
 **Editorial draft · Technical review pending**
-ID `mastic-quantity` · Version 0.1 · Prepared for Krop Roof · Revised 2026-12-15
+ID `mastic-quantity` · Version 0.2 · Prepared for Krop Roof · Revised 2026-12-15
 
 ## Task and applicability
 
@@ -27,7 +27,7 @@ Use pack size in the same unit to estimate packs. Add a loss allowance only when
 
 Synthetic input: 4 m² at 1.5 kg/m² per coat, two coats. Q = 4 × 1.5 × 2 = 12 kg. In 5 kg packs, ceiling(12/5) = 3 packs. If 1.5 kg/m² describes the entire build-up, Q = 6 kg and two 5 kg packs suffice.
 
-An official manufacturer's example lists coverage of 0.5 m²/L for its particular roofing mastic. At that stated coverage, a 2 m² treatment requires 2/0.5 = 4 L. Confirm the complete product specification before applying this example to a purchase. [Manufacturer coverage entry](https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html)
+One manufacturer lists 0.5 m²/L for its roofing mastic at 2 mm wet thickness. At that stated coverage, a 2 m² treatment requires 2/0.5 = 4 L. Confirm the complete product specification before applying this example to a purchase. [Manufacturer coverage entry](https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html)
 
 An unknown product leaves consumption unresolved. A zero coverage is invalid. A ceiling stain alone leaves the treatment area unknown. Litres cannot be priced by kilograms without matching density.
 
@@ -37,7 +37,7 @@ State product reference, rate basis, treatment dimensions, quantity unit, coats,
 
 ## Document record
 
-ID mastic-quantity · en · v0.1 · 2026-12-15
+ID mastic-quantity · en · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 

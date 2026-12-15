@@ -8,6 +8,8 @@ Each entry in [relationships.yaml](data/relationships.yaml) has a unique questio
 
 ## Content records
 
+The generated [catalogue](catalog.json) joins data/documents.json and data/sources.json. Each record has an ID, language, version, summary, cluster, source IDs, example IDs and publication status. Language code uk denotes Ukrainian. The alternatives map provides the available editions, and related lists document IDs linked from the visible content. SHA-256 records identify the exact indexed text. Translation sourceHash values identify the English revision that was reviewed. See [maintenance](docs/maintenance.md) for regeneration and checks.
+
 Methods carry their ID, version, authorship, revision date and review status. Approval requires the named technical reviewer and date. Guide paths identify the homeowner explanations. Case records state the location at city or district level, reported problem, findings, work and documented outcome. Missing area, cost or follow-up stays explicitly unknown.
 
 Source records give the issuing body, title, edition or version when available, relevant section, link, access date and applicability. A manufacturer's detail applies to its specified assembly. Case reports support the described job.

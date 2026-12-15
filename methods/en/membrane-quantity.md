@@ -1,7 +1,7 @@
 # Estimate euroruberoid usage in square metres
 
 **Editorial draft · Technical review pending**
-ID `membrane-quantity` · Version 0.1 · Prepared for Krop Roof · Revised 2026-12-15
+ID `membrane-quantity` · Version 0.2 · Prepared for Krop Roof · Revised 2026-12-15
 
 ## Task and applicability
 
@@ -36,10 +36,10 @@ State m² for each layer, total, assumptions, measurement precision and exclusio
 
 ## Document record
 
-ID membrane-quantity · en · v0.1 · 2026-12-15
+ID membrane-quantity · en · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/membrane-quantity.md) · [UK](../uk/membrane-quantity.md) · [RU](../ru/membrane-quantity.md)
 
-[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf)
+[membrane-laps](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf)

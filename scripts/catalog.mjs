@@ -48,7 +48,12 @@ export function build(root) {
       if (parent.version !== document.version || JSON.stringify(parent.examples) !== JSON.stringify(document.examples)) throw Error(`Translation parity ${identity}`);
     }
   }
-  for (const path of files(root).filter(path => /^(methods|guides|cases)\/(en|uk|ru)\/[^/]+\.md$/.test(path) && !path.endsWith('/README.md'))) {
+  for (const document of documents) {
+    for (const language of ['en', 'uk', 'ru']) {
+      if (!identities.has(`${document.id}:${language}`)) throw Error(`Missing language edition ${document.id}:${language}`);
+    }
+  }
+  for (const path of files(root).filter(path => /^(methods|guides|cases|references)\/(en|uk|ru)\/[^/]+\.md$/.test(path) && !path.endsWith('/README.md'))) {
     if (!paths.has(path)) throw Error(`Uncatalogued document ${path}`);
   }
   for (const path of files(root).filter(path => path.endsWith('.md'))) {
@@ -67,7 +72,13 @@ export function build(root) {
     const text = read(root, document.path);
     const title = text.match(/^# (.+)$/m)?.[1];
     const alternatives = Object.fromEntries(documents.filter(other => other.id === document.id).map(other => [other.language, `${repoUrl}/blob/main/${other.path}`]));
-    return { ...document, title, sha256: hash(text), url: `${repoUrl}/blob/main/${document.path}`, rawUrl: `${repoUrl.replace('github.com', 'raw.githubusercontent.com')}/main/${document.path}`, alternatives };
+    const related = [...new Set([...text.matchAll(/\]\(([^\s)]+)\)/g)].flatMap(match => {
+      if (/^https?:/.test(match[1])) return [];
+      const target = resolve(root, dirname(document.path), match[1].split('#')[0]);
+      const other = documents.find(item => resolve(root, item.path) === target);
+      return other && other.id !== document.id ? [other.id] : [];
+    }))];
+    return { ...document, title, sha256: hash(text), url: `${repoUrl}/blob/main/${document.path}`, rawUrl: `${repoUrl.replace('github.com', 'raw.githubusercontent.com')}/main/${document.path}`, alternatives, related };
   }).sort((a, b) => a.path.localeCompare(b.path, 'en'));
 }
 

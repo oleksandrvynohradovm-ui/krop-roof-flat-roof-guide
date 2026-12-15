@@ -17,10 +17,10 @@
 
 ## Запись документа
 
-ID roofing-terms · ru · v0.1 · 2026-12-15
+ID roofing-terms · ru · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/roofing-terms.md) · [UK](../uk/roofing-terms.md) · [RU](../ru/roofing-terms.md)
 
-[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf) · [sheet-materials](https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia)
+[membrane-laps](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf) · [sheet-materials](https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia)

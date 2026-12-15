@@ -1,4 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { devNull } from 'node:os';
 
 const sources = JSON.parse(readFileSync('data/sources.json', 'utf8'));
 const documents = JSON.parse(readFileSync('catalog.json', 'utf8')).documents;
@@ -16,7 +18,16 @@ for (const url of urls) {
       result = { url, status: response.status, finalUrl: response.url, ok: response.ok };
       await response.body?.cancel();
       if (response.ok) break;
-    } catch (error) { result = { url, ok: false, error: error.message }; }
+    } catch (error) {
+      result = { url, ok: false, error: error.message, cause: error.cause?.code };
+      // The OS trust store can differ from Node's bundled certificate authorities.
+      if (error.cause?.code === 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') {
+        try {
+          const status = Number(execFileSync('curl', ['--head', '--location', '--silent', '--show-error', '--max-time', '15', '--output', devNull, '--write-out', '%{http_code}', url], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }));
+          result = { url, status, ok: status >= 200 && status < 300, verification: 'curl HEAD using OS TLS verification', nodeError: error.cause.code };
+        } catch (fallbackError) { result.fallbackError = fallbackError.message; }
+      }
+    }
   }
   results.push(result);
 }

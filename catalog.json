@@ -3,7 +3,7 @@
   "repository": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide",
   "sources": [
     {
-      "url": "https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf",
+      "url": "https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf",
       "id": "membrane-laps",
       "title": "Sweetondale membrane installation manual, printed p. 81 and junction sections",
       "scope": "System-specific lap examples. Confirm assembly and fastening detail.",
@@ -91,7 +91,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/apartment-building-roof-renewal.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/apartment-building-roof-renewal.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/apartment-building-roof-renewal.md"
-      }
+      },
+      "related": [
+        "leak-checklist"
+      ]
     },
     {
       "sources": [
@@ -117,7 +120,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/garage-adjoining-roof.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/garage-adjoining-roof.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/garage-adjoining-roof.md"
-      }
+      },
+      "related": [
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -143,7 +149,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/shop-partial-renewal.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/shop-partial-renewal.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/shop-partial-renewal.md"
-      }
+      },
+      "related": [
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -170,7 +179,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/apartment-building-roof-renewal.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/apartment-building-roof-renewal.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/apartment-building-roof-renewal.md"
-      }
+      },
+      "related": [
+        "leak-checklist"
+      ]
     },
     {
       "sources": [
@@ -197,7 +209,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/garage-adjoining-roof.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/garage-adjoining-roof.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/garage-adjoining-roof.md"
-      }
+      },
+      "related": [
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -224,7 +239,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/shop-partial-renewal.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/shop-partial-renewal.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/shop-partial-renewal.md"
-      }
+      },
+      "related": [
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -251,7 +269,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/apartment-building-roof-renewal.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/apartment-building-roof-renewal.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/apartment-building-roof-renewal.md"
-      }
+      },
+      "related": [
+        "leak-checklist"
+      ]
     },
     {
       "sources": [
@@ -278,7 +299,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/garage-adjoining-roof.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/garage-adjoining-roof.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/garage-adjoining-roof.md"
-      }
+      },
+      "related": [
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -305,7 +329,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/shop-partial-renewal.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/uk/shop-partial-renewal.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/ru/shop-partial-renewal.md"
-      }
+      },
+      "related": [
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -331,7 +358,11 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-leak-after-rain.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/garage-leak-after-rain.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/garage-leak-after-rain.md"
-      }
+      },
+      "related": [
+        "leak-checklist",
+        "garage-adjoining-roof"
+      ]
     },
     {
       "sources": [
@@ -357,7 +388,11 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-roof-repair-cost.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/garage-roof-repair-cost.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/garage-roof-repair-cost.md"
-      }
+      },
+      "related": [
+        "roof-area",
+        "repair-range"
+      ]
     },
     {
       "sources": [
@@ -383,7 +418,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/local-or-major-repair.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/local-or-major-repair.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/local-or-major-repair.md"
-      }
+      },
+      "related": [
+        "garage-leak-after-rain",
+        "apartment-building-roof-renewal",
+        "shop-partial-renewal"
+      ]
     },
     {
       "sources": [
@@ -393,7 +433,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "What are roof junctions and why are they measured separately?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "assemblies",
       "reviewer": null,
       "language": "en",
@@ -402,14 +442,18 @@
       "id": "roof-junctions",
       "kind": "guide",
       "title": "What are roof junctions and why are they measured separately?",
-      "sha256": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198",
+      "sha256": "e360b1f8c32ebccadbad0734031961d33ec9d7f3b605322451fdcb4fec6f4640",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roof-junctions.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/roof-junctions.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roof-junctions.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roof-junctions.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roof-junctions.md"
-      }
+      },
+      "related": [
+        "work-quantities",
+        "apartment-building-roof-renewal"
+      ]
     },
     {
       "sources": [
@@ -436,7 +480,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roofing-materials.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roofing-materials.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roofing-materials.md"
-      }
+      },
+      "related": [
+        "membrane-quantity",
+        "mastic-quantity",
+        "repair-range"
+      ]
     },
     {
       "sources": [
@@ -462,7 +511,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/why-flat-roofs-leak.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/why-flat-roofs-leak.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/why-flat-roofs-leak.md"
-      }
+      },
+      "related": [
+        "garage-leak-after-rain",
+        "garage-adjoining-roof",
+        "local-or-major-repair"
+      ]
     },
     {
       "sources": [
@@ -489,7 +543,11 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-leak-after-rain.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/garage-leak-after-rain.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/garage-leak-after-rain.md"
-      }
+      },
+      "related": [
+        "roofer-enquiry",
+        "garage-adjoining-roof"
+      ]
     },
     {
       "sources": [
@@ -516,7 +574,11 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-roof-repair-cost.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/garage-roof-repair-cost.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/garage-roof-repair-cost.md"
-      }
+      },
+      "related": [
+        "repair-range",
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -543,7 +605,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/local-or-major-repair.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/local-or-major-repair.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/local-or-major-repair.md"
-      }
+      },
+      "related": [
+        "garage-leak-after-rain",
+        "apartment-building-roof-renewal",
+        "shop-partial-renewal"
+      ]
     },
     {
       "sources": [
@@ -553,7 +620,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Что такое примыкания кровли?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "assemblies",
       "reviewer": null,
       "language": "ru",
@@ -561,16 +628,20 @@
       "updated": "2026-12-15",
       "id": "roof-junctions",
       "kind": "guide",
-      "sourceHash": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198",
+      "sourceHash": "e360b1f8c32ebccadbad0734031961d33ec9d7f3b605322451fdcb4fec6f4640",
       "title": "Что такое примыкания кровли?",
-      "sha256": "f4a2709aa926752453aca53b27aea6eb0e39629fedbd10c1200e38b794bad84c",
+      "sha256": "588dfdb8e18ef5c3bcd4507ef799e9eff9c6e2215c4be962dc52a387a8a438e8",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roof-junctions.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/ru/roof-junctions.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roof-junctions.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roof-junctions.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roof-junctions.md"
-      }
+      },
+      "related": [
+        "work-quantities",
+        "apartment-building-roof-renewal"
+      ]
     },
     {
       "sources": [
@@ -598,7 +669,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roofing-materials.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roofing-materials.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roofing-materials.md"
-      }
+      },
+      "related": [
+        "membrane-quantity",
+        "mastic-quantity",
+        "quote-check"
+      ]
     },
     {
       "sources": [
@@ -625,7 +701,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/why-flat-roofs-leak.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/why-flat-roofs-leak.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/why-flat-roofs-leak.md"
-      }
+      },
+      "related": [
+        "garage-leak-after-rain",
+        "garage-adjoining-roof",
+        "local-or-major-repair"
+      ]
     },
     {
       "sources": [
@@ -652,7 +733,11 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-leak-after-rain.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/garage-leak-after-rain.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/garage-leak-after-rain.md"
-      }
+      },
+      "related": [
+        "roofer-enquiry",
+        "garage-adjoining-roof"
+      ]
     },
     {
       "sources": [
@@ -679,7 +764,11 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-roof-repair-cost.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/garage-roof-repair-cost.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/garage-roof-repair-cost.md"
-      }
+      },
+      "related": [
+        "repair-range",
+        "roof-area"
+      ]
     },
     {
       "sources": [
@@ -706,7 +795,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/local-or-major-repair.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/local-or-major-repair.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/local-or-major-repair.md"
-      }
+      },
+      "related": [
+        "garage-leak-after-rain",
+        "apartment-building-roof-renewal",
+        "shop-partial-renewal"
+      ]
     },
     {
       "sources": [
@@ -716,7 +810,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Що таке примикання покрівлі?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "assemblies",
       "reviewer": null,
       "language": "uk",
@@ -724,16 +818,20 @@
       "updated": "2026-12-15",
       "id": "roof-junctions",
       "kind": "guide",
-      "sourceHash": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198",
+      "sourceHash": "e360b1f8c32ebccadbad0734031961d33ec9d7f3b605322451fdcb4fec6f4640",
       "title": "Що таке примикання покрівлі?",
-      "sha256": "4406649d659b510d215006afa4640e3030c7341ead343a488828a320e5b697c3",
+      "sha256": "48c91bc1db16ddba01b9779db670d685cbc32c5ff2e4f6eeeb73b592e431d3ab",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roof-junctions.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/uk/roof-junctions.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roof-junctions.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roof-junctions.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roof-junctions.md"
-      }
+      },
+      "related": [
+        "work-quantities",
+        "apartment-building-roof-renewal"
+      ]
     },
     {
       "sources": [
@@ -761,7 +859,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roofing-materials.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/roofing-materials.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/roofing-materials.md"
-      }
+      },
+      "related": [
+        "membrane-quantity",
+        "mastic-quantity",
+        "quote-check"
+      ]
     },
     {
       "sources": [
@@ -788,7 +891,12 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/why-flat-roofs-leak.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/uk/why-flat-roofs-leak.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/ru/why-flat-roofs-leak.md"
-      }
+      },
+      "related": [
+        "garage-leak-after-rain",
+        "garage-adjoining-roof",
+        "local-or-major-repair"
+      ]
     },
     {
       "sources": [
@@ -816,7 +924,8 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/leak-checklist.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/leak-checklist.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/leak-checklist.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -827,7 +936,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Estimate roofing mastic quantity",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -840,14 +949,15 @@
       "id": "mastic-quantity",
       "kind": "method",
       "title": "Estimate roofing mastic quantity",
-      "sha256": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d",
+      "sha256": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/mastic-quantity.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/mastic-quantity.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/mastic-quantity.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -857,7 +967,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Estimate euroruberoid usage in square metres",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -869,14 +979,17 @@
       "id": "membrane-quantity",
       "kind": "method",
       "title": "Estimate euroruberoid usage in square metres",
-      "sha256": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f",
+      "sha256": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/membrane-quantity.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/membrane-quantity.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/membrane-quantity.md"
-      }
+      },
+      "related": [
+        "work-quantities"
+      ]
     },
     {
       "sources": [
@@ -905,7 +1018,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/quote-check.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/quote-check.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/quote-check.md"
-      }
+      },
+      "related": [
+        "repair-range"
+      ]
     },
     {
       "sources": [
@@ -935,7 +1051,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/repair-range.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/repair-range.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/repair-range.md"
-      }
+      },
+      "related": [
+        "work-quantities"
+      ]
     },
     {
       "sources": [],
@@ -963,7 +1082,8 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roof-area.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roof-area.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roof-area.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -991,7 +1111,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roofer-enquiry.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roofer-enquiry.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roofer-enquiry.md"
-      }
+      },
+      "related": [
+        "leak-checklist"
+      ]
     },
     {
       "sources": [
@@ -1001,7 +1124,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "How much surface belongs to each work item?",
-      "version": "0.5",
+      "version": "0.6",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -1013,14 +1136,15 @@
       "id": "work-quantities",
       "kind": "method",
       "title": "How much surface belongs to each work item?",
-      "sha256": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262",
+      "sha256": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/work-quantities.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/work-quantities.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/work-quantities.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1049,7 +1173,8 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/leak-checklist.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/leak-checklist.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/leak-checklist.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1060,7 +1185,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как рассчитать расход кровельной мастики?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1072,16 +1197,17 @@
       "updated": "2026-12-15",
       "id": "mastic-quantity",
       "kind": "method",
-      "sourceHash": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d",
+      "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d",
       "title": "Как рассчитать расход кровельной мастики?",
-      "sha256": "1d64b5bdb3562031ca70aca560aca984ee0f0fe1bf2ee80b924d092b6079be53",
+      "sha256": "6b7882f26aef5d2557751c62565d026f9877ee07d767f1124e592c6a88c21851",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/mastic-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/mastic-quantity.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/mastic-quantity.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/mastic-quantity.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1091,7 +1217,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Сколько еврорубероида нужно на кровлю?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1102,16 +1228,17 @@
       "updated": "2026-12-15",
       "id": "membrane-quantity",
       "kind": "method",
-      "sourceHash": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f",
+      "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283",
       "title": "Сколько еврорубероида нужно на кровлю?",
-      "sha256": "dd556db04d7daad2c31e82a4d7ae43ca3a716f5a27c406032fcd93d749039ad8",
+      "sha256": "be19eda8bbbebbe09b7e7fcde03b4078fea08950ed4c94d452f9fb3285af8274",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/membrane-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/membrane-quantity.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/membrane-quantity.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/membrane-quantity.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1141,7 +1268,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/quote-check.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/quote-check.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/quote-check.md"
-      }
+      },
+      "related": [
+        "repair-range"
+      ]
     },
     {
       "sources": [
@@ -1172,7 +1302,8 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/repair-range.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/repair-range.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/repair-range.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [],
@@ -1201,7 +1332,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roof-area.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roof-area.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roof-area.md"
-      }
+      },
+      "related": [
+        "membrane-quantity"
+      ]
     },
     {
       "sources": [
@@ -1230,7 +1364,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roofer-enquiry.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roofer-enquiry.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roofer-enquiry.md"
-      }
+      },
+      "related": [
+        "leak-checklist"
+      ]
     },
     {
       "sources": [
@@ -1240,7 +1377,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как отделить площадь покрытия от примыканий?",
-      "version": "0.5",
+      "version": "0.6",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1251,16 +1388,19 @@
       "updated": "2026-12-15",
       "id": "work-quantities",
       "kind": "method",
-      "sourceHash": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262",
+      "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1",
       "title": "Как отделить площадь покрытия от примыканий?",
-      "sha256": "c7109cc60b5e8082d3816220abaadefe08da2fd418ea83e51cfc0b5f0efa69b5",
+      "sha256": "e50ee4afda7f5833edec0cb3d774f127c5f647c6bad175b2ff011f75df30327a",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/work-quantities.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/work-quantities.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/work-quantities.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/work-quantities.md"
-      }
+      },
+      "related": [
+        "membrane-quantity"
+      ]
     },
     {
       "sources": [
@@ -1289,7 +1429,8 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/leak-checklist.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/leak-checklist.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/leak-checklist.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1300,7 +1441,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як розрахувати витрату покрівельної мастики?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1312,16 +1453,17 @@
       "updated": "2026-12-15",
       "id": "mastic-quantity",
       "kind": "method",
-      "sourceHash": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d",
+      "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d",
       "title": "Як розрахувати витрату покрівельної мастики?",
-      "sha256": "e8f70a5b53dec18cc9508245d65becc45ae6233933dfafd266113bd17892ccd6",
+      "sha256": "64f1160d344bc28422b744939864bf346d08f94bdda0238e5d2659516d528029",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/mastic-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/mastic-quantity.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/mastic-quantity.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/mastic-quantity.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1331,7 +1473,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Скільки євроруберойду потрібно на покрівлю?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1342,16 +1484,17 @@
       "updated": "2026-12-15",
       "id": "membrane-quantity",
       "kind": "method",
-      "sourceHash": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f",
+      "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283",
       "title": "Скільки євроруберойду потрібно на покрівлю?",
-      "sha256": "1f36d83ad9c0d1d2ac7f7cc9e29f63bda4c293a10f422f034e8fe87246468121",
+      "sha256": "691abdaf21027ded18404b43107f433d4c613bee6e7d4028d280f8723d8cedc1",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/membrane-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/membrane-quantity.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/membrane-quantity.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/membrane-quantity.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [
@@ -1381,7 +1524,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/quote-check.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/quote-check.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/quote-check.md"
-      }
+      },
+      "related": [
+        "repair-range"
+      ]
     },
     {
       "sources": [
@@ -1412,7 +1558,8 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/repair-range.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/repair-range.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/repair-range.md"
-      }
+      },
+      "related": []
     },
     {
       "sources": [],
@@ -1441,7 +1588,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roof-area.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roof-area.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roof-area.md"
-      }
+      },
+      "related": [
+        "membrane-quantity"
+      ]
     },
     {
       "sources": [
@@ -1470,7 +1620,10 @@
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roofer-enquiry.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roofer-enquiry.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roofer-enquiry.md"
-      }
+      },
+      "related": [
+        "leak-checklist"
+      ]
     },
     {
       "sources": [
@@ -1480,7 +1633,7 @@
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як відокремити площу покриття від примикань?",
-      "version": "0.5",
+      "version": "0.6",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1491,16 +1644,19 @@
       "updated": "2026-12-15",
       "id": "work-quantities",
       "kind": "method",
-      "sourceHash": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262",
+      "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1",
       "title": "Як відокремити площу покриття від примикань?",
-      "sha256": "b16ae74957b69988ee3ef44573166c6b8ef0a600b16ed14606b4106f53faf95b",
+      "sha256": "788a28b9411ea1d3cad3f14a0342656f371f977f681d32c1db2b0c3f90cf02cb",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/work-quantities.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/work-quantities.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/work-quantities.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/work-quantities.md"
-      }
+      },
+      "related": [
+        "membrane-quantity"
+      ]
     },
     {
       "id": "roofing-terms",
@@ -1508,7 +1664,7 @@
       "kind": "reference",
       "language": "en",
       "cluster": "assemblies",
-      "version": "0.1",
+      "version": "0.2",
       "updated": "2026-12-15",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "reviewer": null,
@@ -1520,14 +1676,15 @@
       ],
       "examples": [],
       "title": "Flat roofing terms for reading an estimate",
-      "sha256": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82",
+      "sha256": "04778925f74165fe8bd46f946674a392e44c1037c5990242ce15ed9ad083b0a7",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/en/roofing-terms.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/references/en/roofing-terms.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/en/roofing-terms.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/uk/roofing-terms.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/ru/roofing-terms.md"
-      }
+      },
+      "related": []
     },
     {
       "id": "roofing-terms",
@@ -1535,7 +1692,7 @@
       "kind": "reference",
       "language": "ru",
       "cluster": "assemblies",
-      "version": "0.1",
+      "version": "0.2",
       "updated": "2026-12-15",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "reviewer": null,
@@ -1546,16 +1703,17 @@
         "sheet-materials"
       ],
       "examples": [],
-      "sourceHash": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82",
+      "sourceHash": "04778925f74165fe8bd46f946674a392e44c1037c5990242ce15ed9ad083b0a7",
       "title": "Термины для чтения кровельной сметы",
-      "sha256": "1b481ed3fe0a59b6fb3887bb249144579d51d21a969438b0a9819f240b7be8e3",
+      "sha256": "19fdea09ec349d6f5b10cfc75af14ac3ce4a1e233443f2e1d2219d6efe2a5b20",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/ru/roofing-terms.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/references/ru/roofing-terms.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/en/roofing-terms.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/uk/roofing-terms.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/ru/roofing-terms.md"
-      }
+      },
+      "related": []
     },
     {
       "id": "roofing-terms",
@@ -1563,7 +1721,7 @@
       "kind": "reference",
       "language": "uk",
       "cluster": "assemblies",
-      "version": "0.1",
+      "version": "0.2",
       "updated": "2026-12-15",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "reviewer": null,
@@ -1574,16 +1732,17 @@
         "sheet-materials"
       ],
       "examples": [],
-      "sourceHash": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82",
+      "sourceHash": "04778925f74165fe8bd46f946674a392e44c1037c5990242ce15ed9ad083b0a7",
       "title": "Терміни для читання кошторису покрівлі",
-      "sha256": "137fac6a3c3c96483ba3a6a9597ffd248347a61e270aab6cb8d23ef010d24451",
+      "sha256": "c7d83031cc6f52d32f782aa660eb845949d97819356b575498a11bc84e6fcc75",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/uk/roofing-terms.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/references/uk/roofing-terms.md",
       "alternatives": {
         "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/en/roofing-terms.md",
         "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/uk/roofing-terms.md",
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/ru/roofing-terms.md"
-      }
+      },
+      "related": []
     }
   ]
 }

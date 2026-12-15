@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, cpSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { resolve, join } from 'node:path';
+import { resolve, join, relative } from 'node:path';
 import { build } from './catalog.mjs';
 
 function fixture(run) {
@@ -10,7 +10,10 @@ function fixture(run) {
   try {
     cpSync(resolve('.'), root, { recursive: true, filter: source => !source.includes('.git') && !source.includes('node_modules') });
     run(root);
-  } finally { rmSync(root, { recursive: true, force: true }); }
+  } finally {
+    assert.ok(!relative(tmpdir(), root).startsWith('..'), 'Fixture must remain in the temporary directory');
+    rmSync(root, { recursive: true, force: true });
+  }
 }
 
 test('catalogue covers the six customer tasks', () => {
@@ -38,6 +41,19 @@ test('source revision changes invalidate translations', () => fixture(root => {
   const path = join(root, parent.path);
   writeFileSync(path, readFileSync(path, 'utf8') + '\nRevised scope.\n');
   assert.throws(() => build(root), /Stale translation/);
+}));
+test('unknown source IDs fail', () => fixture(root => {
+  const path = join(root, 'data/documents.json');
+  const documents = JSON.parse(readFileSync(path, 'utf8'));
+  documents[0].sources.push('nonexistent-source');
+  writeFileSync(path, JSON.stringify(documents));
+  assert.throws(() => build(root), /Unknown source/);
+}));
+test('missing language editions fail', () => fixture(root => {
+  const path = join(root, 'data/documents.json');
+  const documents = JSON.parse(readFileSync(path, 'utf8')).filter(item => !(item.id === 'roof-area' && item.language === 'ru'));
+  writeFileSync(path, JSON.stringify(documents));
+  assert.throws(() => build(root), /Missing language edition/);
 }));
 test('control calculations preserve area, layer and price units', () => {
   assert.equal((6 + 0.6) * 5, 33);

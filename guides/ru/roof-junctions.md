@@ -2,16 +2,16 @@
 
 Черновик. Примыкание — место встречи покрытия со стеной, парапетом, трубой или другой конструкцией. Вертикальная поверхность имеет собственные длину и высоту обработки. Для 20 × 0.30 м это 6 м², которые нужно указать отдельно от основных 80 м². Уточните, включает ли эти работы ставка подрядчика. [Методика объёмов](../../methods/ru/work-quantities.md).
 
-Высота в примере является измерением. Нужные высоту, усиление и завершение определяет узел конкретной системы. Попросите мастера указать соответствующий раздел инструкции. [Узлы производителя, страница PDF 94](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf#page=94).
+Высота в примере является измерением. Нужные высоту, усиление и завершение определяет узел конкретной системы. Попросите мастера указать соответствующий раздел инструкции. [Узлы производителя, страница PDF 94](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf#page=94).
 
 В доме ОСМД при осмотре нашли также повреждённые примыкания. Это объясняет, почему одной площади основной поверхности бывает недостаточно для сметы. [Кейс ОСМД](../../cases/ru/apartment-building-roof-renewal.md).
 
 ## Запись документа
 
-ID roof-junctions · ru · v0.1 · 2026-12-15
+ID roof-junctions · ru · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/roof-junctions.md) · [UK](../uk/roof-junctions.md) · [RU](../ru/roof-junctions.md)
 
-[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf)
+[membrane-laps](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf)

@@ -30,8 +30,14 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/check-external.mjs
+      - run: node scripts/visibility.mjs
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
           name: external-links-report
-          path: external-links-report.json
+          path: |
+            external-links-report.json
+            visibility-report.json

@@ -27,7 +27,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Estimate roofing mastic quantity",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -48,7 +48,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Estimate euroruberoid usage in square metres",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -147,7 +147,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "How much surface belongs to each work item?",
-    "version": "0.5",
+    "version": "0.6",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -218,7 +218,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What are roof junctions and why are they measured separately?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "assemblies",
     "reviewer": null,
     "language": "en",
@@ -319,7 +319,7 @@
     "kind": "reference",
     "language": "en",
     "cluster": "assemblies",
-    "version": "0.1",
+    "version": "0.2",
     "updated": "2026-12-15",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "reviewer": null,
@@ -380,7 +380,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як розрахувати витрату покрівельної мастики?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -392,7 +392,7 @@
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method",
-    "sourceHash": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d"
+    "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d"
   },
   {
     "sources": [
@@ -403,7 +403,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как рассчитать расход кровельной мастики?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -415,7 +415,7 @@
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method",
-    "sourceHash": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d"
+    "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d"
   },
   {
     "sources": [
@@ -425,7 +425,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Скільки євроруберойду потрібно на покрівлю?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -436,7 +436,7 @@
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method",
-    "sourceHash": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f"
+    "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283"
   },
   {
     "sources": [
@@ -446,7 +446,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Сколько еврорубероида нужно на кровлю?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -457,7 +457,7 @@
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method",
-    "sourceHash": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f"
+    "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283"
   },
   {
     "sources": [
@@ -633,7 +633,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як відокремити площу покриття від примикань?",
-    "version": "0.5",
+    "version": "0.6",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -644,7 +644,7 @@
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method",
-    "sourceHash": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262"
+    "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1"
   },
   {
     "sources": [
@@ -654,7 +654,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как отделить площадь покрытия от примыканий?",
-    "version": "0.5",
+    "version": "0.6",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -665,7 +665,7 @@
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method",
-    "sourceHash": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262"
+    "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1"
   },
   {
     "sources": [
@@ -783,7 +783,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Що таке примикання покрівлі?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "assemblies",
     "reviewer": null,
     "language": "uk",
@@ -791,7 +791,7 @@
     "updated": "2026-12-15",
     "id": "roof-junctions",
     "kind": "guide",
-    "sourceHash": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198"
+    "sourceHash": "e360b1f8c32ebccadbad0734031961d33ec9d7f3b605322451fdcb4fec6f4640"
   },
   {
     "sources": [
@@ -801,7 +801,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Что такое примыкания кровли?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "assemblies",
     "reviewer": null,
     "language": "ru",
@@ -809,7 +809,7 @@
     "updated": "2026-12-15",
     "id": "roof-junctions",
     "kind": "guide",
-    "sourceHash": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198"
+    "sourceHash": "e360b1f8c32ebccadbad0734031961d33ec9d7f3b605322451fdcb4fec6f4640"
   },
   {
     "sources": [
@@ -999,7 +999,7 @@
     "kind": "reference",
     "language": "uk",
     "cluster": "assemblies",
-    "version": "0.1",
+    "version": "0.2",
     "updated": "2026-12-15",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "reviewer": null,
@@ -1010,7 +1010,7 @@
       "sheet-materials"
     ],
     "examples": [],
-    "sourceHash": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82"
+    "sourceHash": "04778925f74165fe8bd46f946674a392e44c1037c5990242ce15ed9ad083b0a7"
   },
   {
     "id": "roofing-terms",
@@ -1018,7 +1018,7 @@
     "kind": "reference",
     "language": "ru",
     "cluster": "assemblies",
-    "version": "0.1",
+    "version": "0.2",
     "updated": "2026-12-15",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "reviewer": null,
@@ -1029,6 +1029,6 @@
       "sheet-materials"
     ],
     "examples": [],
-    "sourceHash": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82"
+    "sourceHash": "04778925f74165fe8bd46f946674a392e44c1037c5990242ce15ed9ad083b0a7"
   }
 ]

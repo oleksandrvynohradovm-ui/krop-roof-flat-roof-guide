@@ -23,10 +23,10 @@
 
 ## Запис документа
 
-ID membrane-quantity · uk · v0.1 · 2026-12-15
+ID membrane-quantity · uk · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/membrane-quantity.md) · [UK](../uk/membrane-quantity.md) · [RU](../ru/membrane-quantity.md)
 
-[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf)
+[membrane-laps](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf)
