@@ -1,7 +1,7 @@
 [
   {
     "id": "leak-checklist",
-    "version": "0.3",
+    "version": "0.4",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -51,7 +51,7 @@
   },
   {
     "id": "mastic-quantity",
-    "version": "0.3",
+    "version": "0.4",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -128,7 +128,7 @@
   },
   {
     "id": "membrane-quantity",
-    "version": "0.3",
+    "version": "0.4",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -191,7 +191,7 @@
   },
   {
     "id": "quote-check",
-    "version": "0.2",
+    "version": "0.3",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -247,7 +247,7 @@
   },
   {
     "id": "repair-range",
-    "version": "0.8",
+    "version": "0.9",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -330,7 +330,7 @@
   },
   {
     "id": "roof-area",
-    "version": "0.5",
+    "version": "0.6",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -385,7 +385,7 @@
   },
   {
     "id": "roofer-enquiry",
-    "version": "0.2",
+    "version": "0.3",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",
@@ -432,7 +432,7 @@
   },
   {
     "id": "work-quantities",
-    "version": "0.7",
+    "version": "0.8",
     "status": "draft",
     "technicalReviewer": null,
     "translationReview": "pending",

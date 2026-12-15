@@ -8,7 +8,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What should I record after a leak?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "en",
@@ -30,7 +30,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Estimate roofing mastic quantity",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -53,7 +53,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Estimate euroruberoid usage in square metres",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -75,7 +75,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Check a flat roof estimate",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "budget",
     "reviewer": null,
     "language": "en",
@@ -97,7 +97,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What repair cost range follows from my quote?",
-    "version": "0.8",
+    "version": "0.9",
     "cluster": "budget",
     "reviewer": null,
     "language": "en",
@@ -119,7 +119,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What area does my roof cover in plan?",
-    "version": "0.5",
+    "version": "0.6",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -142,7 +142,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Prepare a message to a roofer",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "en",
@@ -163,7 +163,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "How much surface belongs to each work item?",
-    "version": "0.7",
+    "version": "0.8",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -357,7 +357,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Що записати після появи протікання?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "uk",
@@ -367,7 +367,7 @@
     "updated": "2026-12-15",
     "id": "leak-checklist",
     "kind": "method",
-    "sourceHash": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
+    "sourceHash": "d3b08b3f72f8c5f941317a1bae8c91dcdde357f79d65e842a6358719b04f8f90",
     "translationStatus": "editorial-draft"
   },
   {
@@ -379,7 +379,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Что записать после появления протечки?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "ru",
@@ -389,7 +389,7 @@
     "updated": "2026-12-15",
     "id": "leak-checklist",
     "kind": "method",
-    "sourceHash": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
+    "sourceHash": "d3b08b3f72f8c5f941317a1bae8c91dcdde357f79d65e842a6358719b04f8f90",
     "translationStatus": "editorial-draft"
   },
   {
@@ -402,7 +402,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як розрахувати витрату покрівельної мастики?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -414,7 +414,7 @@
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method",
-    "sourceHash": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
+    "sourceHash": "5e98e03744bb78a12b907555748cda2c5d00570250f61fab6f421f6be7fce711",
     "translationStatus": "editorial-draft"
   },
   {
@@ -427,7 +427,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как рассчитать расход кровельной мастики?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -439,7 +439,7 @@
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method",
-    "sourceHash": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
+    "sourceHash": "5e98e03744bb78a12b907555748cda2c5d00570250f61fab6f421f6be7fce711",
     "translationStatus": "editorial-draft"
   },
   {
@@ -451,7 +451,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Скільки євроруберойду потрібно на покрівлю?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -462,7 +462,7 @@
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method",
-    "sourceHash": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
+    "sourceHash": "a85292788f080f4033fbf7fa212fa777c5b911b194fd2eb3c6b6678a8e96ada9",
     "translationStatus": "editorial-draft"
   },
   {
@@ -474,7 +474,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Сколько еврорубероида нужно на кровлю?",
-    "version": "0.3",
+    "version": "0.4",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -485,7 +485,7 @@
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method",
-    "sourceHash": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
+    "sourceHash": "a85292788f080f4033fbf7fa212fa777c5b911b194fd2eb3c6b6678a8e96ada9",
     "translationStatus": "editorial-draft"
   },
   {
@@ -497,7 +497,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як перевірити кошторис ремонту даху?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "budget",
     "reviewer": null,
     "language": "uk",
@@ -508,7 +508,7 @@
     "updated": "2026-12-15",
     "id": "quote-check",
     "kind": "method",
-    "sourceHash": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
+    "sourceHash": "38bc4ac4df6fd5ec1d37af2850dc4bf7620747f8f868ccf0121fca5147f29692",
     "translationStatus": "editorial-draft"
   },
   {
@@ -520,7 +520,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как проверить смету ремонта крыши?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "budget",
     "reviewer": null,
     "language": "ru",
@@ -531,7 +531,7 @@
     "updated": "2026-12-15",
     "id": "quote-check",
     "kind": "method",
-    "sourceHash": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
+    "sourceHash": "38bc4ac4df6fd5ec1d37af2850dc4bf7620747f8f868ccf0121fca5147f29692",
     "translationStatus": "editorial-draft"
   },
   {
@@ -543,7 +543,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як оцінити вартість ремонту покрівлі?",
-    "version": "0.8",
+    "version": "0.9",
     "cluster": "budget",
     "reviewer": null,
     "language": "uk",
@@ -555,7 +555,7 @@
     "updated": "2026-12-15",
     "id": "repair-range",
     "kind": "method",
-    "sourceHash": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
+    "sourceHash": "aaeafa6444e000beaf088433e9ade7ffa7387d772160cda3e2b59b3c85ca149b",
     "translationStatus": "editorial-draft"
   },
   {
@@ -567,7 +567,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как оценить стоимость ремонта кровли?",
-    "version": "0.8",
+    "version": "0.9",
     "cluster": "budget",
     "reviewer": null,
     "language": "ru",
@@ -579,7 +579,7 @@
     "updated": "2026-12-15",
     "id": "repair-range",
     "kind": "method",
-    "sourceHash": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
+    "sourceHash": "aaeafa6444e000beaf088433e9ade7ffa7387d772160cda3e2b59b3c85ca149b",
     "translationStatus": "editorial-draft"
   },
   {
@@ -590,7 +590,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як розрахувати площу плоскої покрівлі?",
-    "version": "0.5",
+    "version": "0.6",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -602,7 +602,7 @@
     "updated": "2026-12-15",
     "id": "roof-area",
     "kind": "method",
-    "sourceHash": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
+    "sourceHash": "5d0c776d6de134666cc7d2fbb9a11babbdf663cd774052609e049978eab336af",
     "translationStatus": "editorial-draft"
   },
   {
@@ -613,7 +613,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как рассчитать площадь плоской кровли?",
-    "version": "0.5",
+    "version": "0.6",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -625,7 +625,7 @@
     "updated": "2026-12-15",
     "id": "roof-area",
     "kind": "method",
-    "sourceHash": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
+    "sourceHash": "5d0c776d6de134666cc7d2fbb9a11babbdf663cd774052609e049978eab336af",
     "translationStatus": "editorial-draft"
   },
   {
@@ -637,7 +637,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як підготувати звернення до покрівельника?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "uk",
@@ -647,7 +647,7 @@
     "updated": "2026-12-15",
     "id": "roofer-enquiry",
     "kind": "method",
-    "sourceHash": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
+    "sourceHash": "a132b64ee45f4f5db6681b7d6fde742700f3cf77b2bb91a3d8d44ca1744265f5",
     "translationStatus": "editorial-draft"
   },
   {
@@ -659,7 +659,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как подготовить обращение к кровельщику?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "ru",
@@ -669,7 +669,7 @@
     "updated": "2026-12-15",
     "id": "roofer-enquiry",
     "kind": "method",
-    "sourceHash": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
+    "sourceHash": "a132b64ee45f4f5db6681b7d6fde742700f3cf77b2bb91a3d8d44ca1744265f5",
     "translationStatus": "editorial-draft"
   },
   {
@@ -681,7 +681,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як відокремити площу покриття від примикань?",
-    "version": "0.7",
+    "version": "0.8",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -692,7 +692,7 @@
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method",
-    "sourceHash": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
+    "sourceHash": "52408f073681c7aeda444be3eb08a9cbbb56d90c3e261a80df0696f87ee027a3",
     "translationStatus": "editorial-draft"
   },
   {
@@ -704,7 +704,7 @@
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как отделить площадь покрытия от примыканий?",
-    "version": "0.7",
+    "version": "0.8",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -715,7 +715,7 @@
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method",
-    "sourceHash": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
+    "sourceHash": "52408f073681c7aeda444be3eb08a9cbbb56d90c3e261a80df0696f87ee027a3",
     "translationStatus": "editorial-draft"
   },
   {

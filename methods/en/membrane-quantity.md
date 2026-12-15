@@ -1,7 +1,7 @@
 # Estimate euroruberoid usage in square metres
 
 **Editorial draft · Technical review pending**
-ID `membrane-quantity` · Version 0.3 · Prepared for Krop Roof · Revised 2026-12-15
+ID `membrane-quantity` · Version 0.4 · Prepared for Krop Roof · Revised 2026-12-15
 
 ## Task and applicability
 
@@ -36,7 +36,7 @@ State m² for each layer, total, assumptions, measurement precision and exclusio
 
 ## Document record
 
-ID membrane-quantity · en · v0.3 · 2026-12-15
+ID membrane-quantity · en · v0.4 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
@@ -46,6 +46,6 @@ Draft; technical approval pending. Krop Roof reported practice; AI-assisted edit
 
 ## Input types and safe use
 
-Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+Measurements and rates are finite numbers in the stated units; counts of layers and packs are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
 
 Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

@@ -1,7 +1,7 @@
 # What area does my roof cover in plan?
 
 **Editorial draft · Technical review pending**
-ID `roof-area` · Version 0.5 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `roof-area` · Version 0.6 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -52,7 +52,7 @@ The example is illustrative. Technical reviewer and approval date are pending. V
 
 ## Document record
 
-ID roof-area · en · v0.5 · 2026-12-15
+ID roof-area · en · v0.6 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
@@ -62,6 +62,6 @@ Draft; technical approval pending. Krop Roof reported practice; AI-assisted edit
 
 ## Input types and safe use
 
-Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+Measurements and rates are finite numbers in the stated units; counts of layers and packs are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
 
 Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)
