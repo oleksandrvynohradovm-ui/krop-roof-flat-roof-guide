@@ -1,0 +1,291 @@
+[
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "methods/en/leak-checklist.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "What should I record after a leak?",
+    "version": "0.2",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "leak-checklist",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage"
+    ],
+    "path": "methods/en/mastic-quantity.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Estimate roofing mastic quantity",
+    "version": "0.1",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "mastic-quantity",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "methods/en/membrane-quantity.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Estimate euroruberoid usage in square metres",
+    "version": "0.1",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "membrane-quantity",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "methods/en/quote-check.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Check a flat roof estimate",
+    "version": "0.1",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "quote-check",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "methods/en/repair-range.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "What repair cost range follows from my quote?",
+    "version": "0.7",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "repair-range",
+    "kind": "method"
+  },
+  {
+    "sources": [],
+    "path": "methods/en/roof-area.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "What area does my roof cover in plan?",
+    "version": "0.4",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roof-area",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "methods/en/roofer-enquiry.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Prepare a message to a roofer",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roofer-enquiry",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "methods/en/work-quantities.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "How much surface belongs to each work item?",
+    "version": "0.5",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "work-quantities",
+    "kind": "method"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "guides/en/garage-leak-after-rain.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "What should I tell the roofer about a wet patch after rain?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-leak-after-rain",
+    "kind": "guide"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "guides/en/garage-roof-repair-cost.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "How much might it cost to repair my flat garage roof?",
+    "version": "0.1",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-roof-repair-cost",
+    "kind": "guide"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "guides/en/local-or-major-repair.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Does a leaking flat roof need a local repair or a new covering?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "local-or-major-repair",
+    "kind": "guide"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "guides/en/roof-junctions.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "What are roof junctions and why are they measured separately?",
+    "version": "0.1",
+    "cluster": "assemblies",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roof-junctions",
+    "kind": "guide"
+  },
+  {
+    "sources": [
+      "sheet-materials",
+      "mastic-compatibility"
+    ],
+    "path": "guides/en/roofing-materials.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Which materials should my flat roof estimate specify?",
+    "version": "0.1",
+    "cluster": "assemblies",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roofing-materials",
+    "kind": "guide"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "guides/en/why-flat-roofs-leak.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Why might a flat roof leak after rain?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "why-flat-roofs-leak",
+    "kind": "guide"
+  },
+  {
+    "sources": [
+      "case-apartments"
+    ],
+    "path": "cases/en/apartment-building-roof-renewal.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Why an apartment building needed its entire flat roof repaired",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "apartment-building-roof-renewal",
+    "kind": "case"
+  },
+  {
+    "sources": [
+      "case-garage"
+    ],
+    "path": "cases/en/garage-adjoining-roof.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Garage repair where water reached the wall from the adjoining roof",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-adjoining-roof",
+    "kind": "case"
+  },
+  {
+    "sources": [
+      "case-shop"
+    ],
+    "path": "cases/en/shop-partial-renewal.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Why did the crew renew only part of a shop roof?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "en",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "shop-partial-renewal",
+    "kind": "case"
+  }
+]

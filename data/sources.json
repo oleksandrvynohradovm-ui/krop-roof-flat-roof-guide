@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf",
+    "id": "membrane-laps",
+    "title": "Sweetondale membrane installation manual, printed p. 81 and junction sections",
+    "scope": "System-specific lap examples. Confirm assembly and fastening detail.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf",
+    "id": "mastic-compatibility",
+    "title": "Sika roofing mastic product data sheet, July 2025",
+    "scope": "Listed substrates for this formulation only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html",
+    "id": "mastic-coverage",
+    "title": "Sika roofing mastic coverage entry",
+    "scope": "0.5 m²/L for the stated formulation. Confirm thickness and application requirements.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://krop-roof.com/prices",
+    "id": "local-prices",
+    "title": "Krop Roof published repair prices",
+    "scope": "Regional indicative quotes. Validity and taxes require reconfirmation.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli",
+    "id": "leak-observations",
+    "title": "Krop Roof leak location guide",
+    "scope": "Reported diagnostic practice.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia",
+    "id": "sheet-materials",
+    "title": "Krop Roof membrane material comparison",
+    "scope": "Local material terminology and quote questions.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://krop-roof.com/cases/perekryttia-pokrivli-harazha-v-odyn-shar",
+    "id": "case-garage",
+    "title": "Krop Roof garage project report",
+    "scope": "Reported job. Area, cost and post-rain follow-up unknown.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://krop-roof.com/cases/kapitalnyi-remont-pokrivli-osbb-vokzalna-16",
+    "id": "case-apartments",
+    "title": "Krop Roof apartment project report",
+    "scope": "Reported job. Area, cost and post-rain follow-up unknown.",
+    "checked": "2026-12-15"
+  },
+  {
+    "url": "https://krop-roof.com/cases/chastkove-perekryttia-pokrivli-sekond-khend-kovalivka",
+    "id": "case-shop",
+    "title": "Krop Roof shop project report",
+    "scope": "Reported bounded repair and warranty scope.",
+    "checked": "2026-12-15"
+  }
+]

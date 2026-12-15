@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide",
+  "documents": [
+    {
+      "sources": [
+        "case-apartments"
+      ],
+      "path": "cases/en/apartment-building-roof-renewal.md",
+      "status": "source-reported",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Why an apartment building needed its entire flat roof repaired",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "apartment-building-roof-renewal",
+      "kind": "case",
+      "title": "Why an apartment building needed its entire flat roof repaired",
+      "sha256": "f8675e3356a19f0ee7641251b8311536d43fe1d8d197b76dee3cd5d15079379c",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/apartment-building-roof-renewal.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/cases/en/apartment-building-roof-renewal.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/apartment-building-roof-renewal.md"
+      }
+    },
+    {
+      "sources": [
+        "case-garage"
+      ],
+      "path": "cases/en/garage-adjoining-roof.md",
+      "status": "source-reported",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Garage repair where water reached the wall from the adjoining roof",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "garage-adjoining-roof",
+      "kind": "case",
+      "title": "Garage repair where water reached the wall from the adjoining roof",
+      "sha256": "af74918691d8bb08fc227f40eafd89e422d87e3f54cb04d0d1971d62834594e4",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/garage-adjoining-roof.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/cases/en/garage-adjoining-roof.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/garage-adjoining-roof.md"
+      }
+    },
+    {
+      "sources": [
+        "case-shop"
+      ],
+      "path": "cases/en/shop-partial-renewal.md",
+      "status": "source-reported",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Why did the crew renew only part of a shop roof?",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "shop-partial-renewal",
+      "kind": "case",
+      "title": "Why did the crew renew only part of a shop roof?",
+      "sha256": "9a23a05de44d9a332827f6242aec68e81a67b80683ef48779998cec7b8b9e77a",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/shop-partial-renewal.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/cases/en/shop-partial-renewal.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/cases/en/shop-partial-renewal.md"
+      }
+    },
+    {
+      "sources": [
+        "leak-observations"
+      ],
+      "path": "guides/en/garage-leak-after-rain.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "What should I tell the roofer about a wet patch after rain?",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "garage-leak-after-rain",
+      "kind": "guide",
+      "title": "What should I tell the roofer about a wet patch after rain?",
+      "sha256": "baeee984d931726a9349e30a366288c8c35c6ac26457c68dcce7e97df6b05715",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-leak-after-rain.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/garage-leak-after-rain.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-leak-after-rain.md"
+      }
+    },
+    {
+      "sources": [
+        "local-prices"
+      ],
+      "path": "guides/en/garage-roof-repair-cost.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "How much might it cost to repair my flat garage roof?",
+      "version": "0.1",
+      "cluster": "budget",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "garage-roof-repair-cost",
+      "kind": "guide",
+      "title": "How much might it cost to repair my flat garage roof?",
+      "sha256": "783eb60214e1fd5219beb78e03e5b30a2dca124fa2d3f040f940c48e25d9c212",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-roof-repair-cost.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/garage-roof-repair-cost.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/garage-roof-repair-cost.md"
+      }
+    },
+    {
+      "sources": [
+        "local-prices"
+      ],
+      "path": "guides/en/local-or-major-repair.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Does a leaking flat roof need a local repair or a new covering?",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "local-or-major-repair",
+      "kind": "guide",
+      "title": "Does a leaking flat roof need a local repair or a new covering?",
+      "sha256": "e67437f0abc5b0f30b90b33e98570f139aac771c66759879c9e4fc4e85ebd4b4",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/local-or-major-repair.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/local-or-major-repair.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/local-or-major-repair.md"
+      }
+    },
+    {
+      "sources": [
+        "membrane-laps"
+      ],
+      "path": "guides/en/roof-junctions.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "What are roof junctions and why are they measured separately?",
+      "version": "0.1",
+      "cluster": "assemblies",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "roof-junctions",
+      "kind": "guide",
+      "title": "What are roof junctions and why are they measured separately?",
+      "sha256": "71f3d6c068caa80200ba56134a87f43770f479038e4b95ef14e7041a5be6312e",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roof-junctions.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/roof-junctions.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roof-junctions.md"
+      }
+    },
+    {
+      "sources": [
+        "sheet-materials",
+        "mastic-compatibility"
+      ],
+      "path": "guides/en/roofing-materials.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Which materials should my flat roof estimate specify?",
+      "version": "0.1",
+      "cluster": "assemblies",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "roofing-materials",
+      "kind": "guide",
+      "title": "Which materials should my flat roof estimate specify?",
+      "sha256": "d659ad6b75905b0ec2a53f848d3bf41d8bc597f7c7865490b278c32194416ec2",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roofing-materials.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/roofing-materials.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/roofing-materials.md"
+      }
+    },
+    {
+      "sources": [
+        "leak-observations"
+      ],
+      "path": "guides/en/why-flat-roofs-leak.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Why might a flat roof leak after rain?",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "why-flat-roofs-leak",
+      "kind": "guide",
+      "title": "Why might a flat roof leak after rain?",
+      "sha256": "19dc21202c0bc34fa6674a41ac24e83e4afd96036c6a3771c3c5a398130078de",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/why-flat-roofs-leak.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/guides/en/why-flat-roofs-leak.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/guides/en/why-flat-roofs-leak.md"
+      }
+    },
+    {
+      "sources": [
+        "leak-observations"
+      ],
+      "path": "methods/en/leak-checklist.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "What should I record after a leak?",
+      "version": "0.2",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "leak-checklist",
+      "kind": "method",
+      "title": "What should I record after a leak?",
+      "sha256": "09010a9e34ea29f8296d8709c44bf2c703f1b1c9d1bb5c8c8c2b9cd9e1287c11",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/leak-checklist.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/leak-checklist.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/leak-checklist.md"
+      }
+    },
+    {
+      "sources": [
+        "mastic-compatibility",
+        "mastic-coverage"
+      ],
+      "path": "methods/en/mastic-quantity.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Estimate roofing mastic quantity",
+      "version": "0.1",
+      "cluster": "measurements",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "mastic-quantity",
+      "kind": "method",
+      "title": "Estimate roofing mastic quantity",
+      "sha256": "3847b60aa786a219da29e352cbb36c8a9a4151deb0a3c9e4d284cad026bb0a5a",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/mastic-quantity.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md"
+      }
+    },
+    {
+      "sources": [
+        "membrane-laps"
+      ],
+      "path": "methods/en/membrane-quantity.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Estimate euroruberoid usage in square metres",
+      "version": "0.1",
+      "cluster": "measurements",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "membrane-quantity",
+      "kind": "method",
+      "title": "Estimate euroruberoid usage in square metres",
+      "sha256": "eff4dfcd8f9d4b3eb2bc74bae3214edbb05897580b77483ce09b57f7310a4271",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/membrane-quantity.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md"
+      }
+    },
+    {
+      "sources": [
+        "local-prices"
+      ],
+      "path": "methods/en/quote-check.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Check a flat roof estimate",
+      "version": "0.1",
+      "cluster": "budget",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "quote-check",
+      "kind": "method",
+      "title": "Check a flat roof estimate",
+      "sha256": "05f29469537cc6826b7e802054f0ecf075ff608a1fc0f2db01c66c336e7e8059",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/quote-check.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/quote-check.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/quote-check.md"
+      }
+    },
+    {
+      "sources": [
+        "local-prices"
+      ],
+      "path": "methods/en/repair-range.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "What repair cost range follows from my quote?",
+      "version": "0.7",
+      "cluster": "budget",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "repair-range",
+      "kind": "method",
+      "title": "What repair cost range follows from my quote?",
+      "sha256": "3c246988006b9d5fd7abbaaf59b465aa36020256794ead2a9424a66de3dde16c",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/repair-range.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/repair-range.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/repair-range.md"
+      }
+    },
+    {
+      "sources": [],
+      "path": "methods/en/roof-area.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "What area does my roof cover in plan?",
+      "version": "0.4",
+      "cluster": "measurements",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "roof-area",
+      "kind": "method",
+      "title": "What area does my roof cover in plan?",
+      "sha256": "872fd0c2eee82abfa4d83d9e8d051ac3caf4b69c9bb2910ca04d5305c47cdf8f",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roof-area.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/roof-area.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roof-area.md"
+      }
+    },
+    {
+      "sources": [
+        "leak-observations"
+      ],
+      "path": "methods/en/roofer-enquiry.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "Prepare a message to a roofer",
+      "version": "0.1",
+      "cluster": "diagnosis",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "roofer-enquiry",
+      "kind": "method",
+      "title": "Prepare a message to a roofer",
+      "sha256": "50a21818c3234b2eceffafefcc98c1c9d41b261637fabcee28212cdb15d50a44",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roofer-enquiry.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/roofer-enquiry.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roofer-enquiry.md"
+      }
+    },
+    {
+      "sources": [
+        "membrane-laps"
+      ],
+      "path": "methods/en/work-quantities.md",
+      "status": "draft",
+      "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+      "summary": "How much surface belongs to each work item?",
+      "version": "0.5",
+      "cluster": "measurements",
+      "reviewer": null,
+      "language": "en",
+      "examples": [],
+      "updated": "2026-12-15",
+      "id": "work-quantities",
+      "kind": "method",
+      "title": "How much surface belongs to each work item?",
+      "sha256": "c693b954c93a3280254c77218af79dedaf6e2f083aff1b14153846b539d3f35e",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/work-quantities.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md"
+      }
+    }
+  ]
+}
