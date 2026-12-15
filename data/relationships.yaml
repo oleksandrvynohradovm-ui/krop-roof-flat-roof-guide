@@ -1,13 +1,25 @@
 questions:
   - id: question-roof-area
     method: methods/en/roof-area.md
+    guides: [guides/en/garage-roof-repair-cost.md]
     cases: [garage-adjoining-roof, shop-partial-renewal]
+    sources: []
+    prices: []
   - id: question-work-quantities
     method: methods/en/work-quantities.md
+    guides: [guides/en/roof-junctions.md, guides/en/roofing-materials.md]
     cases: []
+    sources: [membrane-laps, mastic-compatibility]
+    prices: []
   - id: question-repair-range
     method: methods/en/repair-range.md
+    guides: [guides/en/garage-roof-repair-cost.md, guides/en/local-or-major-repair.md]
     cases: []
+    sources: [local-prices]
+    prices: [partial-repair-order, major-repair-area]
   - id: question-leak-checklist
     method: methods/en/leak-checklist.md
-    cases: [apartment-building-roof-renewal]
+    guides: [guides/en/garage-leak-after-rain.md, guides/en/why-flat-roofs-leak.md]
+    cases: [garage-adjoining-roof, apartment-building-roof-renewal]
+    sources: [leak-observations]
+    prices: []
