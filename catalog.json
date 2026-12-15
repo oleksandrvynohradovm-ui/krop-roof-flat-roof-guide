@@ -7,63 +7,117 @@
       "id": "membrane-laps",
       "title": "Sweetondale membrane installation manual, printed p. 81 and junction sections",
       "scope": "System-specific lap examples. Confirm assembly and fastening detail.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "manufacturer-guidance"
     },
     {
       "url": "https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf",
       "id": "mastic-compatibility",
       "title": "Sika roofing mastic product data sheet, July 2025",
       "scope": "Listed substrates for this formulation only.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "manufacturer-guidance"
     },
     {
       "url": "https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html",
       "id": "mastic-coverage",
       "title": "Sika roofing mastic coverage entry",
       "scope": "0.5 m²/L for the stated formulation. Confirm thickness and application requirements.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "manufacturer-guidance"
     },
     {
       "url": "https://krop-roof.com/prices",
       "id": "local-prices",
       "title": "Krop Roof published repair prices",
       "scope": "Regional indicative quotes. Validity and taxes require reconfirmation.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "published-price"
     },
     {
       "url": "https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli",
       "id": "leak-observations",
       "title": "Krop Roof leak location guide",
       "scope": "Reported diagnostic practice.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "reported-practice"
     },
     {
       "url": "https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia",
       "id": "sheet-materials",
       "title": "Krop Roof membrane material comparison",
       "scope": "Local material terminology and quote questions.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "reported-practice"
     },
     {
       "url": "https://krop-roof.com/cases/perekryttia-pokrivli-harazha-v-odyn-shar",
       "id": "case-garage",
       "title": "Krop Roof garage project report",
       "scope": "Reported job. Area, cost and post-rain follow-up unknown.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "reported-case"
     },
     {
       "url": "https://krop-roof.com/cases/kapitalnyi-remont-pokrivli-osbb-vokzalna-16",
       "id": "case-apartments",
       "title": "Krop Roof apartment project report",
       "scope": "Reported job. Area, cost and post-rain follow-up unknown.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "reported-case"
     },
     {
       "url": "https://krop-roof.com/cases/chastkove-perekryttia-pokrivli-sekond-khend-kovalivka",
       "id": "case-shop",
       "title": "Krop Roof shop project report",
       "scope": "Reported bounded repair and warranty scope.",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceKind": "reported-case"
+    },
+    {
+      "id": "ua-roof-code",
+      "title": "DBN V.2.6-220:2017 official current registry card",
+      "url": "https://e-construction.gov.ua/laws_detail/3884024299362714724?doc_type=2",
+      "checked": "2026-12-15",
+      "scope": "Ukraine. Registry card marked current; referenced underlying version marked archival. Obtain the applicable consolidated text for clause-specific design.",
+      "evidenceKind": "normative-registry",
+      "edition": "2017; registry status checked 2026-12-15"
+    },
+    {
+      "id": "ua-roof-archive",
+      "title": "DBN V.2.6-220:2017 archival full text, scope 1.1–1.3",
+      "url": "https://e-construction.gov.ua/laws_detail/3075022912814581025?doc_type=2",
+      "checked": "2026-12-15",
+      "scope": "Archival reference text. Do not infer the current wording of individual clauses from this record.",
+      "evidenceKind": "archival-normative",
+      "edition": "Archived registry version"
+    },
+    {
+      "id": "roof-survey",
+      "title": "Bauder roof surveys and diagnostics, Overlay or replace section",
+      "url": "https://www.bauder.co.uk/flat-roof-solutions/refurbishment-solutions/roof-surveys-and-diagnostics",
+      "checked": "2026-12-15",
+      "scope": "Manufacturer guidance, UK. Survey and overlay considerations; no substitution for Ukrainian project requirements.",
+      "evidenceKind": "manufacturer-guidance",
+      "edition": "Undated live page checked 2026-12-15"
+    },
+    {
+      "id": "roof-safety",
+      "title": "HSE roof work safety guidance",
+      "url": "https://www.hse.gov.uk/construction/safetytopics/roofwork.htm",
+      "checked": "2026-12-15",
+      "scope": "UK occupational guidance supporting hazard awareness. UK legal requirements are not represented as Ukrainian law.",
+      "evidenceKind": "safety-guidance",
+      "edition": "Undated live page checked 2026-12-15"
+    },
+    {
+      "id": "life-cycle",
+      "title": "NIST Handbook 135, August 2025, equation 5-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf",
+      "checked": "2026-12-15",
+      "scope": "Present-value methodology. US federal discount assumptions are not prescribed for Ukrainian clients.",
+      "evidenceKind": "independent-methodology",
+      "edition": "August 2025"
     }
   ],
   "documents": [

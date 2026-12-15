@@ -1,0 +1,12 @@
+{
+  "name": "flat-roofing-decision-support-maintenance",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "catalog": "node scripts/catalog.mjs --write",
+    "check": "node scripts/catalog.mjs && node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}
