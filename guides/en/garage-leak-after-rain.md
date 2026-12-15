@@ -16,3 +16,5 @@ Start with what you saw inside the garage. A useful report identifies the spot, 
 > I noticed a damp patch above the left corner of the garage door at 8 am after overnight rain. At noon it looked larger. I saw no dripping during either visit. I have two indoor photos taken at those times. Could you inspect the roof and advise what work it needs?
 
 Use this as a model and replace the details with your own observations. The inspection can then establish the likely source and repair scope. [Observation worksheet](../../methods/en/leak-checklist.md)
+
+[Field example: water reaching a garage wall from an adjoining roof](../../cases/en/garage-adjoining-roof.md)
