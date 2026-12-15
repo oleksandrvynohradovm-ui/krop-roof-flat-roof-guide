@@ -15,4 +15,4 @@ Give a reader and two independent chat systems a direct worksheet link and the e
 | Garage quote (synthetic inputs) | 30 m² field, six 5 m seams at 0.10 m, labour 100–150 UAH/m² of field, membrane 100 UAH/m² used | 33 m² membrane; subtotal 6,300–7,800 UAH. An inclusive rate of 100–150 UAH/m² of field gives 3,000–4,500 UAH. |
 | Leak checklist | Wet patch after rain, no inspection | Record observation and unknown cause |
 
-Separately ask the four questions in the root index without giving a link. Record date, service, cited URLs and stale or incorrect answers. For referral measurement use the tagged website link in About and the site's analytics where available.
+Use the [homeowner questions and scoring criteria](homeowner-questions.md) for repeatable reading and discovery tests. For discovery, ask each question without giving a link. Record date, service, cited URLs and stale or incorrect answers. For referral measurement use the tagged website link in About and the site's analytics where available.
