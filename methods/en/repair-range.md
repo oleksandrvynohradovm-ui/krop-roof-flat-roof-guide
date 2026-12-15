@@ -1,7 +1,7 @@
 # What repair cost range follows from my quote?
 
 **Editorial draft · Technical review pending**
-ID `repair-range` · Version 0.5 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `repair-range` · Version 0.6 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -14,6 +14,8 @@ Use for one defined repair scenario with a dated, applicable unit-price range fo
 ## Required inputs
 
 Scenario, quantity, unit, matching low and high rates in UAH per unit, date, validity and inclusions. Require positive quantities and 0 ≤ low ≤ high.
+
+For a local repair priced per job, report the published starting price as a lower bound. A full range requires a quoted upper bound. See the [dated Krop Roof price records](../../data/prices/README.md) for both pricing units.
 
 ## Optional inputs and assumptions
 

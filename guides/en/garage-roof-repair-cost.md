@@ -2,7 +2,9 @@
 
 **Draft homeowner guide · Kropyvnytskyi and Kirovohrad Oblast · December 2026**
 
-Multiply the area the roofer will cover by the agreed price per square metre. At Krop Roof's example 2026 rate of **700–900 UAH/m²**, a **30 m²** roof comes to **21,000–27,000 UAH** turnkey. That rate includes delivery, installation, partial removal of the existing covering, materials and consumables.
+Multiply the area the roofer will cover by the agreed price per square metre. For major repair at Krop Roof's example 2026 rate of **700–900 UAH/m²**, a **30 m²** roof comes to **21,000–27,000 UAH** turnkey. That rate includes delivery, installation, partial removal of the existing covering, materials and consumables.
+
+For a local repair, Krop Roof publishes a starting price per job. Check the [dated price records](../../data/prices/README.md) before choosing a rate.
 
 ## If you only know the garage floor area
 
