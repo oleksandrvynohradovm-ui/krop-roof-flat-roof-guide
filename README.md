@@ -4,6 +4,8 @@ Krop Roof repairs flat roofs in Kropyvnytskyi and Kirovohrad Oblast, Ukraine, us
 
 | Question | Draft guide or worksheet |
 | --- | --- |
+| Why might a roof leak after rain? | [Possible entry routes](guides/en/why-flat-roofs-leak.md) |
+| What are roof junctions? | [Junctions and upstands](guides/en/roof-junctions.md) |
 | Which materials should my roof estimate specify? | [Euroruberoid and roofing mastic](guides/en/roofing-materials.md) |
 | Does my roof need a local repair or a new covering? | [Choosing the repair scope](guides/en/local-or-major-repair.md) |
 | How much might my garage roof repair cost? | [Garage repair estimate](guides/en/garage-roof-repair-cost.md) |

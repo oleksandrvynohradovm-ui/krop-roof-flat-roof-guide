@@ -1,7 +1,7 @@
 # What area does my roof cover in plan?
 
 **Editorial draft · Technical review pending**
-ID `roof-area` · Version 0.3 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `roof-area` · Version 0.4 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -33,6 +33,14 @@ Deduct measured openings only when excluded from the requested scope. State any 
 ### Garage estimate before measurement
 
 For a garage described as 24 m² inside, the roofer gave a preliminary estimate of 30–35 m² of covering. That figure already allows for the wall thickness and, where feasible, a strip extending onto the adjoining roof. Adding the strip again would double-count it. On the roof, the roofer measures the width to the planned edge of the new membrane. When that edge extends onto the adjoining roof, the measured width already includes the strip. The example has no recorded roof measurement from which to derive a general conversion factor.
+
+## Formula, precision and invalid inputs
+
+For non-overlapping rectangles, A = sum(L × W) − O, where A is projected area in m², L and W are exterior dimensions in metres and O is the total agreed opening area in m². Require finite positive dimensions and 0 ≤ O ≤ sum(L × W). Convert centimetres to metres before multiplying. Report an area of zero if the agreed deduction equals the gross area.
+
+The projected area alone does not establish the surface area of a sloping or irregular roof. Ask for a measured surface schedule when that is the requested quantity. Keep unrounded intermediate values and state the measurement precision alongside the result. The input precision controls the meaningful digits.
+
+Boundary examples: 4 m × 3 m with a 2 m² opening gives 10 m². A 13 m² opening in that rectangle needs correction. An interior area of 24 m² alone leaves the roof dimensions unknown.
 
 ## Reporting the result
 

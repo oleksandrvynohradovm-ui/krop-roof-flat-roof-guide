@@ -1,7 +1,7 @@
 # What should I record after a leak?
 
 **Editorial draft · Technical review pending**
-ID `leak-checklist` · Version 0.1 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `leak-checklist` · Version 0.2 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -29,6 +29,12 @@ Add dated indoor photos taken from an accessible position if available.
 ## Worked example and incomplete inputs
 
 Wet ceiling patch after rain, no inspection → record location, timing and unknown cause. With a photo alone, ask when and where it was taken.
+
+## Limits and incomplete observations
+
+This worksheet produces an observation record. It cannot determine the entry point, repair area, layer condition or repair price. Dates may be unknown and photos are optional. Never fill an unknown with an assumed observation.
+
+For example, “noticed at 8 am after overnight rain” establishes discovery time. Record onset as unknown unless it was observed. If several rooms are affected, retain a separate location and timeline for each. Precision is limited to the owner's observations. No formula or numerical rounding applies.
 
 ## Reporting the result
 
