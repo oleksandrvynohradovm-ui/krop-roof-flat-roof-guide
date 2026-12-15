@@ -17,8 +17,9 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '22'
-      - run: node --test scripts/catalog.test.mjs
-      - run: node scripts/catalog.mjs
+      - run: npm ci
+      - run: node scripts/render-support.mjs --check
+      - run: npm run check
   external-links:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest

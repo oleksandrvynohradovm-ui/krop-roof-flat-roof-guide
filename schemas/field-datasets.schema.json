@@ -1,0 +1,809 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Consented de-identified field datasets",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "repair-costs",
+    "material-usage",
+    "defects",
+    "repair-outcomes",
+    "productivity",
+    "material-properties",
+    "supplier-prices",
+    "operation-followup"
+  ],
+  "properties": {
+    "repair-costs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repair-costs"
+      }
+    },
+    "material-usage": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/material-usage"
+      }
+    },
+    "defects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/defects"
+      }
+    },
+    "repair-outcomes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repair-outcomes"
+      }
+    },
+    "productivity": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/productivity"
+      }
+    },
+    "material-properties": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/material-properties"
+      }
+    },
+    "supplier-prices": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/supplier-prices"
+      }
+    },
+    "operation-followup": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/operation-followup"
+      }
+    }
+  },
+  "$defs": {
+    "repair-costs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "area_m2",
+            "amount",
+            "currency",
+            "scope",
+            "tax_basis"
+          ],
+          "properties": {
+            "area_m2": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "currency": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "scope": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "tax_basis": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "material-usage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "material_id",
+            "planned_quantity",
+            "actual_quantity",
+            "unit",
+            "layer",
+            "waste_quantity",
+            "leftover_quantity"
+          ],
+          "properties": {
+            "material_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "planned_quantity": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "actual_quantity": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "layer": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "waste_quantity": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "leftover_quantity": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "defects": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "zone",
+            "symptom",
+            "classification",
+            "confirmed_cause",
+            "extent",
+            "unit",
+            "confirmed_by"
+          ],
+          "properties": {
+            "zone": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "symptom": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "classification": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "confirmed_cause": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "extent": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "confirmed_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "repair-outcomes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "followup_date",
+            "recurrence",
+            "observation",
+            "intervention"
+          ],
+          "properties": {
+            "followup_date": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "recurrence": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "observation": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "intervention": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "productivity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "person_hours",
+            "crew_count",
+            "quantity",
+            "unit",
+            "task"
+          ],
+          "properties": {
+            "person_hours": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "crew_count": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "quantity": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "task": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "material-properties": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "material_id",
+            "edition",
+            "property",
+            "value",
+            "unit",
+            "application_limits"
+          ],
+          "properties": {
+            "material_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "edition": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "property": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "application_limits": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "supplier-prices": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "material_id",
+            "supplier_id",
+            "pack_quantity",
+            "unit",
+            "price",
+            "currency",
+            "tax_basis",
+            "valid_from",
+            "valid_until"
+          ],
+          "properties": {
+            "material_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "supplier_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pack_quantity": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "price": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "currency": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "tax_basis": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "valid_from": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "valid_until": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "operation-followup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "project_id",
+        "record_status",
+        "date",
+        "consent_for_publication",
+        "evidence",
+        "values"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_status": {
+          "const": "observed"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "consent_for_publication": {
+          "const": true
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inspection_date",
+            "weather_event",
+            "observation",
+            "action",
+            "warranty_notice_date"
+          ],
+          "properties": {
+            "inspection_date": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "weather_event": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "observation": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "action": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "warranty_notice_date": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": null,
+  "project_id": null,
+  "record_status": "template",
+  "date": null,
+  "consent_for_publication": false,
+  "evidence": [],
+  "values": {
+    "area_m2": null,
+    "amount": null,
+    "currency": null,
+    "scope": null,
+    "tax_basis": null
+  }
+}

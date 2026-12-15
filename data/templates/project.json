@@ -1,0 +1,17 @@
+{
+  "record_status": "template",
+  "project_id": null,
+  "approximate_region": null,
+  "building_type": null,
+  "area_m2": null,
+  "before_condition": null,
+  "confirmed_defect_ids": [],
+  "technology": null,
+  "material_ids": [],
+  "cost_record_ids": [],
+  "person_hours": null,
+  "warranty_terms": null,
+  "followup_record_ids": [],
+  "consent_for_publication": false,
+  "evidence": []
+}

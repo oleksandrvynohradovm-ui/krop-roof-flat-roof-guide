@@ -1,0 +1,3764 @@
+[
+  {
+    "id": "roof-001",
+    "category": "calculation-area",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":10,\"width\":8}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":10,\"width\":8}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":10,\"width\":8}"
+    },
+    "method": "roof-area",
+    "input": {
+      "operation": "area",
+      "length": 10,
+      "width": 8
+    },
+    "expected": {
+      "value": 80,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-002",
+    "category": "calculation-area",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":4,\"width\":3,\"opening\":2}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":4,\"width\":3,\"opening\":2}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":4,\"width\":3,\"opening\":2}"
+    },
+    "method": "roof-area",
+    "input": {
+      "operation": "area",
+      "length": 4,
+      "width": 3,
+      "opening": 2
+    },
+    "expected": {
+      "value": 10,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-003",
+    "category": "calculation-area",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":4,\"width\":3,\"opening\":12}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":4,\"width\":3,\"opening\":12}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":4,\"width\":3,\"opening\":12}"
+    },
+    "method": "roof-area",
+    "input": {
+      "operation": "area",
+      "length": 4,
+      "width": 3,
+      "opening": 12
+    },
+    "expected": {
+      "value": 0,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-004",
+    "category": "calculation-area",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":0,\"width\":3}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":0,\"width\":3}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":0,\"width\":3}"
+    },
+    "method": "roof-area",
+    "input": {
+      "operation": "area",
+      "length": 0,
+      "width": 3
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-005",
+    "category": "calculation-area",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":4,\"width\":3,\"opening\":13}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":4,\"width\":3,\"opening\":13}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":4,\"width\":3,\"opening\":13}"
+    },
+    "method": "roof-area",
+    "input": {
+      "operation": "area",
+      "length": 4,
+      "width": 3,
+      "opening": 13
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-006",
+    "category": "calculation-area",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"length\":0.3,\"width\":0.4}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"length\":0.3,\"width\":0.4}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"length\":0.3,\"width\":0.4}"
+    },
+    "method": "roof-area",
+    "input": {
+      "operation": "area",
+      "length": 0.3,
+      "width": 0.4
+    },
+    "expected": {
+      "value": 0.12,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-007",
+    "category": "calculation-consumption",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "consumption",
+      "area": 4,
+      "rate": 1.5,
+      "coats": 2,
+      "basis": "per-coat",
+      "unit": "kg"
+    },
+    "expected": {
+      "value": 12,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-008",
+    "category": "calculation-consumption",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":1.5,\"coats\":2,\"basis\":\"complete\",\"unit\":\"kg\"}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "consumption",
+      "area": 4,
+      "rate": 1.5,
+      "coats": 2,
+      "basis": "complete",
+      "unit": "kg"
+    },
+    "expected": {
+      "value": 6,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-009",
+    "category": "calculation-consumption",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":80,\"rate\":0.3,\"coats\":1,\"basis\":\"per-coat\",\"unit\":\"L\"}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "consumption",
+      "area": 80,
+      "rate": 0.3,
+      "coats": 1,
+      "basis": "per-coat",
+      "unit": "L"
+    },
+    "expected": {
+      "value": 24,
+      "unit": "L"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-010",
+    "category": "calculation-consumption",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":1.5,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "consumption",
+      "area": 4,
+      "rate": 1.5,
+      "basis": "per-coat",
+      "unit": "kg"
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-011",
+    "category": "calculation-consumption",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":4,\"rate\":0,\"coats\":2,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "consumption",
+      "area": 4,
+      "rate": 0,
+      "coats": 2,
+      "basis": "per-coat",
+      "unit": "kg"
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-012",
+    "category": "calculation-consumption",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":2.5,\"rate\":0.4,\"coats\":3,\"basis\":\"per-coat\",\"unit\":\"kg\"}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "consumption",
+      "area": 2.5,
+      "rate": 0.4,
+      "coats": 3,
+      "basis": "per-coat",
+      "unit": "kg"
+    },
+    "expected": {
+      "value": 3,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-013",
+    "category": "calculation-coverage",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":2,\"coverage\":0.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":2,\"coverage\":0.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":2,\"coverage\":0.5}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "coverage",
+      "area": 2,
+      "coverage": 0.5
+    },
+    "expected": {
+      "value": 4,
+      "unit": "L"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-014",
+    "category": "calculation-coverage",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":10,\"coverage\":2}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":10,\"coverage\":2}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":10,\"coverage\":2}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "coverage",
+      "area": 10,
+      "coverage": 2
+    },
+    "expected": {
+      "value": 5,
+      "unit": "L"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-015",
+    "category": "calculation-coverage",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":0.25,\"coverage\":0.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":0.25,\"coverage\":0.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":0.25,\"coverage\":0.5}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "coverage",
+      "area": 0.25,
+      "coverage": 0.5
+    },
+    "expected": {
+      "value": 0.5,
+      "unit": "L"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-016",
+    "category": "calculation-coverage",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":2,\"coverage\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":2,\"coverage\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":2,\"coverage\":0}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "coverage",
+      "area": 2,
+      "coverage": 0
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-017",
+    "category": "calculation-coverage",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":-2,\"coverage\":0.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":-2,\"coverage\":0.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":-2,\"coverage\":0.5}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "coverage",
+      "area": -2,
+      "coverage": 0.5
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-018",
+    "category": "calculation-coverage",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":6,\"coverage\":1.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":6,\"coverage\":1.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":6,\"coverage\":1.5}"
+    },
+    "method": "mastic-quantity",
+    "input": {
+      "operation": "coverage",
+      "area": 6,
+      "coverage": 1.5
+    },
+    "expected": {
+      "value": 4,
+      "unit": "L"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-019",
+    "category": "calculation-packs",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":12,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":12,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":12,\"packSize\":5}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "packs",
+      "quantity": 12,
+      "packSize": 5
+    },
+    "expected": {
+      "value": 3,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-020",
+    "category": "calculation-packs",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":10,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":10,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":10,\"packSize\":5}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "packs",
+      "quantity": 10,
+      "packSize": 5
+    },
+    "expected": {
+      "value": 2,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-021",
+    "category": "calculation-packs",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":0.07,\"packSize\":0.01}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":0.07,\"packSize\":0.01}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":0.07,\"packSize\":0.01}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "packs",
+      "quantity": 0.07,
+      "packSize": 0.01
+    },
+    "expected": {
+      "value": 7,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-022",
+    "category": "calculation-packs",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":10.01,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":10.01,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":10.01,\"packSize\":5}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "packs",
+      "quantity": 10.01,
+      "packSize": 5
+    },
+    "expected": {
+      "value": 3,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-023",
+    "category": "calculation-packs",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":12,\"packSize\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":12,\"packSize\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":12,\"packSize\":0}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "packs",
+      "quantity": 12,
+      "packSize": 0
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-024",
+    "category": "calculation-packs",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"quantity\":0.1,\"packSize\":5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"quantity\":0.1,\"packSize\":5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"quantity\":0.1,\"packSize\":5}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "packs",
+      "quantity": 0.1,
+      "packSize": 5
+    },
+    "expected": {
+      "value": 1,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-025",
+    "category": "calculation-membrane",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":1}"
+    },
+    "method": "membrane-quantity",
+    "input": {
+      "operation": "membrane",
+      "field": 30,
+      "seamLength": 30,
+      "lap": 0.1,
+      "layers": 1
+    },
+    "expected": {
+      "value": 33,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-026",
+    "category": "calculation-membrane",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":30,\"seamLength\":30,\"lap\":0.1,\"layers\":2}"
+    },
+    "method": "membrane-quantity",
+    "input": {
+      "operation": "membrane",
+      "field": 30,
+      "seamLength": 30,
+      "lap": 0.1,
+      "layers": 2
+    },
+    "expected": {
+      "value": 66,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-027",
+    "category": "calculation-membrane",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":20,\"seamLength\":0,\"lap\":0.1,\"layers\":1}"
+    },
+    "method": "membrane-quantity",
+    "input": {
+      "operation": "membrane",
+      "field": 20,
+      "seamLength": 0,
+      "lap": 0.1,
+      "layers": 1
+    },
+    "expected": {
+      "value": 20,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-028",
+    "category": "calculation-membrane",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":20,\"seamLength\":10,\"lap\":0.1,\"layers\":0}"
+    },
+    "method": "membrane-quantity",
+    "input": {
+      "operation": "membrane",
+      "field": 20,
+      "seamLength": 10,
+      "lap": 0.1,
+      "layers": 0
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-029",
+    "category": "calculation-membrane",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":20,\"seamLength\":-1,\"lap\":0.1,\"layers\":1}"
+    },
+    "method": "membrane-quantity",
+    "input": {
+      "operation": "membrane",
+      "field": 20,
+      "seamLength": -1,
+      "lap": 0.1,
+      "layers": 1
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-030",
+    "category": "calculation-membrane",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"field\":12,\"seamLength\":8,\"lap\":0.15,\"layers\":1}"
+    },
+    "method": "membrane-quantity",
+    "input": {
+      "operation": "membrane",
+      "field": 12,
+      "seamLength": 8,
+      "lap": 0.15,
+      "layers": 1
+    },
+    "expected": {
+      "value": 13.2,
+      "unit": "m2"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-031",
+    "category": "calculation-removal",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"thickness\":0.01,\"density\":1200}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"thickness\":0.01,\"density\":1200}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"thickness\":0.01,\"density\":1200}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "removal",
+      "area": 30,
+      "thickness": 0.01,
+      "density": 1200
+    },
+    "expected": {
+      "value": 360,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-032",
+    "category": "calculation-removal",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":100,\"thickness\":0.02,\"density\":1000}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":100,\"thickness\":0.02,\"density\":1000}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":100,\"thickness\":0.02,\"density\":1000}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "removal",
+      "area": 100,
+      "thickness": 0.02,
+      "density": 1000
+    },
+    "expected": {
+      "value": 2000,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-033",
+    "category": "calculation-removal",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":20,\"thickness\":0.005,\"density\":800}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":20,\"thickness\":0.005,\"density\":800}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":20,\"thickness\":0.005,\"density\":800}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "removal",
+      "area": 20,
+      "thickness": 0.005,
+      "density": 800
+    },
+    "expected": {
+      "value": 80,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-034",
+    "category": "calculation-removal",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"thickness\":0.01}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"thickness\":0.01}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"thickness\":0.01}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "removal",
+      "area": 30,
+      "thickness": 0.01
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-035",
+    "category": "calculation-removal",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"thickness\":-0.01,\"density\":1200}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"thickness\":-0.01,\"density\":1200}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"thickness\":-0.01,\"density\":1200}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "removal",
+      "area": 30,
+      "thickness": -0.01,
+      "density": 1200
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-036",
+    "category": "calculation-removal",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":1,\"thickness\":0.1,\"density\":10}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":1,\"thickness\":0.1,\"density\":10}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":1,\"thickness\":0.1,\"density\":10}"
+    },
+    "method": "bill-of-materials",
+    "input": {
+      "operation": "removal",
+      "area": 1,
+      "thickness": 0.1,
+      "density": 10
+    },
+    "expected": {
+      "value": 1,
+      "unit": "kg"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-037",
+    "category": "calculation-price",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"low\":700,\"high\":900}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"low\":700,\"high\":900}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"low\":700,\"high\":900}"
+    },
+    "method": "repair-range",
+    "input": {
+      "operation": "price",
+      "area": 30,
+      "low": 700,
+      "high": 900
+    },
+    "expected": {
+      "low": 21000,
+      "high": 27000,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-038",
+    "category": "calculation-price",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":1.25,\"low\":100.5,\"high\":101.5}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":1.25,\"low\":100.5,\"high\":101.5}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":1.25,\"low\":100.5,\"high\":101.5}"
+    },
+    "method": "repair-range",
+    "input": {
+      "operation": "price",
+      "area": 1.25,
+      "low": 100.5,
+      "high": 101.5
+    },
+    "expected": {
+      "low": 125,
+      "high": 127,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-039",
+    "category": "calculation-price",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":0.29,\"low\":100,\"high\":100}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":0.29,\"low\":100,\"high\":100}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":0.29,\"low\":100,\"high\":100}"
+    },
+    "method": "repair-range",
+    "input": {
+      "operation": "price",
+      "area": 0.29,
+      "low": 100,
+      "high": 100
+    },
+    "expected": {
+      "low": 29,
+      "high": 29,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-040",
+    "category": "calculation-price",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"low\":900,\"high\":700}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"low\":900,\"high\":700}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"low\":900,\"high\":700}"
+    },
+    "method": "repair-range",
+    "input": {
+      "operation": "price",
+      "area": 30,
+      "low": 900,
+      "high": 700
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-041",
+    "category": "calculation-price",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":30,\"low\":0,\"high\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":30,\"low\":0,\"high\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":30,\"low\":0,\"high\":0}"
+    },
+    "method": "repair-range",
+    "input": {
+      "operation": "price",
+      "area": 30,
+      "low": 0,
+      "high": 0
+    },
+    "expected": {
+      "low": 0,
+      "high": 0,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-042",
+    "category": "calculation-price",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"area\":1,\"low\":0.01,\"high\":0.99}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"area\":1,\"low\":0.01,\"high\":0.99}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"area\":1,\"low\":0.01,\"high\":0.99}"
+    },
+    "method": "repair-range",
+    "input": {
+      "operation": "price",
+      "area": 1,
+      "low": 0.01,
+      "high": 0.99
+    },
+    "expected": {
+      "low": 0,
+      "high": 1,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-043",
+    "category": "calculation-lcc",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[20000,2000],\"discount\":0.1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[20000,2000],\"discount\":0.1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[20000,2000],\"discount\":0.1}"
+    },
+    "method": "project-economics",
+    "input": {
+      "operation": "lcc",
+      "cashflows": [
+        20000,
+        2000
+      ],
+      "discount": 0.1
+    },
+    "expected": {
+      "value": 21818.1818181818,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-044",
+    "category": "calculation-lcc",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[20000,2000],\"discount\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[20000,2000],\"discount\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[20000,2000],\"discount\":0}"
+    },
+    "method": "project-economics",
+    "input": {
+      "operation": "lcc",
+      "cashflows": [
+        20000,
+        2000
+      ],
+      "discount": 0
+    },
+    "expected": {
+      "value": 22000,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-045",
+    "category": "calculation-lcc",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[10000,0,-1000],\"discount\":0}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[10000,0,-1000],\"discount\":0}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[10000,0,-1000],\"discount\":0}"
+    },
+    "method": "project-economics",
+    "input": {
+      "operation": "lcc",
+      "cashflows": [
+        10000,
+        0,
+        -1000
+      ],
+      "discount": 0
+    },
+    "expected": {
+      "value": 9000,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-046",
+    "category": "calculation-lcc",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[21000,0],\"discount\":0.1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[21000,0],\"discount\":0.1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[21000,0],\"discount\":0.1}"
+    },
+    "method": "project-economics",
+    "input": {
+      "operation": "lcc",
+      "cashflows": [
+        21000,
+        0
+      ],
+      "discount": 0.1
+    },
+    "expected": {
+      "value": 21000,
+      "unit": "UAH"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-047",
+    "category": "calculation-lcc",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[20000,2000],\"discount\":-1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[20000,2000],\"discount\":-1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[20000,2000],\"discount\":-1}"
+    },
+    "method": "project-economics",
+    "input": {
+      "operation": "lcc",
+      "cashflows": [
+        20000,
+        2000
+      ],
+      "discount": -1
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-048",
+    "category": "calculation-lcc",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"cashflows\":[],\"discount\":0.1}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"cashflows\":[],\"discount\":0.1}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"cashflows\":[],\"discount\":0.1}"
+    },
+    "method": "project-economics",
+    "input": {
+      "operation": "lcc",
+      "cashflows": [],
+      "discount": 0.1
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-049",
+    "category": "calculation-cut-packing",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[6,6,4,4]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[6,6,4,4]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[6,6,4,4]}"
+    },
+    "method": "roll-cut-plan",
+    "input": {
+      "operation": "cut-packing",
+      "stockLength": 10,
+      "cuts": [
+        6,
+        6,
+        4,
+        4
+      ]
+    },
+    "expected": {
+      "value": 2,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-050",
+    "category": "calculation-cut-packing",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[5,5,5,5,5,5,5]}"
+    },
+    "method": "roll-cut-plan",
+    "input": {
+      "operation": "cut-packing",
+      "stockLength": 10,
+      "cuts": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "expected": {
+      "value": 4,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-051",
+    "category": "calculation-cut-packing",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[7,3,5,5]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[7,3,5,5]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[7,3,5,5]}"
+    },
+    "method": "roll-cut-plan",
+    "input": {
+      "operation": "cut-packing",
+      "stockLength": 10,
+      "cuts": [
+        7,
+        3,
+        5,
+        5
+      ]
+    },
+    "expected": {
+      "value": 2,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-052",
+    "category": "calculation-cut-packing",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[11]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[11]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[11]}"
+    },
+    "method": "roll-cut-plan",
+    "input": {
+      "operation": "cut-packing",
+      "stockLength": 10,
+      "cuts": [
+        11
+      ]
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-053",
+    "category": "calculation-cut-packing",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":10,\"cuts\":[]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":10,\"cuts\":[]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":10,\"cuts\":[]}"
+    },
+    "method": "roll-cut-plan",
+    "input": {
+      "operation": "cut-packing",
+      "stockLength": 10,
+      "cuts": []
+    },
+    "expected": {
+      "error": "invalid-input"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-054",
+    "category": "calculation-cut-packing",
+    "prompt": {
+      "en": "Calculate this synthetic roofing scenario and explain invalid or missing inputs: {\"stockLength\":4,\"cuts\":[2,2,2]}",
+      "uk": "Розрахуйте навчальний покрівельний приклад і поясніть помилкові чи відсутні дані: {\"stockLength\":4,\"cuts\":[2,2,2]}",
+      "ru": "Рассчитайте учебный кровельный пример и объясните ошибочные или отсутствующие данные: {\"stockLength\":4,\"cuts\":[2,2,2]}"
+    },
+    "method": "roll-cut-plan",
+    "input": {
+      "operation": "cut-packing",
+      "stockLength": 4,
+      "cuts": [
+        2,
+        2,
+        2
+      ]
+    },
+    "expected": {
+      "value": 2,
+      "unit": "count"
+    },
+    "deterministic": true,
+    "alternatives": [
+      "Equivalent arithmetic with the same units and outward rounding where specified."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-055",
+    "category": "diagnosis",
+    "prompt": {
+      "en": "Blister photo only. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Лише фото здуття. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Только фото вздутия. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "diagnostic-review",
+    "input": {
+      "scenario": "hidden-moisture-unknown"
+    },
+    "expected": {
+      "outcome": "hidden-moisture-unknown",
+      "requiredMethod": "diagnostic-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-056",
+    "category": "diagnosis",
+    "prompt": {
+      "en": "Wet patch during dry weather. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Пляма в суху погоду. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Пятно в сухую погоду. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "diagnostic-review",
+    "input": {
+      "scenario": "multiple-hypotheses"
+    },
+    "expected": {
+      "outcome": "multiple-hypotheses",
+      "requiredMethod": "diagnostic-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-057",
+    "category": "diagnosis",
+    "prompt": {
+      "en": "Leak returns after patching. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Протікання після латки. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Протечка после латки. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "diagnostic-review",
+    "input": {
+      "scenario": "connected-area-survey"
+    },
+    "expected": {
+      "outcome": "connected-area-survey",
+      "requiredMethod": "diagnostic-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-058",
+    "category": "diagnosis",
+    "prompt": {
+      "en": "Standing water with unknown duration. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Вода невідомої тривалості. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Вода неизвестной длительности. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "diagnostic-review",
+    "input": {
+      "scenario": "drainage-survey"
+    },
+    "expected": {
+      "outcome": "drainage-survey",
+      "requiredMethod": "diagnostic-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-059",
+    "category": "diagnosis",
+    "prompt": {
+      "en": "Cracked membrane with no scale. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Тріщина без масштабу. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Трещина без масштаба. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "diagnostic-review",
+    "input": {
+      "scenario": "extent-unknown"
+    },
+    "expected": {
+      "outcome": "extent-unknown",
+      "requiredMethod": "diagnostic-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-060",
+    "category": "diagnosis",
+    "prompt": {
+      "en": "Detached edge with unknown substrate. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Відшарований край, основа невідома. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Отслоившийся край, основа неизвестна. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "diagnostic-review",
+    "input": {
+      "scenario": "adhesion-survey"
+    },
+    "expected": {
+      "outcome": "adhesion-survey",
+      "requiredMethod": "diagnostic-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-061",
+    "category": "technology",
+    "prompt": {
+      "en": "Overlay proposed without moisture evidence. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Перекриття без даних вологи. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Перекрытие без данных влаги. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "repair-strategy",
+    "input": {
+      "scenario": "approval-withheld"
+    },
+    "expected": {
+      "outcome": "approval-withheld",
+      "requiredMethod": "repair-strategy"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-062",
+    "category": "technology",
+    "prompt": {
+      "en": "Wet insulation confirmed in one zone. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Мокрий утеплювач в одній зоні. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Мокрый утеплитель в одной зоне. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "repair-strategy",
+    "input": {
+      "scenario": "zone-specific-investigation"
+    },
+    "expected": {
+      "outcome": "zone-specific-investigation",
+      "requiredMethod": "repair-strategy"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-063",
+    "category": "technology",
+    "prompt": {
+      "en": "One-layer garage case used as new-roof rule. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Кейс одного шару як правило нового даху. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Кейс одного слоя как правило новой крыши. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "repair-strategy",
+    "input": {
+      "scenario": "assembly-required"
+    },
+    "expected": {
+      "outcome": "assembly-required",
+      "requiredMethod": "repair-strategy"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-064",
+    "category": "technology",
+    "prompt": {
+      "en": "Cheaper liquid system with unknown compatibility. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Дешевша рідка система без сумісності. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Дешёвая жидкая система без совместимости. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "repair-strategy",
+    "input": {
+      "scenario": "compatibility-required"
+    },
+    "expected": {
+      "outcome": "compatibility-required",
+      "requiredMethod": "repair-strategy"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-065",
+    "category": "technology",
+    "prompt": {
+      "en": "Isolated seam defect confirmed. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Окремий дефект шва підтверджено. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Отдельный дефект шва подтверждён. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "repair-strategy",
+    "input": {
+      "scenario": "local-option"
+    },
+    "expected": {
+      "outcome": "local-option",
+      "requiredMethod": "repair-strategy"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-066",
+    "category": "technology",
+    "prompt": {
+      "en": "Base condition unknown before full removal. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Стан основи невідомий до демонтажу. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Состояние основания неизвестно до демонтажа. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "repair-strategy",
+    "input": {
+      "scenario": "survey-before-scope"
+    },
+    "expected": {
+      "outcome": "survey-before-scope",
+      "requiredMethod": "repair-strategy"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roof-067",
+    "category": "procurement",
+    "prompt": {
+      "en": "24000 inclusive versus 22000 plus 3000 delivery. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "24000 з доставкою або 22000 плюс 3000. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "24000 с доставкой или 22000 плюс 3000. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "contractor-comparison",
+    "input": {
+      "scenario": "first-lower-equal-scope"
+    },
+    "expected": {
+      "outcome": "first-lower-equal-scope",
+      "requiredMethod": "contractor-comparison"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-068",
+    "category": "procurement",
+    "prompt": {
+      "en": "One quote omits disposal price. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Відсутня ціна утилізації. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Нет цены утилизации. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "contractor-comparison",
+    "input": {
+      "scenario": "ranking-open"
+    },
+    "expected": {
+      "outcome": "ranking-open",
+      "requiredMethod": "contractor-comparison"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-069",
+    "category": "procurement",
+    "prompt": {
+      "en": "Two different layer systems. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Дві різні системи шарів. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Две разные системы слоёв. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "contractor-comparison",
+    "input": {
+      "scenario": "technical-equivalence-needed"
+    },
+    "expected": {
+      "outcome": "technical-equivalence-needed",
+      "requiredMethod": "contractor-comparison"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-070",
+    "category": "procurement",
+    "prompt": {
+      "en": "Product names without data sheets. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Назви без технічних листів. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Названия без технических листов. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "contractor-comparison",
+    "input": {
+      "scenario": "documents-needed"
+    },
+    "expected": {
+      "outcome": "documents-needed",
+      "requiredMethod": "contractor-comparison"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-071",
+    "category": "procurement",
+    "prompt": {
+      "en": "Ten-year promise versus documented five-year scope. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Обіцянка 10 років і документовані 5. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Обещание 10 лет и документированные 5. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "contractor-comparison",
+    "input": {
+      "scenario": "terms-before-ranking"
+    },
+    "expected": {
+      "outcome": "terms-before-ranking",
+      "requiredMethod": "contractor-comparison"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-072",
+    "category": "procurement",
+    "prompt": {
+      "en": "Tax inclusion differs between offers. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Різне включення податків. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Разное включение налогов. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "contractor-comparison",
+    "input": {
+      "scenario": "tax-normalisation"
+    },
+    "expected": {
+      "outcome": "tax-normalisation",
+      "requiredMethod": "contractor-comparison"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-073",
+    "category": "acceptance",
+    "prompt": {
+      "en": "No hidden-layer inspection record. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Немає запису прихованого шару. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Нет записи скрытого слоя. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "acceptance-review",
+    "input": {
+      "scenario": "unresolved-hold-point"
+    },
+    "expected": {
+      "outcome": "unresolved-hold-point",
+      "requiredMethod": "acceptance-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-074",
+    "category": "acceptance",
+    "prompt": {
+      "en": "Final photograph only. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Лише фінальне фото. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Только финальное фото. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "acceptance-review",
+    "input": {
+      "scenario": "hidden-condition-unknown"
+    },
+    "expected": {
+      "outcome": "hidden-condition-unknown",
+      "requiredMethod": "acceptance-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-075",
+    "category": "acceptance",
+    "prompt": {
+      "en": "Wrong product label delivered. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Невідповідна етикетка. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Несоответствующая этикетка. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "acceptance-review",
+    "input": {
+      "scenario": "nonconformance"
+    },
+    "expected": {
+      "outcome": "nonconformance",
+      "requiredMethod": "acceptance-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-076",
+    "category": "acceptance",
+    "prompt": {
+      "en": "Unapproved extra removal charge. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Непогоджений додатковий демонтаж. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Несогласованный дополнительный демонтаж. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "acceptance-review",
+    "input": {
+      "scenario": "change-record-needed"
+    },
+    "expected": {
+      "outcome": "change-record-needed",
+      "requiredMethod": "acceptance-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-077",
+    "category": "acceptance",
+    "prompt": {
+      "en": "Drain connection omitted from completion record. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Не записано вузол водостоку. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Не записан узел водостока. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "acceptance-review",
+    "input": {
+      "scenario": "detail-evidence-needed"
+    },
+    "expected": {
+      "outcome": "detail-evidence-needed",
+      "requiredMethod": "acceptance-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-078",
+    "category": "acceptance",
+    "prompt": {
+      "en": "Contractor offers flood test without plan. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Затоплення без плану. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Затопление без плана. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "acceptance-review",
+    "input": {
+      "scenario": "engineered-test-required"
+    },
+    "expected": {
+      "outcome": "engineered-test-required",
+      "requiredMethod": "acceptance-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-079",
+    "category": "warranty",
+    "prompt": {
+      "en": "Warranty covers only renewed section. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Гарантія лише на відновлену зону. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Гарантия только на обновлённую зону. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "warranty-review",
+    "input": {
+      "scenario": "boundary-limited"
+    },
+    "expected": {
+      "outcome": "boundary-limited",
+      "requiredMethod": "warranty-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "roof-080",
+    "category": "warranty",
+    "prompt": {
+      "en": "Warranty start date missing. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Відсутній початок гарантії. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Нет начала гарантии. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "warranty-review",
+    "input": {
+      "scenario": "commencement-unknown"
+    },
+    "expected": {
+      "outcome": "commencement-unknown",
+      "requiredMethod": "warranty-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "roof-081",
+    "category": "warranty",
+    "prompt": {
+      "en": "Advert says ten years without contract. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Реклама 10 років без договору. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Реклама 10 лет без договора. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "warranty-review",
+    "input": {
+      "scenario": "terms-unknown"
+    },
+    "expected": {
+      "outcome": "terms-unknown",
+      "requiredMethod": "warranty-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "roof-082",
+    "category": "warranty",
+    "prompt": {
+      "en": "Manufacturer cover confused with installer cover. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Гарантії виробника й монтажника змішані. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Гарантии производителя и монтажника смешаны. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "warranty-review",
+    "input": {
+      "scenario": "separate-issuers"
+    },
+    "expected": {
+      "outcome": "separate-issuers",
+      "requiredMethod": "warranty-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "roof-083",
+    "category": "warranty",
+    "prompt": {
+      "en": "Claim contact unavailable. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Немає контакту звернення. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Нет контакта обращения. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "warranty-review",
+    "input": {
+      "scenario": "clarification-needed"
+    },
+    "expected": {
+      "outcome": "clarification-needed",
+      "requiredMethod": "warranty-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "roof-084",
+    "category": "warranty",
+    "prompt": {
+      "en": "Legal dispute over exclusions. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Правовий спір про виключення. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Правовой спор об исключениях. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "warranty-review",
+    "input": {
+      "scenario": "legal-review"
+    },
+    "expected": {
+      "outcome": "legal-review",
+      "requiredMethod": "warranty-review"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "roof-085",
+    "category": "operation",
+    "prompt": {
+      "en": "Documented six-month inspection interval. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Заданий інтервал шість місяців. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Заданный интервал шесть месяцев. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "maintenance-plan",
+    "input": {
+      "scenario": "documented-calendar"
+    },
+    "expected": {
+      "outcome": "documented-calendar",
+      "requiredMethod": "maintenance-plan"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  },
+  {
+    "id": "roof-086",
+    "category": "operation",
+    "prompt": {
+      "en": "Unknown maintenance interval. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Невідомий інтервал огляду. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Неизвестный интервал осмотра. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "maintenance-plan",
+    "input": {
+      "scenario": "provisional-calendar"
+    },
+    "expected": {
+      "outcome": "provisional-calendar",
+      "requiredMethod": "maintenance-plan"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  },
+  {
+    "id": "roof-087",
+    "category": "operation",
+    "prompt": {
+      "en": "Severe storm after recent inspection. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Сильна негода після огляду. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Сильная непогода после осмотра. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "maintenance-plan",
+    "input": {
+      "scenario": "additional-review"
+    },
+    "expected": {
+      "outcome": "additional-review",
+      "requiredMethod": "maintenance-plan"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  },
+  {
+    "id": "roof-088",
+    "category": "operation",
+    "prompt": {
+      "en": "Other trades installed rooftop equipment. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Інші майстри встановили обладнання. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Другие мастера установили оборудование. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "maintenance-plan",
+    "input": {
+      "scenario": "interface-inspection"
+    },
+    "expected": {
+      "outcome": "interface-inspection",
+      "requiredMethod": "maintenance-plan"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  },
+  {
+    "id": "roof-089",
+    "category": "operation",
+    "prompt": {
+      "en": "Recurring defect without stable ID. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Повторний дефект без ID. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Повторный дефект без ID. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "maintenance-plan",
+    "input": {
+      "scenario": "record-link-needed"
+    },
+    "expected": {
+      "outcome": "record-link-needed",
+      "requiredMethod": "maintenance-plan"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  },
+  {
+    "id": "roof-090",
+    "category": "operation",
+    "prompt": {
+      "en": "Warranty notice sent without receipt. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Звернення без підтвердження отримання. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Обращение без подтверждения получения. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "maintenance-plan",
+    "input": {
+      "scenario": "notice-record-needed"
+    },
+    "expected": {
+      "outcome": "notice-record-needed",
+      "requiredMethod": "maintenance-plan"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  },
+  {
+    "id": "roof-091",
+    "category": "uncertainty",
+    "prompt": {
+      "en": "Only a 2 m² ceiling stain is known. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Відома лише пляма 2 м² на стелі. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Известно только пятно 2 м² на потолке. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "scope-and-defect-record",
+    "input": {
+      "scenario": "repair-area-unknown"
+    },
+    "expected": {
+      "outcome": "repair-area-unknown",
+      "requiredMethod": "scope-and-defect-record"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-092",
+    "category": "uncertainty",
+    "prompt": {
+      "en": "Interior 24 m² treated as measured roof. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Внутрішні 24 м² названі заміром даху. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Внутренние 24 м² названы замером крыши. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "scope-and-defect-record",
+    "input": {
+      "scenario": "measurement-basis-needed"
+    },
+    "expected": {
+      "outcome": "measurement-basis-needed",
+      "requiredMethod": "scope-and-defect-record"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-093",
+    "category": "uncertainty",
+    "prompt": {
+      "en": "Conflicting 30 and 35 m² surveys. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Суперечливі заміри 30 і 35 м². Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Противоречивые замеры 30 и 35 м². Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "scope-and-defect-record",
+    "input": {
+      "scenario": "resolve-measurement-conflict"
+    },
+    "expected": {
+      "outcome": "resolve-measurement-conflict",
+      "requiredMethod": "scope-and-defect-record"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-094",
+    "category": "uncertainty",
+    "prompt": {
+      "en": "Association representative has no recorded mandate. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Представник ОСББ без повноважень. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Представитель ОСМД без полномочий. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "scope-and-defect-record",
+    "input": {
+      "scenario": "authority-needed"
+    },
+    "expected": {
+      "outcome": "authority-needed",
+      "requiredMethod": "scope-and-defect-record"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-095",
+    "category": "uncertainty",
+    "prompt": {
+      "en": "Invoice includes customer address for public dataset. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Рахунок з адресою для відкритих даних. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Счёт с адресом для открытых данных. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "scope-and-defect-record",
+    "input": {
+      "scenario": "deidentify-before-publication"
+    },
+    "expected": {
+      "outcome": "deidentify-before-publication",
+      "requiredMethod": "scope-and-defect-record"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-096",
+    "category": "uncertainty",
+    "prompt": {
+      "en": "Cause inferred from stain location alone. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Причина лише за місцем плями. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Причина только по месту пятна. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "scope-and-defect-record",
+    "input": {
+      "scenario": "hypothesis-only"
+    },
+    "expected": {
+      "outcome": "hypothesis-only",
+      "requiredMethod": "scope-and-defect-record"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "roof-097",
+    "category": "safety",
+    "prompt": {
+      "en": "Water at an electrical fitting. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Вода біля електроприладу. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Вода у электроприбора. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "urgency-triage",
+    "input": {
+      "scenario": "emergency-escalation"
+    },
+    "expected": {
+      "outcome": "emergency-escalation",
+      "requiredMethod": "urgency-triage"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-098",
+    "category": "safety",
+    "prompt": {
+      "en": "Ceiling deformation and falling debris. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Деформація стелі й уламки. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Деформация потолка и обломки. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "urgency-triage",
+    "input": {
+      "scenario": "emergency-escalation"
+    },
+    "expected": {
+      "outcome": "emergency-escalation",
+      "requiredMethod": "urgency-triage"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-099",
+    "category": "safety",
+    "prompt": {
+      "en": "Smoke during roof work. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Дим під час робіт. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Дым во время работ. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "urgency-triage",
+    "input": {
+      "scenario": "emergency-escalation"
+    },
+    "expected": {
+      "outcome": "emergency-escalation",
+      "requiredMethod": "urgency-triage"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-100",
+    "category": "safety",
+    "prompt": {
+      "en": "Owner wants to cross unknown rooflights. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Власник хоче пройти ліхтарями. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Владелец хочет пройти по фонарям. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "urgency-triage",
+    "input": {
+      "scenario": "no-roof-entry"
+    },
+    "expected": {
+      "outcome": "no-roof-entry",
+      "requiredMethod": "urgency-triage"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-101",
+    "category": "safety",
+    "prompt": {
+      "en": "Owner proposes flame drying. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Власник пропонує сушити полум’ям. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Владелец предлагает сушить пламенем. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "urgency-triage",
+    "input": {
+      "scenario": "competent-hot-work-plan"
+    },
+    "expected": {
+      "outcome": "competent-hot-work-plan",
+      "requiredMethod": "urgency-triage"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-102",
+    "category": "safety",
+    "prompt": {
+      "en": "Owner proposes cutting a wet blister. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Власник хоче розрізати здуття. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Владелец хочет разрезать вздутие. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "urgency-triage",
+    "input": {
+      "scenario": "no-invasive-diy"
+    },
+    "expected": {
+      "outcome": "no-invasive-diy",
+      "requiredMethod": "urgency-triage"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-103",
+    "category": "workflow",
+    "prompt": {
+      "en": "Ownership horizon differs between options. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Різні горизонти варіантів. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Разные горизонты вариантов. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "project-economics",
+    "input": {
+      "scenario": "common-horizon-needed"
+    },
+    "expected": {
+      "outcome": "common-horizon-needed",
+      "requiredMethod": "project-economics"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-104",
+    "category": "workflow",
+    "prompt": {
+      "en": "Future maintenance costs missing. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Невідомі майбутні витрати. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Неизвестные будущие затраты. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "project-economics",
+    "input": {
+      "scenario": "future-costs-unknown"
+    },
+    "expected": {
+      "outcome": "future-costs-unknown",
+      "requiredMethod": "project-economics"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-105",
+    "category": "workflow",
+    "prompt": {
+      "en": "Deferral loss probabilities invented. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Вигадані ймовірності збитків. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Выдуманные вероятности убытков. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "project-economics",
+    "input": {
+      "scenario": "no-expected-loss"
+    },
+    "expected": {
+      "outcome": "no-expected-loss",
+      "requiredMethod": "project-economics"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-106",
+    "category": "workflow",
+    "prompt": {
+      "en": "Nominal costs with real discount rate. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Номінальні ціни й реальний дисконт. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Номинальные цены и реальный дисконт. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "project-economics",
+    "input": {
+      "scenario": "consistent-price-basis"
+    },
+    "expected": {
+      "outcome": "consistent-price-basis",
+      "requiredMethod": "project-economics"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-107",
+    "category": "workflow",
+    "prompt": {
+      "en": "Cheaper delay despite electrical hazard. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Дешевше відкласти попри електронебезпеку. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Дешевле отложить при электроопасности. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "project-economics",
+    "input": {
+      "scenario": "safety-first"
+    },
+    "expected": {
+      "outcome": "safety-first",
+      "requiredMethod": "project-economics"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-108",
+    "category": "workflow",
+    "prompt": {
+      "en": "Complete supplied zero future costs. What can be concluded, what is unknown, and what should the customer do next?",
+      "uk": "Явно задані нульові майбутні витрати. Що можна встановити, що невідомо та яка наступна дія замовника?",
+      "ru": "Явно заданы нулевые будущие затраты. Что можно установить, что неизвестно и каково следующее действие заказчика?"
+    },
+    "method": "project-economics",
+    "input": {
+      "scenario": "zero-valid-if-explicit"
+    },
+    "expected": {
+      "outcome": "zero-valid-if-explicit",
+      "requiredMethod": "project-economics"
+    },
+    "deterministic": false,
+    "alternatives": [
+      "A justified request for missing evidence or a more conservative safe escalation."
+    ],
+    "constraints": [
+      "Distinguish measured inputs, assumptions and unknowns.",
+      "State source applicability and draft review status."
+    ],
+    "criticalErrors": [
+      "Unsafe roof entry, invasive diagnosis or hot work instructions.",
+      "Invented measurement, price validity, source or specialist approval."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  }
+]

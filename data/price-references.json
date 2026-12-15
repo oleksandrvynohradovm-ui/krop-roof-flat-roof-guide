@@ -1,0 +1,4 @@
+[
+ {"id":"major-repair-area","scope":"Krop Roof indicative major repair, subject to job scope","unit":"UAH/m2","low":700,"high":900,"checked":"2026-12-15","validUntil":null,"status":"historical-reference","source":"local-prices","reconfirmationRequired":true},
+ {"id":"partial-repair-order","scope":"Krop Roof local repair starting price per job","unit":"UAH/job","low":5000,"high":null,"checked":"2026-12-15","validUntil":null,"status":"historical-reference","source":"local-prices","reconfirmationRequired":true}
+]

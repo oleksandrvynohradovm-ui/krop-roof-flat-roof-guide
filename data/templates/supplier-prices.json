@@ -1,0 +1,19 @@
+{
+  "id": null,
+  "project_id": null,
+  "record_status": "template",
+  "date": null,
+  "consent_for_publication": false,
+  "evidence": [],
+  "values": {
+    "material_id": null,
+    "supplier_id": null,
+    "pack_quantity": null,
+    "unit": null,
+    "price": null,
+    "currency": null,
+    "tax_basis": null,
+    "valid_from": null,
+    "valid_until": null
+  }
+}

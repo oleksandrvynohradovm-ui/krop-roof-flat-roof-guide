@@ -1,0 +1,15 @@
+{
+  "id": null,
+  "project_id": null,
+  "record_status": "template",
+  "date": null,
+  "consent_for_publication": false,
+  "evidence": [],
+  "values": {
+    "inspection_date": null,
+    "weather_event": null,
+    "observation": null,
+    "action": null,
+    "warranty_notice_date": null
+  }
+}

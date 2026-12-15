@@ -1,0 +1,17 @@
+{
+  "id": null,
+  "project_id": null,
+  "record_status": "template",
+  "date": null,
+  "consent_for_publication": false,
+  "evidence": [],
+  "values": {
+    "zone": null,
+    "symptom": null,
+    "classification": null,
+    "confirmed_cause": null,
+    "extent": null,
+    "unit": null,
+    "confirmed_by": null
+  }
+}

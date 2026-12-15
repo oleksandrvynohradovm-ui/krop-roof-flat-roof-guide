@@ -1,0 +1,14 @@
+{
+  "id": null,
+  "project_id": null,
+  "record_status": "template",
+  "date": null,
+  "consent_for_publication": false,
+  "evidence": [],
+  "values": {
+    "followup_date": null,
+    "recurrence": null,
+    "observation": null,
+    "intervention": null
+  }
+}
