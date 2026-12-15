@@ -11,6 +11,12 @@ Start with what you saw inside the garage. A useful report identifies the spot, 
 - **Change.** Describe what you could see on each visit, such as a damp patch at first and dripping later. If you saw it only once, say so.
 - **Photos.** If available, take a wide indoor view that shows the location and a closer view of the mark. Keep the date and time with each photo.
 
+## Could I try roofing mastic myself?
+
+For a small, identified defect, the owner may prefer to try a local repair with roofing mastic. Check the product label for compatibility with the existing covering. If all you know is that a patch of ceiling is wet, the place that needs attention is still unknown. If you have already tried mastic, record where you used it and whether the leak returned after rain.
+
+When comparing costs, use the retail price of the chosen product for a DIY materials budget. Krop Roof's [local repair starting price](../../data/prices/README.md) applies when hiring the crew for a repair.
+
 ## Example message to a roofer
 
 > I noticed a damp patch above the left corner of the garage door at 8 am after overnight rain. At noon it looked larger. I saw no dripping during either visit. I have two indoor photos taken at those times. Could you inspect the roof and advise what work it needs?
