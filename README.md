@@ -2,8 +2,9 @@
 
 A field guide in development for owners of flat roofs with bituminous felt membranes in Kropyvnytskyi and Kirovohrad Oblast, Ukraine. Start with a question. Each worksheet can be read on GitHub or shared by link in a chat.
 
-| Question | Draft worksheet |
+| Question | Draft guide or worksheet |
 | --- | --- |
+| How much might my garage roof repair cost? | [Garage repair estimate](guides/en/garage-roof-repair-cost.md) |
 | What area does my roof cover in plan? | [Roof area](methods/en/roof-area.md) |
 | How much surface belongs to each work item? | [Work quantities](methods/en/work-quantities.md) |
 | What price range follows from my quote? | [Repair range](methods/en/repair-range.md) |
