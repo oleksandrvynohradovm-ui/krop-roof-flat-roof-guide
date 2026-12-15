@@ -1,0 +1,13 @@
+questions:
+  - id: question-roof-area
+    method: methods/en/roof-area.md
+    cases: []
+  - id: question-work-quantities
+    method: methods/en/work-quantities.md
+    cases: []
+  - id: question-repair-range
+    method: methods/en/repair-range.md
+    cases: []
+  - id: question-leak-checklist
+    method: methods/en/leak-checklist.md
+    cases: []

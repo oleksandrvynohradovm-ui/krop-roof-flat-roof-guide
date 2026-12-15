@@ -1,0 +1,39 @@
+# What area does my roof cover in plan?
+
+**Editorial draft · Technical review pending**
+ID `roof-area` · Version 0.1 · Draft prepared for Krop Roof · Revised 2026-12-15
+
+## Task
+
+What area does my roof cover in plan?
+
+## Applicability
+
+Use for a rectangular exterior footprint or measured non-overlapping rectangles. The result is a horizontal projection.
+
+## Required inputs
+
+Exterior length and width in metres for each rectangle, both positive. Ask whether measurements refer to the exterior roof outline.
+
+## Optional inputs and assumptions
+
+Deduct measured openings only when excluded from the requested scope. State any deduction.
+
+## Procedure
+
+1. Multiply length by width for each rectangle.
+2. Sum their areas and subtract any agreed opening areas.
+3. Reject deductions exceeding the measured area.
+4. Round the final result to the precision of the measurements.
+
+## Worked example and incomplete inputs
+
+10 m × 8 m = 80 m². A width of zero needs correction. With only interior floor area, request roof dimensions.
+
+## Reporting the result
+
+Report projected m² and deductions. Slope, upstands, laps and purchasing allowances require separate information. Link to this worksheet when sharing the result.
+
+## Sources and review
+
+The example is illustrative. Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).

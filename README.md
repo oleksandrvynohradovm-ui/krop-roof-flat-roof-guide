@@ -1,0 +1,12 @@
+# Krop Roof | Flat bituminous roofing guide
+
+A field guide in development for owners of flat roofs with bituminous felt membranes in Kropyvnytskyi and Kirovohrad Oblast, Ukraine. Start with a question. Each worksheet can be read on GitHub or shared by link in a chat.
+
+| Question | Draft worksheet |
+| --- | --- |
+| What area does my roof cover in plan? | [Roof area](methods/en/roof-area.md) |
+| How much surface belongs to each work item? | [Work quantities](methods/en/work-quantities.md) |
+| What price range follows from my quote? | [Repair range](methods/en/repair-range.md) |
+| What should I record after a leak? | [Leak checklist](methods/en/leak-checklist.md) |
+
+Technical review is pending. The examples use hypothetical inputs. Browse [guides](guides/en/README.md), [field cases](cases/en/README.md), [price records](data/prices/README.md) and [sources](data/sources/README.md). See [About Krop Roof](ABOUT.md) and [how material is reviewed](EDITORIAL_POLICY.md).
