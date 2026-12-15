@@ -36,4 +36,4 @@ Summarise the observations, unknowns and questions for inspection. An indoor sta
 
 ## Sources and review
 
-The example is illustrative. Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).
+Water can travel from the entry point before it becomes visible inside. See the [local diagnostic source](../../data/sources/README.md#local-sources). Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).

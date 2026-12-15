@@ -1,7 +1,7 @@
 questions:
   - id: question-roof-area
     method: methods/en/roof-area.md
-    cases: [garage-adjoining-roof]
+    cases: [garage-adjoining-roof, shop-partial-renewal]
   - id: question-work-quantities
     method: methods/en/work-quantities.md
     cases: []

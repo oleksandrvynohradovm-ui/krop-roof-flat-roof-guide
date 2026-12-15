@@ -1,0 +1,9 @@
+# Why did the crew renew only part of a shop roof?
+
+Kropyvnytskyi, Ukraine · Field case reported by Krop Roof · Case ID `shop-partial-renewal`
+
+The inspection found worn covering and traces of earlier patches. The crew defined the limits of the section to renew, laid euroruberoid across it, and treated its edges and the junctions around ventilation outlets.
+
+The ten-year contractual warranty applied to the renewed section. The project report gives no area, final price or dated follow-up after rain. For a similar estimate, identify the repair boundary before measuring. [Roof area worksheet](../../methods/en/roof-area.md)
+
+[Original Krop Roof project report and photographs (Ukrainian)](https://krop-roof.com/cases/chastkove-perekryttia-pokrivli-sekond-khend-kovalivka)

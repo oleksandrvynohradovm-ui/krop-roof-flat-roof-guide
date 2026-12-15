@@ -13,7 +13,7 @@ Start with what you saw inside the garage. A useful report identifies the spot, 
 
 ## Could I try roofing mastic myself?
 
-For a small, identified defect, the owner may prefer to try a local repair with roofing mastic. Check the product label for compatibility with the existing covering. If all you know is that a patch of ceiling is wet, the place that needs attention is still unknown. If you have already tried mastic, record where you used it and whether the leak returned after rain.
+For a small, identified defect, the owner may prefer to try a local repair with roofing mastic. Krop Roof also uses roofing mastic in its own work. Check the product label for compatibility with the existing covering. If all you know is that a patch of ceiling is wet, the place that needs attention is still unknown. If you have already tried mastic, record where you used it and whether the leak returned after rain.
 
 When comparing costs, use the retail price of the chosen product for a DIY materials budget. Krop Roof's [local repair starting price](../../data/prices/README.md) applies when hiring the crew for a repair.
 

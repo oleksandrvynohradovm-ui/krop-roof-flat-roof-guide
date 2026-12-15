@@ -37,7 +37,7 @@ Sketch the strips for each layer. Use the actual roll width and length and the s
 
 ### Worked area for a 6 m by 5 m garage
 
-One layer covers a measured field of 6 × 5 = 30 m². Suppose seven continuous strips run along the 5 m side with a 0.10 m side lap. The six seams use an additional 6 × 5 × 0.10 = 3 m². The field therefore takes **33 m² of laid membrane**. This layout has no end joints. Trimming waste, upstands and details are outside this figure. Recalculate from the actual layout for each layer. [Manufacturer guidance and scope](../../data/sources/README.md#membrane-laps).
+One layer covers a measured field of 6 × 5 = 30 m². Suppose seven continuous strips run along the 5 m side with a 0.10 m side lap. The six seams use an additional 6 × 5 × 0.10 = 3 m². The field therefore takes **33 m² of laid membrane**. The [layout diagram](../../media/README.md#how-the-seam-allowance-is-counted) shows the six seams. This layout has no end joints. Trimming waste, upstands and details are outside this figure. Recalculate from the actual layout for each layer. [Manufacturer guidance and scope](../../data/sources/README.md#membrane-laps).
 
 ## Reporting the result
 

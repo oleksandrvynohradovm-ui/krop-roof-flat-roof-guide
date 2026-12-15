@@ -16,4 +16,6 @@
 
 In a Kropyvnytskyi apartment building, rainwater reached several rooms. The decisive finding was the condition of the covering: the crew found it too worn for patching, alongside damaged junctions and blocked drainage. That finding explains the scope on this particular building. [Apartment building inspection and repair](../../cases/en/apartment-building-roof-renewal.md)
 
+For a bounded repair, see the [shop roof case](../../cases/en/shop-partial-renewal.md).
+
 When reviewing your own estimate, ask the roofer which defect they found, what area they propose to repair and what the quoted total covers.
