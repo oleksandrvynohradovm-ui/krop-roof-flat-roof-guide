@@ -19,3 +19,13 @@ In a Kropyvnytskyi apartment building, rainwater reached several rooms. The deci
 For a bounded repair, see the [shop roof case](../../cases/en/shop-partial-renewal.md).
 
 When reviewing your own estimate, ask the roofer which defect they found, what area they propose to repair and what the quoted total covers.
+
+## Document record
+
+ID local-or-major-repair · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/local-or-major-repair.md) · [UK](../uk/local-or-major-repair.md) · [RU](../ru/local-or-major-repair.md)
+
+[local-prices](https://krop-roof.com/prices)

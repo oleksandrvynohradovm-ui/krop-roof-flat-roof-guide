@@ -54,3 +54,13 @@ List each quantity with its unit and scope. Report finished field area and membr
 ## Sources and review
 
 The example is illustrative. Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).
+
+## Document record
+
+ID work-quantities · en · v0.5 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/work-quantities.md) · [UK](../uk/work-quantities.md) · [RU](../ru/work-quantities.md)
+
+[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf)

@@ -9,3 +9,13 @@ Krop Roof renewed the whole flat roof with euroruberoid (bitumen-polymer roofing
 [Original project report and photographs, Krop Roof (Ukrainian)](https://krop-roof.com/cases/kapitalnyi-remont-pokrivli-osbb-vokzalna-16)
 
 [How to record indoor signs of a leak before inspection](../../methods/en/leak-checklist.md)
+
+## Document record
+
+ID apartment-building-roof-renewal · en · v0.1 · 2026-12-15
+
+Source-reported case. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/apartment-building-roof-renewal.md) · [UK](../uk/apartment-building-roof-renewal.md) · [RU](../ru/apartment-building-roof-renewal.md)
+
+[case-apartments](https://krop-roof.com/cases/kapitalnyi-remont-pokrivli-osbb-vokzalna-16)

@@ -43,3 +43,13 @@ Summarise the observations, unknowns and questions for inspection. An indoor sta
 ## Sources and review
 
 Water can travel from the entry point before it becomes visible inside. See the [local diagnostic source](../../data/sources/README.md#local-sources). Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).
+
+## Document record
+
+ID leak-checklist · en · v0.2 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/leak-checklist.md) · [UK](../uk/leak-checklist.md) · [RU](../ru/leak-checklist.md)
+
+[leak-observations](https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli)

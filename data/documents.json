@@ -11,7 +11,9 @@
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "onset-unknown"
+    ],
     "updated": "2026-12-15",
     "id": "leak-checklist",
     "kind": "method"
@@ -29,7 +31,11 @@
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "mastic-12",
+      "mastic-6",
+      "coverage-4"
+    ],
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method"
@@ -46,7 +52,10 @@
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "membrane-33",
+      "membrane-66"
+    ],
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method"
@@ -63,7 +72,10 @@
     "cluster": "budget",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "quote-overlap",
+      "itemised-6300"
+    ],
     "updated": "2026-12-15",
     "id": "quote-check",
     "kind": "method"
@@ -80,7 +92,11 @@
     "cluster": "budget",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "turnkey-30",
+      "outward-rounding",
+      "local-minimum"
+    ],
     "updated": "2026-12-15",
     "id": "repair-range",
     "kind": "method"
@@ -95,7 +111,11 @@
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "area-rectangle",
+      "area-opening",
+      "interior-area-unknown"
+    ],
     "updated": "2026-12-15",
     "id": "roof-area",
     "kind": "method"
@@ -112,7 +132,9 @@
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "interior-area-message"
+    ],
     "updated": "2026-12-15",
     "id": "roofer-enquiry",
     "kind": "method"
@@ -129,7 +151,10 @@
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
-    "examples": [],
+    "examples": [
+      "upstand-6",
+      "strips-2.8"
+    ],
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method"
@@ -287,5 +312,723 @@
     "updated": "2026-12-15",
     "id": "shop-partial-renewal",
     "kind": "case"
+  },
+  {
+    "id": "roofing-terms",
+    "path": "references/en/roofing-terms.md",
+    "kind": "reference",
+    "language": "en",
+    "cluster": "assemblies",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "reviewer": null,
+    "status": "draft",
+    "summary": "Terms and units for reading a flat roof estimate",
+    "sources": [
+      "membrane-laps",
+      "sheet-materials"
+    ],
+    "examples": []
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "methods/uk/leak-checklist.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Що записати після появи протікання?",
+    "version": "0.2",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "onset-unknown"
+    ],
+    "updated": "2026-12-15",
+    "id": "leak-checklist",
+    "kind": "method",
+    "sourceHash": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "methods/ru/leak-checklist.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Что записать после появления протечки?",
+    "version": "0.2",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "onset-unknown"
+    ],
+    "updated": "2026-12-15",
+    "id": "leak-checklist",
+    "kind": "method",
+    "sourceHash": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2"
+  },
+  {
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage"
+    ],
+    "path": "methods/uk/mastic-quantity.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Як розрахувати витрату покрівельної мастики?",
+    "version": "0.1",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "mastic-12",
+      "mastic-6",
+      "coverage-4"
+    ],
+    "updated": "2026-12-15",
+    "id": "mastic-quantity",
+    "kind": "method",
+    "sourceHash": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d"
+  },
+  {
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage"
+    ],
+    "path": "methods/ru/mastic-quantity.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Как рассчитать расход кровельной мастики?",
+    "version": "0.1",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "mastic-12",
+      "mastic-6",
+      "coverage-4"
+    ],
+    "updated": "2026-12-15",
+    "id": "mastic-quantity",
+    "kind": "method",
+    "sourceHash": "e0a6595a0bf9576599d9e0f4ae7a20386fdcbbd72cbb306b445d527dea31642d"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "methods/uk/membrane-quantity.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Скільки євроруберойду потрібно на покрівлю?",
+    "version": "0.1",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "membrane-33",
+      "membrane-66"
+    ],
+    "updated": "2026-12-15",
+    "id": "membrane-quantity",
+    "kind": "method",
+    "sourceHash": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "methods/ru/membrane-quantity.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Сколько еврорубероида нужно на кровлю?",
+    "version": "0.1",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "membrane-33",
+      "membrane-66"
+    ],
+    "updated": "2026-12-15",
+    "id": "membrane-quantity",
+    "kind": "method",
+    "sourceHash": "e5dde8788633d8da1413f9c7d59380c000a4109db3fa6c94917c654d789b6a9f"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "methods/uk/quote-check.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Як перевірити кошторис ремонту даху?",
+    "version": "0.1",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "quote-overlap",
+      "itemised-6300"
+    ],
+    "updated": "2026-12-15",
+    "id": "quote-check",
+    "kind": "method",
+    "sourceHash": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "methods/ru/quote-check.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Как проверить смету ремонта крыши?",
+    "version": "0.1",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "quote-overlap",
+      "itemised-6300"
+    ],
+    "updated": "2026-12-15",
+    "id": "quote-check",
+    "kind": "method",
+    "sourceHash": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "methods/uk/repair-range.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Як оцінити вартість ремонту покрівлі?",
+    "version": "0.7",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "turnkey-30",
+      "outward-rounding",
+      "local-minimum"
+    ],
+    "updated": "2026-12-15",
+    "id": "repair-range",
+    "kind": "method",
+    "sourceHash": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "methods/ru/repair-range.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Как оценить стоимость ремонта кровли?",
+    "version": "0.7",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "turnkey-30",
+      "outward-rounding",
+      "local-minimum"
+    ],
+    "updated": "2026-12-15",
+    "id": "repair-range",
+    "kind": "method",
+    "sourceHash": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b"
+  },
+  {
+    "sources": [],
+    "path": "methods/uk/roof-area.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Як розрахувати площу плоскої покрівлі?",
+    "version": "0.4",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "area-rectangle",
+      "area-opening",
+      "interior-area-unknown"
+    ],
+    "updated": "2026-12-15",
+    "id": "roof-area",
+    "kind": "method",
+    "sourceHash": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c"
+  },
+  {
+    "sources": [],
+    "path": "methods/ru/roof-area.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Как рассчитать площадь плоской кровли?",
+    "version": "0.4",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "area-rectangle",
+      "area-opening",
+      "interior-area-unknown"
+    ],
+    "updated": "2026-12-15",
+    "id": "roof-area",
+    "kind": "method",
+    "sourceHash": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "methods/uk/roofer-enquiry.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Як підготувати звернення до покрівельника?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "interior-area-message"
+    ],
+    "updated": "2026-12-15",
+    "id": "roofer-enquiry",
+    "kind": "method",
+    "sourceHash": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "methods/ru/roofer-enquiry.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Как подготовить обращение к кровельщику?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "interior-area-message"
+    ],
+    "updated": "2026-12-15",
+    "id": "roofer-enquiry",
+    "kind": "method",
+    "sourceHash": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "methods/uk/work-quantities.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Як відокремити площу покриття від примикань?",
+    "version": "0.5",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [
+      "upstand-6",
+      "strips-2.8"
+    ],
+    "updated": "2026-12-15",
+    "id": "work-quantities",
+    "kind": "method",
+    "sourceHash": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "methods/ru/work-quantities.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Как отделить площадь покрытия от примыканий?",
+    "version": "0.5",
+    "cluster": "measurements",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [
+      "upstand-6",
+      "strips-2.8"
+    ],
+    "updated": "2026-12-15",
+    "id": "work-quantities",
+    "kind": "method",
+    "sourceHash": "676f7a710ea2ff81f6265915b9d469f1365b19738154ed6fb733c1dfd05a1262"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "guides/uk/garage-leak-after-rain.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Що повідомити майстру про пляму після дощу?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-leak-after-rain",
+    "kind": "guide",
+    "sourceHash": "47d97a7aae85ce8e9aebd3f3c4f198d58545b57f7419141196f70e078628695d"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "guides/ru/garage-leak-after-rain.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Что сообщить мастеру о пятне после дождя?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-leak-after-rain",
+    "kind": "guide",
+    "sourceHash": "47d97a7aae85ce8e9aebd3f3c4f198d58545b57f7419141196f70e078628695d"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "guides/uk/garage-roof-repair-cost.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Скільки коштує ремонт даху гаража?",
+    "version": "0.1",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-roof-repair-cost",
+    "kind": "guide",
+    "sourceHash": "93604ea966cc001e66f0a829e2f4d4290d0fef95e0c11d81b2ce627cd5fe3f4e"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "guides/ru/garage-roof-repair-cost.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Сколько стоит ремонт крыши гаража?",
+    "version": "0.1",
+    "cluster": "budget",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-roof-repair-cost",
+    "kind": "guide",
+    "sourceHash": "93604ea966cc001e66f0a829e2f4d4290d0fef95e0c11d81b2ce627cd5fe3f4e"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "guides/uk/local-or-major-repair.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Локальний ремонт чи повне перекриття?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "local-or-major-repair",
+    "kind": "guide",
+    "sourceHash": "239a6fdbb54689e63be5d54f47554230aabce81541d2fb63e41d87c2e8caf0f7"
+  },
+  {
+    "sources": [
+      "local-prices"
+    ],
+    "path": "guides/ru/local-or-major-repair.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Локальный ремонт или полное перекрытие?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "local-or-major-repair",
+    "kind": "guide",
+    "sourceHash": "239a6fdbb54689e63be5d54f47554230aabce81541d2fb63e41d87c2e8caf0f7"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "guides/uk/roof-junctions.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Що таке примикання покрівлі?",
+    "version": "0.1",
+    "cluster": "assemblies",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roof-junctions",
+    "kind": "guide",
+    "sourceHash": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198"
+  },
+  {
+    "sources": [
+      "membrane-laps"
+    ],
+    "path": "guides/ru/roof-junctions.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Что такое примыкания кровли?",
+    "version": "0.1",
+    "cluster": "assemblies",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roof-junctions",
+    "kind": "guide",
+    "sourceHash": "9eceae915a8b3e83082351913e148419cb684e01b934440ce03ab111637c5198"
+  },
+  {
+    "sources": [
+      "sheet-materials",
+      "mastic-compatibility"
+    ],
+    "path": "guides/uk/roofing-materials.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Які матеріали вказати в кошторисі покрівлі?",
+    "version": "0.1",
+    "cluster": "assemblies",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roofing-materials",
+    "kind": "guide",
+    "sourceHash": "2c7e68f1e21d7b6165dccc4600c05456a37fdddbe7df59a076bfee79c7117776"
+  },
+  {
+    "sources": [
+      "sheet-materials",
+      "mastic-compatibility"
+    ],
+    "path": "guides/ru/roofing-materials.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Какие материалы указать в кровельной смете?",
+    "version": "0.1",
+    "cluster": "assemblies",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "roofing-materials",
+    "kind": "guide",
+    "sourceHash": "2c7e68f1e21d7b6165dccc4600c05456a37fdddbe7df59a076bfee79c7117776"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "guides/uk/why-flat-roofs-leak.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Чому плоска покрівля тече після дощу?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "why-flat-roofs-leak",
+    "kind": "guide",
+    "sourceHash": "ccebace3c3cada3dd856213503c08deccc1d04a5ae6dc5033fd76b2b14d29c11"
+  },
+  {
+    "sources": [
+      "leak-observations"
+    ],
+    "path": "guides/ru/why-flat-roofs-leak.md",
+    "status": "draft",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Почему плоская кровля течёт после дождя?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "why-flat-roofs-leak",
+    "kind": "guide",
+    "sourceHash": "ccebace3c3cada3dd856213503c08deccc1d04a5ae6dc5033fd76b2b14d29c11"
+  },
+  {
+    "sources": [
+      "case-apartments"
+    ],
+    "path": "cases/uk/apartment-building-roof-renewal.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Чому будинку ОСББ відновили всю покрівлю?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "apartment-building-roof-renewal",
+    "kind": "case",
+    "sourceHash": "f54eed09f3c920f3a09ee13a810caed013976af6960e046fa6228c6ff33810e2"
+  },
+  {
+    "sources": [
+      "case-apartments"
+    ],
+    "path": "cases/ru/apartment-building-roof-renewal.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Почему дому ОСМД восстановили всю кровлю?",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "apartment-building-roof-renewal",
+    "kind": "case",
+    "sourceHash": "f54eed09f3c920f3a09ee13a810caed013976af6960e046fa6228c6ff33810e2"
+  },
+  {
+    "sources": [
+      "case-garage"
+    ],
+    "path": "cases/uk/garage-adjoining-roof.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Гараж: вода зі сторони сусідньої покрівлі",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-adjoining-roof",
+    "kind": "case",
+    "sourceHash": "5819f04a27621e4a5754ac1820fb72d87a929c0b57e713a9545072e0fea805d4"
+  },
+  {
+    "sources": [
+      "case-garage"
+    ],
+    "path": "cases/ru/garage-adjoining-roof.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Гараж: вода со стороны соседней кровли",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "garage-adjoining-roof",
+    "kind": "case",
+    "sourceHash": "5819f04a27621e4a5754ac1820fb72d87a929c0b57e713a9545072e0fea805d4"
+  },
+  {
+    "sources": [
+      "case-shop"
+    ],
+    "path": "cases/uk/shop-partial-renewal.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Часткове відновлення даху магазину",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "uk",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "shop-partial-renewal",
+    "kind": "case",
+    "sourceHash": "6739253146ffd40a006b7635906082ce071620f52980e201693724a8a63f35fc"
+  },
+  {
+    "sources": [
+      "case-shop"
+    ],
+    "path": "cases/ru/shop-partial-renewal.md",
+    "status": "source-reported",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "summary": "Частичное восстановление крыши магазина",
+    "version": "0.1",
+    "cluster": "diagnosis",
+    "reviewer": null,
+    "language": "ru",
+    "examples": [],
+    "updated": "2026-12-15",
+    "id": "shop-partial-renewal",
+    "kind": "case",
+    "sourceHash": "6739253146ffd40a006b7635906082ce071620f52980e201693724a8a63f35fc"
+  },
+  {
+    "id": "roofing-terms",
+    "path": "references/uk/roofing-terms.md",
+    "kind": "reference",
+    "language": "uk",
+    "cluster": "assemblies",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "reviewer": null,
+    "status": "draft",
+    "summary": "Терміни для читання кошторису покрівлі",
+    "sources": [
+      "membrane-laps",
+      "sheet-materials"
+    ],
+    "examples": [],
+    "sourceHash": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82"
+  },
+  {
+    "id": "roofing-terms",
+    "path": "references/ru/roofing-terms.md",
+    "kind": "reference",
+    "language": "ru",
+    "cluster": "assemblies",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "Krop Roof reported practice; AI-assisted editorial preparation",
+    "reviewer": null,
+    "status": "draft",
+    "summary": "Термины для чтения кровельной сметы",
+    "sources": [
+      "membrane-laps",
+      "sheet-materials"
+    ],
+    "examples": [],
+    "sourceHash": "99d36384ecb528f9953b57e578b3a8994a941ffbb4ee58ff790005dc38a35f82"
   }
 ]

@@ -24,3 +24,13 @@ When comparing costs, use the retail price of the chosen product for a DIY mater
 Use this as a model and replace the details with your own observations. The inspection can then establish the likely source and repair scope. [Observation worksheet](../../methods/en/leak-checklist.md)
 
 [Field example: water reaching a garage wall from an adjoining roof](../../cases/en/garage-adjoining-roof.md)
+
+## Document record
+
+ID garage-leak-after-rain · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/garage-leak-after-rain.md) · [UK](../uk/garage-leak-after-rain.md) · [RU](../ru/garage-leak-after-rain.md)
+
+[leak-observations](https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli)

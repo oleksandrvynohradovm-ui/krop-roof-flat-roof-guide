@@ -34,3 +34,13 @@ For itemised work, 30 m² × 100 UAH/m² labour + 33 m² × 100 UAH/m² membrane
 ## Reporting and sources
 
 Return the reconstructed amount for the supported lines, discrepancies, possible overlapping inclusions and questions to resolve. [Repair range](repair-range.md) gives matching-unit calculations and [price records](../../data/prices/README.md) give dated regional references. Technical reviewer and approval date are pending.
+
+## Document record
+
+ID quote-check · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/quote-check.md) · [UK](../uk/quote-check.md) · [RU](../ru/quote-check.md)
+
+[local-prices](https://krop-roof.com/prices)

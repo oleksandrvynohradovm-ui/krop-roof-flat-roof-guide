@@ -49,3 +49,13 @@ Report projected m² and deductions. Slope, upstands, laps and purchasing allowa
 ## Sources and review
 
 The example is illustrative. Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).
+
+## Document record
+
+ID roof-area · en · v0.4 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/roof-area.md) · [UK](../uk/roof-area.md) · [RU](../ru/roof-area.md)
+
+[Measurement inputs and provenance](../../DATA_DICTIONARY.md)

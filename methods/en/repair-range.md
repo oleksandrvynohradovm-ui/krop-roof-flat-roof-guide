@@ -54,3 +54,13 @@ State scenario, quote date, units, exclusions and estimate range. Site findings 
 ## Sources and review
 
 The example is illustrative. Technical reviewer and approval date are pending. Verify the inputs against the relevant measurements, observations or dated quote. [Source register](../../data/sources/README.md).
+
+## Document record
+
+ID repair-range · en · v0.7 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/repair-range.md) · [UK](../uk/repair-range.md) · [RU](../ru/repair-range.md)
+
+[local-prices](https://krop-roof.com/prices)

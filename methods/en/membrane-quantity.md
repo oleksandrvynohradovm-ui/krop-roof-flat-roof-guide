@@ -33,3 +33,13 @@ A field area of 30 m² alone leaves strip direction, seam lengths and consumptio
 ## Reporting and sources
 
 State m² for each layer, total, assumptions, measurement precision and exclusions. Keep finished roof area available for the turnkey price calculation. The example uses a 100 mm side lap. The manufacturer detail lists 80–100 mm sides and at least 150 mm ends for its assembly. Confirm the relevant assembly on the job. [Manufacturer detail and applicability](../../data/sources/README.md#membrane-laps). Technical reviewer and approval date are pending.
+
+## Document record
+
+ID membrane-quantity · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/membrane-quantity.md) · [UK](../uk/membrane-quantity.md) · [RU](../ru/membrane-quantity.md)
+
+[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf)

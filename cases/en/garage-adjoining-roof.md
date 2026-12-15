@@ -9,3 +9,13 @@ The crew laid one layer of euroruberoid (bitumen-polymer roofing membrane) and c
 For a similar measurement, include the adjoining strip once when measuring to the outer edge of the proposed covering. [Roof area worksheet](../../methods/en/roof-area.md)
 
 [Original project report and photographs, Krop Roof (Ukrainian)](https://krop-roof.com/cases/perekryttia-pokrivli-harazha-v-odyn-shar)
+
+## Document record
+
+ID garage-adjoining-roof · en · v0.1 · 2026-12-15
+
+Source-reported case. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/garage-adjoining-roof.md) · [UK](../uk/garage-adjoining-roof.md) · [RU](../ru/garage-adjoining-roof.md)
+
+[case-garage](https://krop-roof.com/cases/perekryttia-pokrivli-harazha-v-odyn-shar)

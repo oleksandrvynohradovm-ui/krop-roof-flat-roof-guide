@@ -73,7 +73,7 @@ export function build(root) {
 
 export function outputs(root) {
   const entries = build(root);
-  const catalog = JSON.stringify({ schemaVersion: 1, repository: repoUrl, documents: entries }, null, 2) + '\n';
+  const catalog = JSON.stringify({ schemaVersion: 1, repository: repoUrl, sources: json(root, 'data/sources.json'), documents: entries }, null, 2) + '\n';
   const index = '# Document catalogue\n\nGenerated from [document metadata](data/documents.json). Language code uk means Ukrainian. Draft status indicates technical approval is pending.\n\n| Document | Language | Cluster | Status |\n| --- | --- | --- | --- |\n' + entries.map(item => `| [${item.title}](${item.path}) | ${item.language} | ${item.cluster} | ${item.status} |`).join('\n') + '\n';
   return { 'catalog.json': catalog, 'CATALOG.md': index };
 }

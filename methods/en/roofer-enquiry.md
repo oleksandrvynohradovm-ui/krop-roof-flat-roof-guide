@@ -34,3 +34,13 @@ With only “the roof leaks,” ask for building type and approximate location. 
 ## Reporting and sources
 
 Return the ready-to-send text and a short list of unresolved questions. [Observation method](leak-checklist.md) and [Krop Roof diagnostic source](../../data/sources/README.md#local-sources) support the information collected. Technical reviewer and approval date are pending.
+
+## Document record
+
+ID roofer-enquiry · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/roofer-enquiry.md) · [UK](../uk/roofer-enquiry.md) · [RU](../ru/roofer-enquiry.md)
+
+[leak-observations](https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli)

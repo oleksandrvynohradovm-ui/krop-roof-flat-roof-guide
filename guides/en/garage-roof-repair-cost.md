@@ -19,3 +19,13 @@ The roofer measures to the planned edge of the new covering. If that edge extend
 Before agreeing a total, ask the roofer to write down the measured area, the rate for your job and which parts of the old covering will be removed. If the inspection changes the scope, ask for the revised total.
 
 [How to measure roof area](../../methods/en/roof-area.md) · [How to check the price calculation](../../methods/en/repair-range.md)
+
+## Document record
+
+ID garage-roof-repair-cost · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/garage-roof-repair-cost.md) · [UK](../uk/garage-roof-repair-cost.md) · [RU](../ru/garage-roof-repair-cost.md)
+
+[local-prices](https://krop-roof.com/prices)

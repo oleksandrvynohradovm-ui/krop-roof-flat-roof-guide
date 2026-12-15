@@ -15,3 +15,13 @@ For mastic, identify the detail being repaired and check that the product data s
 ## Read the price basis
 
 A turnkey quote may already include both materials. Apply the agreed rate to the stated chargeable area and count included materials once. For a materials-only estimate, use the actual pack size and dated supplier price. [Repair estimate](../../methods/en/repair-range.md)
+
+## Document record
+
+ID roofing-materials · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/roofing-materials.md) · [UK](../uk/roofing-materials.md) · [RU](../ru/roofing-materials.md)
+
+[sheet-materials](https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia) · [mastic-compatibility](https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf)

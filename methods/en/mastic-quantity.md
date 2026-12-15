@@ -34,3 +34,13 @@ An unknown product leaves consumption unresolved. A zero coverage is invalid. A 
 ## Reporting and sources
 
 State product reference, rate basis, treatment dimensions, quantity unit, coats, allowance and optional pack count. The pack estimate excludes undocumented losses. [Compatibility source and limitations](../../data/sources/README.md#mastic-compatibility). Technical reviewer and approval date are pending.
+
+## Document record
+
+ID mastic-quantity · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/mastic-quantity.md) · [UK](../uk/mastic-quantity.md) · [RU](../ru/mastic-quantity.md)
+
+[mastic-compatibility](https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf) · [mastic-coverage](https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html)

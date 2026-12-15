@@ -9,3 +9,13 @@ For example, 20 m of wall treated to a measured height of 0.30 m gives 6 m² of 
 Ask which detail from the installation manual applies to your roof. The required height, reinforcement and termination depend on the selected assembly. The 0.30 m height above is a measurement example.
 
 In the [apartment building case](../../cases/en/apartment-building-roof-renewal.md), the inspection found damaged junctions as well as worn covering. The case illustrates why the main surface alone may not describe the full repair scope.
+
+## Document record
+
+ID roof-junctions · en · v0.1 · 2026-12-15
+
+Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
+
+[EN](../en/roof-junctions.md) · [UK](../uk/roof-junctions.md) · [RU](../ru/roof-junctions.md)
+
+[membrane-laps](https://www.sweetondale.ua/upload/iblock/aab/12345zb.pdf)
