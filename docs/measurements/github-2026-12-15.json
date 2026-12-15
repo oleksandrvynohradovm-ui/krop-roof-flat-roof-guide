@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-15T19:13:34.284Z",
+  "target": "oleksandrvynohradovm-ui/krop-roof-flat-roof-guide",
+  "provider": "GitHub repository search API",
+  "results": [
+    {
+      "query": "repo:oleksandrvynohradovm-ui/krop-roof-flat-roof-guide",
+      "status": 200,
+      "measured": true,
+      "incomplete": false,
+      "total": 1,
+      "targetPositionOnPage": 1,
+      "firstResults": [
+        "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide"
+      ]
+    },
+    {
+      "query": "flat-roof in:topics user:oleksandrvynohradovm-ui",
+      "status": 200,
+      "measured": true,
+      "incomplete": false,
+      "total": 1,
+      "targetPositionOnPage": 1,
+      "firstResults": [
+        "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide"
+      ]
+    },
+    {
+      "query": "roofing mastic in:readme",
+      "status": 200,
+      "measured": true,
+      "incomplete": false,
+      "total": 9,
+      "targetPositionOnPage": 1,
+      "firstResults": [
+        "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide",
+        "https://github.com/ZuperCX/zuper-importer",
+        "https://github.com/cmc0619/icf-product-guide-2026",
+        "https://github.com/morales451/CRM",
+        "https://github.com/JakeWhiteArchitecture/CladForge"
+      ]
+    },
+    {
+      "query": "euroruberoid in:readme",
+      "status": 200,
+      "measured": true,
+      "incomplete": false,
+      "total": 1,
+      "targetPositionOnPage": 1,
+      "firstResults": [
+        "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide"
+      ]
+    }
+  ]
+}

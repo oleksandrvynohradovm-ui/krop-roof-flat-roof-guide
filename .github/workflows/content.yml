@@ -30,6 +30,10 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/check-external.mjs
+        id: external
+        continue-on-error: true
+      - if: steps.external.outcome == 'failure'
+        run: echo '::warning::External source checks found inaccessible URLs. Review external-links-report before using the affected sources.'
       - run: node scripts/visibility.mjs
         if: always()
         env:

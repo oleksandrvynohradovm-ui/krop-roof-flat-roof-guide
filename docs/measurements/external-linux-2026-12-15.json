@@ -1,0 +1,67 @@
+{
+  "checked": "2026-12-15T19:16:09.049Z",
+  "results": [
+    {
+      "url": "https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf",
+      "ok": false,
+      "error": "fetch failed",
+      "cause": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+      "fallbackError": "Command failed: curl --head --location --silent --show-error --max-time 15 --output /dev/null --write-out %{http_code} https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf\ncurl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n"
+    },
+    {
+      "url": "https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf",
+      "status": 200,
+      "finalUrl": "https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf",
+      "ok": true
+    },
+    {
+      "url": "https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html",
+      "status": 200,
+      "finalUrl": "https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/prices",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/prices",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/blog/ruberoid-chy-yevroruberoid-riznytsia",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/cases/perekryttia-pokrivli-harazha-v-odyn-shar",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/cases/perekryttia-pokrivli-harazha-v-odyn-shar",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/cases/kapitalnyi-remont-pokrivli-osbb-vokzalna-16",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/cases/kapitalnyi-remont-pokrivli-osbb-vokzalna-16",
+      "ok": true
+    },
+    {
+      "url": "https://krop-roof.com/cases/chastkove-perekryttia-pokrivli-sekond-khend-kovalivka",
+      "status": 200,
+      "finalUrl": "https://krop-roof.com/cases/chastkove-perekryttia-pokrivli-sekond-khend-kovalivka",
+      "ok": true
+    },
+    {
+      "url": "https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf#page=94",
+      "ok": false,
+      "error": "fetch failed",
+      "cause": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+      "fallbackError": "Command failed: curl --head --location --silent --show-error --max-time 15 --output /dev/null --write-out %{http_code} https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf#page=94\ncurl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n"
+    }
+  ]
+}

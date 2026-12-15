@@ -1,13 +1,18 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { devNull } from 'node:os';
 
 const sources = JSON.parse(readFileSync('data/sources.json', 'utf8'));
-const documents = JSON.parse(readFileSync('catalog.json', 'utf8')).documents;
 const urls = new Set(sources.map(source => source.url));
-for (const document of documents) {
-  const text = readFileSync(document.path, 'utf8');
-  for (const match of text.matchAll(/\]\((https?:\/\/[^\s)]+)\)/g)) urls.add(match[1]);
+function markdownFiles(directory) {
+  return readdirSync(directory, { withFileTypes: true }).filter(entry => !['.git', 'node_modules'].includes(entry.name)).flatMap(entry => {
+    const path = `${directory}/${entry.name}`;
+    return entry.isDirectory() ? markdownFiles(path) : path.endsWith('.md') ? [path] : [];
+  });
+}
+for (const path of markdownFiles('.')) {
+  const text = readFileSync(path, 'utf8');
+  for (const match of text.matchAll(/\]\((https?:\/\/[^\s)]+)\)/g)) urls.add(match[1].split('#')[0]);
 }
 const results = [];
 for (const url of urls) {
