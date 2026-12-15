@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { calculate } from './calculations.mjs';
-import { loadJson, validateJson } from './validate-data.mjs';
+import { loadJson, validateJson, validateFieldRecords } from './validate-data.mjs';
 
 const tasks=loadJson('benchmarks/tasks.json');
 test('at least 100 structured benchmarks reference valid methods and sources',()=>{
@@ -26,8 +26,13 @@ for(const task of tasks.filter(item=>item.deterministic)){
 test('invalid material unit is rejected',()=>{
  assert.throws(()=>calculate({operation:'consumption',area:4,rate:1,basis:'complete',unit:'unknown'}));
 });
+test('overflow cannot become a finite-looking estimate',()=>{
+ assert.throws(()=>calculate({operation:'area',length:1e308,width:1e308}));
+ assert.throws(()=>calculate({operation:'coverage',area:1e308,coverage:1e-308}));
+});
 test('field datasets satisfy consent and publication schema',()=>{
  const data=loadJson('data/field-datasets.json');validateJson(loadJson('schemas/field-datasets.schema.json'),data);
+ validateFieldRecords(data);
 });
 test('unconsented or negative production records are rejected',()=>{
  const data=loadJson('data/field-datasets.json');

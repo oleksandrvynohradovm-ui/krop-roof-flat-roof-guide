@@ -1,6 +1,10 @@
 const finite = value => typeof value === 'number' && Number.isFinite(value);
 const positive = value => finite(value) && value > 0;
 const nonnegative = value => finite(value) && value >= 0;
+function numericResult(value, unit) {
+  if (!finite(value)) throw Error('Calculation result exceeds supported numeric range');
+  return { value, unit };
+}
 
 function decimalFraction(value) {
   const [mantissa, exponent = '0'] = String(value).toLowerCase().split('e');
@@ -36,17 +40,17 @@ export function calculate(input) {
     case 'area': {
       const { length, width, opening = 0 } = input;
       if (![length, width].every(positive) || !nonnegative(opening) || opening > length * width) return invalid();
-      return { value: length * width - opening, unit: 'm2' };
+      return numericResult(length * width - opening, 'm2');
     }
     case 'consumption': {
       const { area, rate, coats, basis } = input;
       if (![area, rate].every(positive) || !['per-coat', 'complete'].includes(basis) || !['kg', 'L'].includes(input.unit)) return invalid();
       if (basis === 'per-coat' && (!Number.isInteger(coats) || coats < 1)) return invalid();
-      return { value: area * rate * (basis === 'per-coat' ? coats : 1), unit: input.unit };
+      return numericResult(area * rate * (basis === 'per-coat' ? coats : 1), input.unit);
     }
     case 'coverage': {
       if (![input.area, input.coverage].every(positive)) return invalid();
-      return { value: input.area / input.coverage, unit: 'L' };
+      return numericResult(input.area / input.coverage, 'L');
     }
     case 'packs': {
       if (![input.quantity, input.packSize].every(positive)) return invalid();
@@ -55,11 +59,11 @@ export function calculate(input) {
     case 'membrane': {
       const { field, seamLength, lap, layers } = input;
       if (!positive(field) || !nonnegative(seamLength) || !nonnegative(lap) || !Number.isInteger(layers) || layers < 1) return invalid();
-      return { value: (field + seamLength * lap) * layers, unit: 'm2' };
+      return numericResult((field + seamLength * lap) * layers, 'm2');
     }
     case 'removal': {
       if (![input.area, input.thickness, input.density].every(positive)) return invalid();
-      return { value: input.area * input.thickness * input.density, unit: 'kg' };
+      return numericResult(input.area * input.thickness * input.density, 'kg');
     }
     case 'price': {
       if (!positive(input.area) || !nonnegative(input.low) || !nonnegative(input.high) || input.low > input.high) return invalid();
@@ -67,7 +71,7 @@ export function calculate(input) {
     }
     case 'lcc': {
       if (!finite(input.discount) || input.discount <= -1 || !Array.isArray(input.cashflows) || !input.cashflows.length || !input.cashflows.every(finite)) return invalid();
-      return { value: input.cashflows.reduce((total, cost, year) => total + cost / (1 + input.discount) ** year, 0), unit: 'UAH' };
+      return numericResult(input.cashflows.reduce((total, cost, year) => total + cost / (1 + input.discount) ** year, 0), 'UAH');
     }
     case 'cut-packing': {
       const { stockLength, cuts } = input;

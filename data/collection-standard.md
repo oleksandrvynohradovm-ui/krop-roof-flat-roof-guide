@@ -1,5 +1,7 @@
 # Field data collection standard
 
+[EN](collection-standard.md) · [UK](collection-standard.uk.md) · [RU](collection-standard.ru.md)
+
 Eight empty collections in field-datasets.json cover repair cost, material usage, defects, repair outcomes, productivity, material properties, supplier prices and operational follow-up. The field schema and templates define the required units and unknown markers. Templates are deliberately marked template and are not observed production records.
 
 Use stable project and zone IDs, approximate region and building type. Keep names, exact addresses, contacts, private invoices and photo location metadata outside public records. Publication requires documented consent and de-identification. Link the evidence through permitted public references or a de-identified evidence record. A reported case and an invoice-backed measured record have different evidence strength.

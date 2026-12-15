@@ -318,9 +318,15 @@
               ]
             },
             "classification": {
-              "type": [
-                "string",
-                "null"
+              "enum": [
+                "ingress",
+                "blister",
+                "crack",
+                "delamination",
+                "ponding",
+                "possible-condensation",
+                "unknown",
+                null
               ]
             },
             "confirmed_cause": {

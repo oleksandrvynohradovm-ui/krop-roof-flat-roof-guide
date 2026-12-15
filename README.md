@@ -45,4 +45,4 @@ Synthetic calculations are labelled examples. Product-specific figures cite the 
 
 The catalogue records language alternatives, versions, review status, source IDs, content hashes and direct/raw URLs. Automated checks validate links, source references and translation revisions. [Search audit](docs/discovery-audit.md) · [Implementation results](docs/optimization-results.md) · [Visibility measurement](docs/visibility.md) · [Control examples](checks/README.md).
 
-[Decision support audit](docs/decision-support-audit.md) · [Lifecycle coverage](docs/lifecycle-coverage.md) · [Methodology standard](docs/methodology-standard.md) · [108-task Roofing AI Benchmark](benchmarks/README.md) · [Field data collection](data/collection-standard.md) · [Evidence blockers](docs/blockers.md).
+[Decision support audit](docs/decision-support-audit.md) · [Comparative results](docs/decision-support-results.md) · [Lifecycle coverage](docs/lifecycle-coverage.md) · [Methodology standard](docs/methodology-standard.md) · [108-task Roofing AI Benchmark](benchmarks/README.md) · [Field data collection](data/collection-standard.md) · [Evidence blockers](docs/blockers.md).

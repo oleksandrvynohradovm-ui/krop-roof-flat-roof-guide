@@ -39,4 +39,4 @@
 - [Выбор технологии ремонта](workflows/ru/technology-selection.md)
 - [Приёмка и эксплуатация кровли](workflows/ru/acceptance-and-operation.md)
 
-[Roofing AI Benchmark](benchmarks/README.md) · [Data](data/collection-standard.md)
+[Roofing AI Benchmark](benchmarks/README.ru.md) · [Data](data/collection-standard.ru.md)

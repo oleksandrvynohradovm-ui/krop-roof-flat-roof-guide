@@ -216,9 +216,9 @@
       ]
     ],
     "examples": [
-      "For the 6 × 5 m example with 1 × 10 m stock and 0.10 m side laps, seven 5 m cuts require four rolls: 40 m² purchased, 33 m² laid, and 7 m² split between a 5 m² full-width remainder and a 2 m² side offcut if both are retained. Fixed lengths [6,6,4,4] pack into two 10 m rolls. A cut longer than stock needs a joint plan.",
-      "Для прикладу 6 × 5 м, рулонів 1 × 10 м і напусків 0.10 м сім відрізків по 5 м потребують чотирьох рулонів: 40 м² закупівлі, 33 м² укладання та 7 м² залишків — 5 м² повноширинного й 2 м² бокового, якщо обидва збережені. Довжини [6,6,4,4] пакуються у два рулони по 10 м. Довший за рулон відрізок потребує плану стику.",
-      "Для примера 6 × 5 м, рулонов 1 × 10 м и нахлёстов 0.10 м семь отрезков по 5 м требуют четырёх рулонов: 40 м² закупки, 33 м² укладки и 7 м² остатков — 5 м² полноширинного и 2 м² бокового, если оба сохранены. Длины [6,6,4,4] упаковываются в два рулона по 10 м. Отрезок длиннее рулона требует плана стыка."
+      "For the 6 × 5 m example with 1 × 10 m stock and 0.10 m side laps, seven 5 m cuts require four rolls: 40 m² purchased, 33 m² laid, and 7 m² split between a 5 m² full-width remainder and a 2 m² side offcut if both are retained. Fixed lengths [6,6,4,4] pack into two 10 m rolls. A cut longer than stock needs a joint plan. In the opposite direction, six continuous 6 m cuts require six rolls when end joints are excluded; four rolls is preferable between these two permitted layouts.",
+      "Для прикладу 6 × 5 м, рулонів 1 × 10 м і напусків 0.10 м сім відрізків по 5 м потребують чотирьох рулонів: 40 м² закупівлі, 33 м² укладання та 7 м² залишків — 5 м² повноширинного й 2 м² бокового, якщо обидва збережені. Довжини [6,6,4,4] пакуються у два рулони по 10 м. Довший за рулон відрізок потребує плану стику. У протилежному напрямку шість суцільних відрізків по 6 м потребують шести рулонів без торцевих стиків; серед цих двох допустимих розкладок кращою є закупівля чотирьох.",
+      "Для примера 6 × 5 м, рулонов 1 × 10 м и нахлёстов 0.10 м семь отрезков по 5 м требуют четырёх рулонов: 40 м² закупки, 33 м² укладки и 7 м² остатков — 5 м² полноширинного и 2 м² бокового, если оба сохранены. Длины [6,6,4,4] упаковываются в два рулона по 10 м. Отрезок длиннее рулона требует плана стыка. В обратном направлении шесть сплошных отрезков по 6 м требуют шести рулонов без торцевых стыков; среди этих двух допустимых раскладок лучше закупка четырёх."
     ],
     "outputs": [
       "Layout assumptions, piece list, whole rolls, laid area, scrap and dimensioned leftovers; exact or heuristic status. Round purchasing counts up to integers and keep material-area arithmetic unrounded until reporting.",
@@ -232,7 +232,7 @@
       "membrane-quantity",
       "bill-of-materials"
     ],
-    "version": "0.2"
+    "version": "0.3"
   },
   {
     "id": "bill-of-materials",

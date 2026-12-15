@@ -755,7 +755,7 @@
     },
     {
       "id": "roll-cut-plan",
-      "version": "0.2",
+      "version": "0.3",
       "status": "draft",
       "technicalReviewer": null,
       "translationReview": "pending",
@@ -2529,7 +2529,7 @@
       "kind": "method",
       "language": "en",
       "cluster": "measurements",
-      "version": "0.2",
+      "version": "0.3",
       "updated": "2026-12-15",
       "author": "AI-assisted editorial synthesis of cited sources",
       "reviewer": null,
@@ -2541,7 +2541,7 @@
       ],
       "examples": [],
       "title": "Plan cuts and whole-roll purchases",
-      "sha256": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4",
+      "sha256": "4202ab6f7f48e650d911367685940d5d7782131453e7a088b49379fe6e005b21",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roll-cut-plan.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/roll-cut-plan.md",
       "alternatives": {
@@ -3099,7 +3099,7 @@
       "kind": "method",
       "language": "ru",
       "cluster": "measurements",
-      "version": "0.2",
+      "version": "0.3",
       "updated": "2026-12-15",
       "author": "AI-assisted editorial synthesis of cited sources",
       "reviewer": null,
@@ -3110,9 +3110,9 @@
         "membrane-laps"
       ],
       "examples": [],
-      "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4",
+      "sourceHash": "4202ab6f7f48e650d911367685940d5d7782131453e7a088b49379fe6e005b21",
       "title": "Раскрой и закупка целых рулонов",
-      "sha256": "e20278eddc349de05085ac1cca53970d1d7b4bfee88dfb9f81b976402e9edf36",
+      "sha256": "9546a993dd26774f92ec5316e1662e7957caf511452dc8fc248bc04eacca8983",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roll-cut-plan.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/roll-cut-plan.md",
       "alternatives": {
@@ -3679,7 +3679,7 @@
       "kind": "method",
       "language": "uk",
       "cluster": "measurements",
-      "version": "0.2",
+      "version": "0.3",
       "updated": "2026-12-15",
       "author": "AI-assisted editorial synthesis of cited sources",
       "reviewer": null,
@@ -3690,9 +3690,9 @@
         "membrane-laps"
       ],
       "examples": [],
-      "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4",
+      "sourceHash": "4202ab6f7f48e650d911367685940d5d7782131453e7a088b49379fe6e005b21",
       "title": "Розкрій і закупівля цілих рулонів",
-      "sha256": "29031ec445d6e84e08af8decbb9e42262afeac1d907d0c46671e74c0ebace201",
+      "sha256": "b3ad675a8509fb2cfc279c0473221b673424fb1c8022475cabdb4ebedac239f9",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roll-cut-plan.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/roll-cut-plan.md",
       "alternatives": {

@@ -1,12 +1,13 @@
-import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdirSync, writeFileSync, existsSync, readFileSync } from 'node:fs';
 
 const number = { type: ['number', 'null'], minimum: 0 };
 const text = { type: ['string', 'null'] };
 const boolean = { type: ['boolean', 'null'] };
+const classification = { enum: [...JSON.parse(readFileSync('data/defect-taxonomy.json','utf8')).map(item=>item.id), null] };
 const fields = {
  'repair-costs': { area_m2:number, amount:number, currency:text, scope:text, tax_basis:text },
  'material-usage': { material_id:text, planned_quantity:number, actual_quantity:number, unit:text, layer:number, waste_quantity:number, leftover_quantity:number },
- 'defects': { zone:text, symptom:text, classification:text, confirmed_cause:text, extent:number, unit:text, confirmed_by:text },
+ 'defects': { zone:text, symptom:text, classification, confirmed_cause:text, extent:number, unit:text, confirmed_by:text },
  'repair-outcomes': { followup_date:text, recurrence:boolean, observation:text, intervention:text },
  'productivity': { person_hours:number, crew_count:number, quantity:number, unit:text, task:text },
  'material-properties': { material_id:text, edition:text, property:text, value:{type:['number','null']}, unit:text, application_limits:text },

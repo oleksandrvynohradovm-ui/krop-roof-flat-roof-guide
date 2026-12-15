@@ -1,5 +1,7 @@
 # Roofing AI Benchmark
 
+[EN](README.md) · [UK](README.uk.md) · [RU](README.ru.md)
+
 The [108 task fixtures](tasks.json) contain prompts in English, Ukrainian and Russian, fixed expected calculations or decision outcomes, permissible alternatives, applicability constraints, critical errors and source IDs. There are 54 deterministic calculation fixtures and 54 diagnostic, safety, procurement, warranty, operation and uncertainty fixtures. Invalid and incomplete inputs are included.
 
 ## Three modes

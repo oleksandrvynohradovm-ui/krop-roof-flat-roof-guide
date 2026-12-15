@@ -1,0 +1,9 @@
+[
+ {"id":"ingress","labels":{"en":"Visible water ingress","uk":"Видиме затікання","ru":"Видимое затекание"},"evidenceState":"observation","causeConfirmed":false},
+ {"id":"blister","labels":{"en":"Raised or blistered covering","uk":"Здуття покриття","ru":"Вздутие покрытия"},"evidenceState":"observation","causeConfirmed":false},
+ {"id":"crack","labels":{"en":"Visible crack","uk":"Видима тріщина","ru":"Видимая трещина"},"evidenceState":"observation","causeConfirmed":false},
+ {"id":"delamination","labels":{"en":"Visible detachment","uk":"Видиме відшарування","ru":"Видимое отслоение"},"evidenceState":"observation","causeConfirmed":false},
+ {"id":"ponding","labels":{"en":"Standing water","uk":"Застій води","ru":"Застой воды"},"evidenceState":"observation","causeConfirmed":false},
+ {"id":"possible-condensation","labels":{"en":"Possible condensation requiring investigation","uk":"Можливий конденсат для перевірки","ru":"Возможный конденсат для проверки"},"evidenceState":"hypothesis","causeConfirmed":false},
+ {"id":"unknown","labels":{"en":"Unclassified observation","uk":"Некласифіковане спостереження","ru":"Неклассифицированное наблюдение"},"evidenceState":"unknown","causeConfirmed":false}
+]

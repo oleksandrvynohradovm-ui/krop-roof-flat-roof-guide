@@ -2,6 +2,8 @@
 
 Use these English worksheets in a chat or by hand. Read the applicability and ask only for missing required inputs. State units, assumptions and review status with the result. Technical approval is pending.
 
+For a complete customer journey, use the [ordered workflows](../workflows/en/README.md), available in EN, UK and RU. The [catalogue](../CATALOG.md) also includes diagnostic review, technology decisions, stock planning, ownership cost, contractor comparison, acceptance and maintenance.
+
 | What do you need? | Worksheet | Bring these inputs |
 | --- | --- | --- |
 | Prepare a message to a roofer | [Enquiry](en/roofer-enquiry.md) | Building type, approximate location and observed problem |

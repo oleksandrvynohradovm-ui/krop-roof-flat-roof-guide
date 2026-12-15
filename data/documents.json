@@ -1268,7 +1268,7 @@
     "kind": "method",
     "language": "en",
     "cluster": "measurements",
-    "version": "0.2",
+    "version": "0.3",
     "updated": "2026-12-15",
     "author": "AI-assisted editorial synthesis of cited sources",
     "reviewer": null,
@@ -1286,7 +1286,7 @@
     "kind": "method",
     "language": "uk",
     "cluster": "measurements",
-    "version": "0.2",
+    "version": "0.3",
     "updated": "2026-12-15",
     "author": "AI-assisted editorial synthesis of cited sources",
     "reviewer": null,
@@ -1297,7 +1297,7 @@
       "membrane-laps"
     ],
     "examples": [],
-    "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4"
+    "sourceHash": "4202ab6f7f48e650d911367685940d5d7782131453e7a088b49379fe6e005b21"
   },
   {
     "id": "roll-cut-plan",
@@ -1305,7 +1305,7 @@
     "kind": "method",
     "language": "ru",
     "cluster": "measurements",
-    "version": "0.2",
+    "version": "0.3",
     "updated": "2026-12-15",
     "author": "AI-assisted editorial synthesis of cited sources",
     "reviewer": null,
@@ -1316,7 +1316,7 @@
       "membrane-laps"
     ],
     "examples": [],
-    "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4"
+    "sourceHash": "4202ab6f7f48e650d911367685940d5d7782131453e7a088b49379fe6e005b21"
   },
   {
     "id": "bill-of-materials",

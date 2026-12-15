@@ -1,6 +1,6 @@
 # Plan cuts and whole-roll purchases
 
-Draft; technical and translation approval pending. ID roll-cut-plan · v0.2 · 2026-12-15
+Draft; technical and translation approval pending. ID roll-cut-plan · v0.3 · 2026-12-15
 
 ## Purpose and user intent
 
@@ -19,7 +19,7 @@ Roof surface dimensions in m, roll width and length, allowed direction, layer co
 
 ## Examples and edge cases
 
-For the 6 × 5 m example with 1 × 10 m stock and 0.10 m side laps, seven 5 m cuts require four rolls: 40 m² purchased, 33 m² laid, and 7 m² split between a 5 m² full-width remainder and a 2 m² side offcut if both are retained. Fixed lengths [6,6,4,4] pack into two 10 m rolls. A cut longer than stock needs a joint plan.
+For the 6 × 5 m example with 1 × 10 m stock and 0.10 m side laps, seven 5 m cuts require four rolls: 40 m² purchased, 33 m² laid, and 7 m² split between a 5 m² full-width remainder and a 2 m² side offcut if both are retained. Fixed lengths [6,6,4,4] pack into two 10 m rolls. A cut longer than stock needs a joint plan. In the opposite direction, six continuous 6 m cuts require six rolls when end joints are excluded; four rolls is preferable between these two permitted layouts.
 
 ## Output, uncertainty and escalation
 

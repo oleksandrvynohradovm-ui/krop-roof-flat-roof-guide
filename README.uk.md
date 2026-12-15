@@ -39,4 +39,4 @@
 - [Вибір технології ремонту](workflows/uk/technology-selection.md)
 - [Приймання та експлуатація покрівлі](workflows/uk/acceptance-and-operation.md)
 
-[Roofing AI Benchmark](benchmarks/README.md) · [Data](data/collection-standard.md)
+[Roofing AI Benchmark](benchmarks/README.uk.md) · [Data](data/collection-standard.uk.md)
