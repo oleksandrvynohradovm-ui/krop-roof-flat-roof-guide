@@ -1,7 +1,7 @@
 # How much surface belongs to each work item?
 
 **Editorial draft · Technical review pending**
-ID `work-quantities` · Version 0.1 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `work-quantities` · Version 0.2 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -28,6 +28,14 @@ Group segments of equal height. Record trim separately in linear metres if measu
 ## Worked example and incomplete inputs
 
 80 m² field plus 20 m × 0.3 m gives 80 m² field and 6 m² vertical. If height is missing, report the field only.
+
+### Allowing for seams when estimating rolls
+
+Measure the field to the planned membrane edge, including any agreed extension onto an adjoining roof. Keep this area fixed. A seam uses material where two sheets cover the same part of the roof.
+
+Sketch the strips for each layer. Use the actual roll width and length and the side and end laps specified for that layer and system. With a 1.00 m sheet and a specified 0.10 m side lap, the first strip covers 1.00 m and each additional full strip adds 0.90 m. Three strips cover 2.80 m across. Along a strip, two 5.00 m pieces joined with a 0.15 m end lap cover 9.85 m. A continuous piece has no end joint. These are layout examples.
+
+To estimate whole rolls, allocate the required cuts to stock rolls of the stated length. Count each roll opened once and reuse an offcut only where its dimensions and joint position suit the layout. If only the field area is known, ask for the dimensions, roll size, layer count and lap specification before quoting a roll count. [Manufacturer guidance and scope](../../data/sources/README.md#membrane-laps).
 
 ## Reporting the result
 
