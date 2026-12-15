@@ -23,10 +23,16 @@
 
 ## Запись документа
 
-ID roof-area · ru · v0.4 · 2026-12-15
+ID roof-area · ru · v0.5 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/roof-area.md) · [UK](../uk/roof-area.md) · [RU](../ru/roof-area.md)
 
 [Measurement inputs and provenance](../../DATA_DICTIONARY.md)
+
+## Типы данных и безопасное применение
+
+Размеры и ставки являются конечными числами в указанных единицах; количества являются целыми. Неизвестное остаётся неизвестным и отличается от нуля. Перед расчётом укажите основу замера или цены.
+
+Прекратите физическую самодиагностику при опасном или неподтверждённом доступе, хрупких поверхностях, электроопасности, деформациях или огневых работах. Нужен специалист. Расчёт в чате не разрешает выход на крышу или вскрытие. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

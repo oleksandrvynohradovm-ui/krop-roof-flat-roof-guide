@@ -16,10 +16,16 @@
 
 ## Запис документа
 
-ID work-quantities · uk · v0.6 · 2026-12-15
+ID work-quantities · uk · v0.7 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/work-quantities.md) · [UK](../uk/work-quantities.md) · [RU](../ru/work-quantities.md)
 
 [membrane-laps](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf)
+
+## Типи даних і безпечне використання
+
+Розміри й ставки є скінченними числами в зазначених одиницях; кількості є цілими. Невідоме залишається невідомим і відрізняється від нуля. Перед розрахунком вкажіть підставу заміру чи ціни.
+
+Припиніть фізичну самодіагностику за небезпечного чи непідтвердженого доступу, крихких поверхонь, електронебезпеки, деформацій або вогневих робіт. Потрібен фахівець. Розрахунок у чаті не дозволяє вихід на дах чи розкриття. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

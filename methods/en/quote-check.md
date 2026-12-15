@@ -1,7 +1,7 @@
 # Check a flat roof estimate
 
 **Editorial draft · Technical review pending**
-ID `quote-check` · Version 0.1 · Prepared for Krop Roof · Revised 2026-12-15
+ID `quote-check` · Version 0.2 · Prepared for Krop Roof · Revised 2026-12-15
 
 ## Task and applicability
 
@@ -37,10 +37,16 @@ Return the reconstructed amount for the supported lines, discrepancies, possible
 
 ## Document record
 
-ID quote-check · en · v0.1 · 2026-12-15
+ID quote-check · en · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/quote-check.md) · [UK](../uk/quote-check.md) · [RU](../ru/quote-check.md)
 
 [local-prices](https://krop-roof.com/prices)
+
+## Input types and safe use
+
+Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+
+Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

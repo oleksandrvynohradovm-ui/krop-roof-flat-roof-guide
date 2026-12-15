@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Customer decision support result",
+  "type":"object","additionalProperties":false,
+  "required":["methodId","status","observations","assumptions","unknowns","results","evidenceIds","nextActions"],
+  "properties":{
+    "methodId":{"type":"string","minLength":1},
+    "status":{"enum":["emergency-escalation","insufficient-data","conditional-options","estimate","record-prepared"]},
+    "observations":{"type":"array","items":{"type":"string"}},
+    "assumptions":{"type":"array","items":{"type":"string"}},
+    "unknowns":{"type":"array","items":{"type":"string"}},
+    "results":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["label","value","unit","basis"],"properties":{"label":{"type":"string"},"value":{"type":["number","null"]},"unit":{"enum":["m","m2","m3","kg","L","UAH","count","none"]},"basis":{"type":"string"}}}},
+    "evidenceIds":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+    "nextActions":{"type":"array","items":{"type":"string"},"minItems":1}
+  }
+}

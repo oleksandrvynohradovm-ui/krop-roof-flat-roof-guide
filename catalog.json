@@ -94,10 +94,10 @@
     },
     {
       "id": "roof-survey",
-      "title": "Bauder roof surveys and diagnostics, Overlay or replace section",
-      "url": "https://www.bauder.co.uk/flat-roof-solutions/refurbishment-solutions/roof-surveys-and-diagnostics",
+      "title": "Sika roof refurbishment and on-site condition reporting",
+      "url": "https://gbr.sika.com/content/gb/main/en/37761/70470/73038/refurbishment-roofs.html",
       "checked": "2026-12-15",
-      "scope": "Manufacturer guidance, UK. Survey and overlay considerations; no substitution for Ukrainian project requirements.",
+      "scope": "Manufacturer guidance, UK. Survey-dependent overlay, partial strip or full replacement. No substitution for Ukrainian project requirements.",
       "evidenceKind": "manufacturer-guidance",
       "edition": "Undated live page checked 2026-12-15"
     },
@@ -386,6 +386,205 @@
       },
       "related": [
         "roof-area"
+      ]
+    },
+    {
+      "id": "repair-strategy",
+      "path": "decisions/en/repair-strategy.md",
+      "kind": "decision",
+      "language": "en",
+      "cluster": "assemblies",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Compare local repair, overlay, partial removal and replacement without deciding from age or a photo alone.",
+      "sources": [
+        "roof-survey",
+        "ua-roof-code",
+        "membrane-laps"
+      ],
+      "examples": [],
+      "title": "Choose a repair strategy from survey evidence",
+      "sha256": "a37caf5b459e3e2322c6b1fe57648fd60abfaea65f409e6c4ea57d23481a1c90",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/repair-strategy.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/decisions/en/repair-strategy.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/repair-strategy.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/repair-strategy.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/repair-strategy.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "project-economics",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "id": "urgency-triage",
+      "path": "decisions/en/urgency-triage.md",
+      "kind": "decision",
+      "language": "en",
+      "cluster": "diagnosis",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Choose a safe next action from reported observations before discussing costs.",
+      "sources": [
+        "roof-safety"
+      ],
+      "examples": [],
+      "title": "How urgent is this roof problem?",
+      "sha256": "0fb09d3dadccffd444ed5862fde6591e42df2ad71699cc90a4ba2ebfde55ad32",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/urgency-triage.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/decisions/en/urgency-triage.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/urgency-triage.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/urgency-triage.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/urgency-triage.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "repair-strategy",
+      "path": "decisions/ru/repair-strategy.md",
+      "kind": "decision",
+      "language": "ru",
+      "cluster": "assemblies",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Сравните локальный ремонт, перекрытие, частичный демонтаж и замену по доказательствам.",
+      "sources": [
+        "roof-survey",
+        "ua-roof-code",
+        "membrane-laps"
+      ],
+      "examples": [],
+      "sourceHash": "a37caf5b459e3e2322c6b1fe57648fd60abfaea65f409e6c4ea57d23481a1c90",
+      "title": "Выбор ремонта по результатам осмотра",
+      "sha256": "c9a0aa677ddd084cc746d60d40c98e8377422466db327143abdd4d7c4fc5dbd6",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/repair-strategy.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/decisions/ru/repair-strategy.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/repair-strategy.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/repair-strategy.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/repair-strategy.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "project-economics",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "id": "urgency-triage",
+      "path": "decisions/ru/urgency-triage.md",
+      "kind": "decision",
+      "language": "ru",
+      "cluster": "diagnosis",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Определите безопасное следующее действие по наблюдениям до обсуждения цены.",
+      "sources": [
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "0fb09d3dadccffd444ed5862fde6591e42df2ad71699cc90a4ba2ebfde55ad32",
+      "title": "Насколько срочна проблема крыши?",
+      "sha256": "5e5808afaf2c8418dc968855cbcd4863a019630ab380a69d991f7ce9e02725ea",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/urgency-triage.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/decisions/ru/urgency-triage.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/urgency-triage.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/urgency-triage.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/urgency-triage.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "repair-strategy",
+      "path": "decisions/uk/repair-strategy.md",
+      "kind": "decision",
+      "language": "uk",
+      "cluster": "assemblies",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Порівняйте локальний ремонт, перекриття, частковий демонтаж і заміну за доказами.",
+      "sources": [
+        "roof-survey",
+        "ua-roof-code",
+        "membrane-laps"
+      ],
+      "examples": [],
+      "sourceHash": "a37caf5b459e3e2322c6b1fe57648fd60abfaea65f409e6c4ea57d23481a1c90",
+      "title": "Вибір ремонту за результатами огляду",
+      "sha256": "1073b1c18727777660507a2d26c94296b3f5db2dbce621ad1694a4bc9ed684f7",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/repair-strategy.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/decisions/uk/repair-strategy.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/repair-strategy.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/repair-strategy.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/repair-strategy.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "project-economics",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "id": "urgency-triage",
+      "path": "decisions/uk/urgency-triage.md",
+      "kind": "decision",
+      "language": "uk",
+      "cluster": "diagnosis",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Визначте безпечну наступну дію за спостереженнями до обговорення ціни.",
+      "sources": [
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "0fb09d3dadccffd444ed5862fde6591e42df2ad71699cc90a4ba2ebfde55ad32",
+      "title": "Наскільки термінова проблема даху?",
+      "sha256": "16969ec3400f62e8b9358eda09a53ba4850a0a80a9fb6119ec59c1314597b0de",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/urgency-triage.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/decisions/uk/urgency-triage.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/en/urgency-triage.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/uk/urgency-triage.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/decisions/ru/urgency-triage.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "roofer-enquiry"
       ]
     },
     {
@@ -953,14 +1152,151 @@
       ]
     },
     {
+      "id": "acceptance-review",
+      "path": "methods/en/acceptance-review.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Collect evidence before work is concealed and assess completion against the agreed specification.",
       "sources": [
-        "leak-observations"
+        "roof-survey",
+        "ua-roof-code",
+        "roof-safety"
+      ],
+      "examples": [],
+      "title": "Check hidden works and prepare roof acceptance",
+      "sha256": "6bf746e980c04c83e97c8679b6bb2db22e1a0e3ecb32f1cd3e1668d1da4d0f4a",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/acceptance-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/acceptance-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/acceptance-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/acceptance-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/acceptance-review.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "warranty-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "bill-of-materials",
+      "path": "methods/en/bill-of-materials.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "measurements",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Combine field, upstands, primer, mastic, trim and removal quantities without mixing work area and purchasing units.",
+      "sources": [
+        "membrane-laps",
+        "mastic-coverage",
+        "roof-safety"
+      ],
+      "examples": [],
+      "title": "Build a complete material and removal schedule",
+      "sha256": "0fceabf6af68ee24adc223fd0a28ac4e11047dc2ea608566cf34079a9028e053",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/bill-of-materials.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/bill-of-materials.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/bill-of-materials.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/bill-of-materials.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/bill-of-materials.md"
+      },
+      "related": [
+        "work-quantities",
+        "roll-cut-plan",
+        "mastic-quantity",
+        "project-economics"
+      ]
+    },
+    {
+      "id": "contractor-comparison",
+      "path": "methods/en/contractor-comparison.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Expose scope and evidence differences before choosing the lowest comparable offer.",
+      "sources": [
+        "roof-survey",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "title": "Compare contractor proposals on an equal scope",
+      "sha256": "c901476acf61961969f7a68cf72ea56019c44f2445ab48a18d1e75d8b21b1232",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/contractor-comparison.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/contractor-comparison.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/contractor-comparison.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/contractor-comparison.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/contractor-comparison.md"
+      },
+      "related": [
+        "quote-check",
+        "repair-strategy",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "diagnostic-review",
+      "path": "methods/en/diagnostic-review.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "diagnosis",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Turn leak history and photographs into a bounded investigation plan, including repeat leaks and possible condensation.",
+      "sources": [
+        "roof-survey",
+        "roof-safety",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "title": "Review roof symptoms and define the survey",
+      "sha256": "9eb3721ece8deea4540884fd0402160987da11294782efc9f4479338aa55254f",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/diagnostic-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/diagnostic-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/diagnostic-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/diagnostic-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/diagnostic-review.md"
+      },
+      "related": [
+        "urgency-triage",
+        "leak-checklist",
+        "repair-strategy"
+      ]
+    },
+    {
+      "sources": [
+        "leak-observations",
+        "roof-safety"
       ],
       "path": "methods/en/leak-checklist.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "What should I record after a leak?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "diagnosis",
       "reviewer": null,
       "language": "en",
@@ -970,8 +1306,9 @@
       "updated": "2026-12-15",
       "id": "leak-checklist",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "What should I record after a leak?",
-      "sha256": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2",
+      "sha256": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/leak-checklist.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/leak-checklist.md",
       "alternatives": {
@@ -982,15 +1319,49 @@
       "related": []
     },
     {
+      "id": "maintenance-plan",
+      "path": "methods/en/maintenance-plan.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "operation",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Create a practical inspection calendar using the installed system and contract requirements.",
+      "sources": [
+        "roof-safety",
+        "roof-survey"
+      ],
+      "examples": [],
+      "title": "Plan inspections, storm checks and warranty records",
+      "sha256": "1bcf10ab41dfa4cc44609ec8250afa85b73c7e3576e8384d9dbd5a229d37b0b0",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/maintenance-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/maintenance-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/maintenance-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/maintenance-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/maintenance-plan.md"
+      },
+      "related": [
+        "urgency-triage",
+        "warranty-review",
+        "scope-and-defect-record"
+      ]
+    },
+    {
       "sources": [
         "mastic-compatibility",
-        "mastic-coverage"
+        "mastic-coverage",
+        "roof-safety"
       ],
       "path": "methods/en/mastic-quantity.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Estimate roofing mastic quantity",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -1002,8 +1373,9 @@
       "updated": "2026-12-15",
       "id": "mastic-quantity",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "Estimate roofing mastic quantity",
-      "sha256": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d",
+      "sha256": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/mastic-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/mastic-quantity.md",
       "alternatives": {
@@ -1015,13 +1387,14 @@
     },
     {
       "sources": [
-        "membrane-laps"
+        "membrane-laps",
+        "roof-safety"
       ],
       "path": "methods/en/membrane-quantity.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Estimate euroruberoid usage in square metres",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -1032,8 +1405,9 @@
       "updated": "2026-12-15",
       "id": "membrane-quantity",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "Estimate euroruberoid usage in square metres",
-      "sha256": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283",
+      "sha256": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/membrane-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/membrane-quantity.md",
       "alternatives": {
@@ -1046,14 +1420,48 @@
       ]
     },
     {
+      "id": "project-economics",
+      "path": "methods/en/project-economics.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "budget",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Compare feasible options over a common scope and horizon with explicit uncertainty.",
       "sources": [
-        "local-prices"
+        "life-cycle",
+        "roof-safety"
+      ],
+      "examples": [],
+      "title": "Compare full budgets, ownership cost and deferral",
+      "sha256": "b299818748f93d2a02b19d1ee51112c0f79517f08fecc376c5e6ee8e1af9cd36",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/project-economics.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/project-economics.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/project-economics.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/project-economics.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/project-economics.md"
+      },
+      "related": [
+        "repair-range",
+        "quote-check",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "sources": [
+        "local-prices",
+        "roof-safety"
       ],
       "path": "methods/en/quote-check.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Check a flat roof estimate",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "budget",
       "reviewer": null,
       "language": "en",
@@ -1064,8 +1472,9 @@
       "updated": "2026-12-15",
       "id": "quote-check",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "Check a flat roof estimate",
-      "sha256": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5",
+      "sha256": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/quote-check.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/quote-check.md",
       "alternatives": {
@@ -1079,13 +1488,14 @@
     },
     {
       "sources": [
-        "local-prices"
+        "local-prices",
+        "roof-safety"
       ],
       "path": "methods/en/repair-range.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "What repair cost range follows from my quote?",
-      "version": "0.7",
+      "version": "0.8",
       "cluster": "budget",
       "reviewer": null,
       "language": "en",
@@ -1097,8 +1507,9 @@
       "updated": "2026-12-15",
       "id": "repair-range",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "What repair cost range follows from my quote?",
-      "sha256": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b",
+      "sha256": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/repair-range.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/repair-range.md",
       "alternatives": {
@@ -1111,12 +1522,45 @@
       ]
     },
     {
-      "sources": [],
+      "id": "roll-cut-plan",
+      "path": "methods/en/roll-cut-plan.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "measurements",
+      "version": "0.2",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Compare feasible cutting plans and count purchased stock, laid membrane, scrap and reusable leftovers.",
+      "sources": [
+        "membrane-laps"
+      ],
+      "examples": [],
+      "title": "Plan cuts and whole-roll purchases",
+      "sha256": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roll-cut-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/roll-cut-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roll-cut-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roll-cut-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roll-cut-plan.md"
+      },
+      "related": [
+        "membrane-quantity",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "sources": [
+        "roof-safety"
+      ],
       "path": "methods/en/roof-area.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "What area does my roof cover in plan?",
-      "version": "0.4",
+      "version": "0.5",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -1128,8 +1572,9 @@
       "updated": "2026-12-15",
       "id": "roof-area",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "What area does my roof cover in plan?",
-      "sha256": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c",
+      "sha256": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roof-area.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/roof-area.md",
       "alternatives": {
@@ -1141,13 +1586,14 @@
     },
     {
       "sources": [
-        "leak-observations"
+        "leak-observations",
+        "roof-safety"
       ],
       "path": "methods/en/roofer-enquiry.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Prepare a message to a roofer",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "diagnosis",
       "reviewer": null,
       "language": "en",
@@ -1157,8 +1603,9 @@
       "updated": "2026-12-15",
       "id": "roofer-enquiry",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "Prepare a message to a roofer",
-      "sha256": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf",
+      "sha256": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roofer-enquiry.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/roofer-enquiry.md",
       "alternatives": {
@@ -1171,14 +1618,80 @@
       ]
     },
     {
+      "id": "scope-and-defect-record",
+      "path": "methods/en/scope-and-defect-record.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Separate observed defects, confirmed survey findings and proposed works in a customer-owned record.",
       "sources": [
-        "membrane-laps"
+        "roof-survey",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "title": "Prepare a defect record and work brief",
+      "sha256": "e3f9a263362d31eb37f2478b958c54e555506067619ca696ef83d0f270819be1",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/scope-and-defect-record.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/scope-and-defect-record.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/scope-and-defect-record.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/scope-and-defect-record.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/scope-and-defect-record.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "acceptance-review",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "warranty-review",
+      "path": "methods/en/warranty-review.md",
+      "kind": "method",
+      "language": "en",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Identify who promises what, for which work, and how the owner documents a claim.",
+      "sources": [
+        "case-shop"
+      ],
+      "examples": [],
+      "title": "Review the practical scope of a roof warranty",
+      "sha256": "14f964baefa59a5f2a52ab4ec1a1bdf1da78281c5efde64f67d4c03682d7aa34",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/warranty-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/warranty-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/warranty-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/warranty-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/warranty-review.md"
+      },
+      "related": [
+        "contractor-comparison",
+        "acceptance-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "sources": [
+        "membrane-laps",
+        "roof-safety"
       ],
       "path": "methods/en/work-quantities.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "How much surface belongs to each work item?",
-      "version": "0.6",
+      "version": "0.7",
       "cluster": "measurements",
       "reviewer": null,
       "language": "en",
@@ -1189,8 +1702,9 @@
       "updated": "2026-12-15",
       "id": "work-quantities",
       "kind": "method",
+      "translationStatus": "source-edition",
       "title": "How much surface belongs to each work item?",
-      "sha256": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1",
+      "sha256": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/work-quantities.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/en/work-quantities.md",
       "alternatives": {
@@ -1201,14 +1715,155 @@
       "related": []
     },
     {
+      "id": "acceptance-review",
+      "path": "methods/ru/acceptance-review.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Соберите доказательства до скрытия работ и оцените завершение по согласованной спецификации.",
       "sources": [
-        "leak-observations"
+        "roof-survey",
+        "ua-roof-code",
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "6bf746e980c04c83e97c8679b6bb2db22e1a0e3ecb32f1cd3e1668d1da4d0f4a",
+      "title": "Скрытые работы и приёмка кровли",
+      "sha256": "6c2bafbdf4a20244c3ac99f0f7864bf61e7399f1d48c38fa3d662a7dcb499804",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/acceptance-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/acceptance-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/acceptance-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/acceptance-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/acceptance-review.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "warranty-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "bill-of-materials",
+      "path": "methods/ru/bill-of-materials.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "measurements",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Объедините основу, примыкания, праймер, мастику, планки и демонтаж без смешения рабочих и закупочных единиц.",
+      "sources": [
+        "membrane-laps",
+        "mastic-coverage",
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "0fceabf6af68ee24adc223fd0a28ac4e11047dc2ea608566cf34079a9028e053",
+      "title": "Полная ведомость материалов и демонтажа",
+      "sha256": "cdddebf41498516ff4492300772d994f0f5b42b8ed4caccfbbdbe8668e32caf6",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/bill-of-materials.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/bill-of-materials.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/bill-of-materials.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/bill-of-materials.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/bill-of-materials.md"
+      },
+      "related": [
+        "work-quantities",
+        "roll-cut-plan",
+        "mastic-quantity",
+        "project-economics"
+      ]
+    },
+    {
+      "id": "contractor-comparison",
+      "path": "methods/ru/contractor-comparison.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Покажите разницу объёмов и доказательств до выбора сопоставимого предложения.",
+      "sources": [
+        "roof-survey",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "sourceHash": "c901476acf61961969f7a68cf72ea56019c44f2445ab48a18d1e75d8b21b1232",
+      "title": "Сравнение подрядчиков по общему объёму",
+      "sha256": "9474262fff76f5c6d455d62d9aa3c7ee02fae2643293962c7067526afd4c29b0",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/contractor-comparison.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/contractor-comparison.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/contractor-comparison.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/contractor-comparison.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/contractor-comparison.md"
+      },
+      "related": [
+        "quote-check",
+        "repair-strategy",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "diagnostic-review",
+      "path": "methods/ru/diagnostic-review.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "diagnosis",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Превратите историю протечек и фото в план проверки, включая повторные протечки и возможный конденсат.",
+      "sources": [
+        "roof-survey",
+        "roof-safety",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "sourceHash": "9eb3721ece8deea4540884fd0402160987da11294782efc9f4479338aa55254f",
+      "title": "Анализ проявлений и объём обследования",
+      "sha256": "f7b5a57c649d9c5f0b0650700126fd0114ca9ab9035cf8c60d3a4154cc59876f",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/diagnostic-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/diagnostic-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/diagnostic-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/diagnostic-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/diagnostic-review.md"
+      },
+      "related": [
+        "urgency-triage",
+        "leak-checklist",
+        "repair-strategy"
+      ]
+    },
+    {
+      "sources": [
+        "leak-observations",
+        "roof-safety"
       ],
       "path": "methods/ru/leak-checklist.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Что записать после появления протечки?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "diagnosis",
       "reviewer": null,
       "language": "ru",
@@ -1218,9 +1873,10 @@
       "updated": "2026-12-15",
       "id": "leak-checklist",
       "kind": "method",
-      "sourceHash": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2",
+      "sourceHash": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
+      "translationStatus": "editorial-draft",
       "title": "Что записать после появления протечки?",
-      "sha256": "728e6f7c101c2380fa79cc8f537a377f24f63bd7e7581260ea34e98277efa613",
+      "sha256": "8d8c86337062753f8f5fabc476d4ff7045d1f1f43fc6dfb684d846c3690484f7",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/leak-checklist.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/leak-checklist.md",
       "alternatives": {
@@ -1231,15 +1887,50 @@
       "related": []
     },
     {
+      "id": "maintenance-plan",
+      "path": "methods/ru/maintenance-plan.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "operation",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Создайте календарь осмотров по требованиям установленной системы и договора.",
+      "sources": [
+        "roof-safety",
+        "roof-survey"
+      ],
+      "examples": [],
+      "sourceHash": "1bcf10ab41dfa4cc44609ec8250afa85b73c7e3576e8384d9dbd5a229d37b0b0",
+      "title": "Осмотры, проверки после непогоды и гарантийные записи",
+      "sha256": "e8a72131da4158e407fe6ab92949efcf444e831afeb2aa8a6bb90c3a5ff10de3",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/maintenance-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/maintenance-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/maintenance-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/maintenance-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/maintenance-plan.md"
+      },
+      "related": [
+        "urgency-triage",
+        "warranty-review",
+        "scope-and-defect-record"
+      ]
+    },
+    {
       "sources": [
         "mastic-compatibility",
-        "mastic-coverage"
+        "mastic-coverage",
+        "roof-safety"
       ],
       "path": "methods/ru/mastic-quantity.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как рассчитать расход кровельной мастики?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1251,9 +1942,10 @@
       "updated": "2026-12-15",
       "id": "mastic-quantity",
       "kind": "method",
-      "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d",
+      "sourceHash": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
+      "translationStatus": "editorial-draft",
       "title": "Как рассчитать расход кровельной мастики?",
-      "sha256": "6b7882f26aef5d2557751c62565d026f9877ee07d767f1124e592c6a88c21851",
+      "sha256": "2c629e60decda8b346002a17b9d3eccff13c43626cc8be7a10fbd555583e6c7d",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/mastic-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/mastic-quantity.md",
       "alternatives": {
@@ -1265,13 +1957,14 @@
     },
     {
       "sources": [
-        "membrane-laps"
+        "membrane-laps",
+        "roof-safety"
       ],
       "path": "methods/ru/membrane-quantity.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Сколько еврорубероида нужно на кровлю?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1282,9 +1975,10 @@
       "updated": "2026-12-15",
       "id": "membrane-quantity",
       "kind": "method",
-      "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283",
+      "sourceHash": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
+      "translationStatus": "editorial-draft",
       "title": "Сколько еврорубероида нужно на кровлю?",
-      "sha256": "be19eda8bbbebbe09b7e7fcde03b4078fea08950ed4c94d452f9fb3285af8274",
+      "sha256": "9c2651c7411cca771da91417fac86d041c833a3ae046e80c1ff43a00af5212b0",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/membrane-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/membrane-quantity.md",
       "alternatives": {
@@ -1295,14 +1989,49 @@
       "related": []
     },
     {
+      "id": "project-economics",
+      "path": "methods/ru/project-economics.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "budget",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Сравните допустимые варианты при общем объёме и горизонте с явной неопределённостью.",
       "sources": [
-        "local-prices"
+        "life-cycle",
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "b299818748f93d2a02b19d1ee51112c0f79517f08fecc376c5e6ee8e1af9cd36",
+      "title": "Бюджет, стоимость владения и отсрочка ремонта",
+      "sha256": "8eacb28b3f4a60e7d239c2821471fc475439549356325d97ae0afc53a22149f9",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/project-economics.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/project-economics.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/project-economics.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/project-economics.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/project-economics.md"
+      },
+      "related": [
+        "repair-range",
+        "quote-check",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "sources": [
+        "local-prices",
+        "roof-safety"
       ],
       "path": "methods/ru/quote-check.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как проверить смету ремонта крыши?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "budget",
       "reviewer": null,
       "language": "ru",
@@ -1313,9 +2042,10 @@
       "updated": "2026-12-15",
       "id": "quote-check",
       "kind": "method",
-      "sourceHash": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5",
+      "sourceHash": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
+      "translationStatus": "editorial-draft",
       "title": "Как проверить смету ремонта крыши?",
-      "sha256": "ce30f57207ac8c7866af62ba1763ee5082ccfa50ef2183c950c2ae46116111fa",
+      "sha256": "a4bbfe065c47ae0629fc9542fa0c666580c9932469d7d60208d3b2cb37c72f26",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/quote-check.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/quote-check.md",
       "alternatives": {
@@ -1329,13 +2059,14 @@
     },
     {
       "sources": [
-        "local-prices"
+        "local-prices",
+        "roof-safety"
       ],
       "path": "methods/ru/repair-range.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как оценить стоимость ремонта кровли?",
-      "version": "0.7",
+      "version": "0.8",
       "cluster": "budget",
       "reviewer": null,
       "language": "ru",
@@ -1347,9 +2078,10 @@
       "updated": "2026-12-15",
       "id": "repair-range",
       "kind": "method",
-      "sourceHash": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b",
+      "sourceHash": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
+      "translationStatus": "editorial-draft",
       "title": "Как оценить стоимость ремонта кровли?",
-      "sha256": "941ec9fd4f5aefe984d7634433f53524ca02798fe1535e3edc018d992c56a01d",
+      "sha256": "f43519fa59d743ced173c4329284fb59e1a09b6f8b8f219b82fc11fb977d8293",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/repair-range.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/repair-range.md",
       "alternatives": {
@@ -1360,12 +2092,46 @@
       "related": []
     },
     {
-      "sources": [],
+      "id": "roll-cut-plan",
+      "path": "methods/ru/roll-cut-plan.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "measurements",
+      "version": "0.2",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Сравните допустимые раскладки и учтите закупку, уложенный материал, отходы и остатки.",
+      "sources": [
+        "membrane-laps"
+      ],
+      "examples": [],
+      "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4",
+      "title": "Раскрой и закупка целых рулонов",
+      "sha256": "e20278eddc349de05085ac1cca53970d1d7b4bfee88dfb9f81b976402e9edf36",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roll-cut-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/roll-cut-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roll-cut-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roll-cut-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roll-cut-plan.md"
+      },
+      "related": [
+        "membrane-quantity",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "sources": [
+        "roof-safety"
+      ],
       "path": "methods/ru/roof-area.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как рассчитать площадь плоской кровли?",
-      "version": "0.4",
+      "version": "0.5",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1377,9 +2143,10 @@
       "updated": "2026-12-15",
       "id": "roof-area",
       "kind": "method",
-      "sourceHash": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c",
+      "sourceHash": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
+      "translationStatus": "editorial-draft",
       "title": "Как рассчитать площадь плоской кровли?",
-      "sha256": "c2ff7c1b70f4b1774279045ebfa3b45476cbc398f892b3b6d0a8dfec156cd3b9",
+      "sha256": "501230883900db77cc8518f9b29d14f0fbece44374279599f4948db706091da8",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roof-area.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/roof-area.md",
       "alternatives": {
@@ -1393,13 +2160,14 @@
     },
     {
       "sources": [
-        "leak-observations"
+        "leak-observations",
+        "roof-safety"
       ],
       "path": "methods/ru/roofer-enquiry.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как подготовить обращение к кровельщику?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "diagnosis",
       "reviewer": null,
       "language": "ru",
@@ -1409,9 +2177,10 @@
       "updated": "2026-12-15",
       "id": "roofer-enquiry",
       "kind": "method",
-      "sourceHash": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf",
+      "sourceHash": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
+      "translationStatus": "editorial-draft",
       "title": "Как подготовить обращение к кровельщику?",
-      "sha256": "1a415a8064b883331890881f481f2742fde2d0a8535bc2f233c15fe49feb84dd",
+      "sha256": "7d78bed7cbac5685d14b4645374e28cb6784970ee62f9a3a78f33a63168e6a0d",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roofer-enquiry.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/roofer-enquiry.md",
       "alternatives": {
@@ -1424,14 +2193,82 @@
       ]
     },
     {
+      "id": "scope-and-defect-record",
+      "path": "methods/ru/scope-and-defect-record.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Разделите наблюдаемые дефекты, подтверждения осмотра и предлагаемые работы в записи заказчика.",
       "sources": [
-        "membrane-laps"
+        "roof-survey",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "sourceHash": "e3f9a263362d31eb37f2478b958c54e555506067619ca696ef83d0f270819be1",
+      "title": "Дефектная запись и техническое задание",
+      "sha256": "4c91202f876b0ccd1019d3d2b59b86aa53c171c8d78a93395f256ff3a4ec116f",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/scope-and-defect-record.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/scope-and-defect-record.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/scope-and-defect-record.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/scope-and-defect-record.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/scope-and-defect-record.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "acceptance-review",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "warranty-review",
+      "path": "methods/ru/warranty-review.md",
+      "kind": "method",
+      "language": "ru",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Определите, кто и что обещает, для каких работ и как документировать обращение.",
+      "sources": [
+        "case-shop"
+      ],
+      "examples": [],
+      "sourceHash": "14f964baefa59a5f2a52ab4ec1a1bdf1da78281c5efde64f67d4c03682d7aa34",
+      "title": "Практическая проверка гарантии на кровлю",
+      "sha256": "f3a5c2fc3a79cb8cd9ab0c02b4430c6586533bee2f8b2dc635a4bbfc9649828b",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/warranty-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/warranty-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/warranty-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/warranty-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/warranty-review.md"
+      },
+      "related": [
+        "contractor-comparison",
+        "acceptance-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "sources": [
+        "membrane-laps",
+        "roof-safety"
       ],
       "path": "methods/ru/work-quantities.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Как отделить площадь покрытия от примыканий?",
-      "version": "0.6",
+      "version": "0.7",
       "cluster": "measurements",
       "reviewer": null,
       "language": "ru",
@@ -1442,9 +2279,10 @@
       "updated": "2026-12-15",
       "id": "work-quantities",
       "kind": "method",
-      "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1",
+      "sourceHash": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
+      "translationStatus": "editorial-draft",
       "title": "Как отделить площадь покрытия от примыканий?",
-      "sha256": "e50ee4afda7f5833edec0cb3d774f127c5f647c6bad175b2ff011f75df30327a",
+      "sha256": "62031b9c0b4217a09e07199cbec71038ee954a9a6ec5fba4b5a4676e20134ca7",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/work-quantities.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/ru/work-quantities.md",
       "alternatives": {
@@ -1457,14 +2295,155 @@
       ]
     },
     {
+      "id": "acceptance-review",
+      "path": "methods/uk/acceptance-review.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Зберіть докази до приховування робіт і оцініть завершення за погодженою специфікацією.",
       "sources": [
-        "leak-observations"
+        "roof-survey",
+        "ua-roof-code",
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "6bf746e980c04c83e97c8679b6bb2db22e1a0e3ecb32f1cd3e1668d1da4d0f4a",
+      "title": "Приховані роботи та приймання покрівлі",
+      "sha256": "c6da9dacb9289640fac748b3f1f0e6d48a0044148692a5c430724c74e99f4848",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/acceptance-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/acceptance-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/acceptance-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/acceptance-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/acceptance-review.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "warranty-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "bill-of-materials",
+      "path": "methods/uk/bill-of-materials.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "measurements",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Об’єднайте основу, примикання, праймер, мастику, планки й демонтаж без змішування робочих та закупівельних одиниць.",
+      "sources": [
+        "membrane-laps",
+        "mastic-coverage",
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "0fceabf6af68ee24adc223fd0a28ac4e11047dc2ea608566cf34079a9028e053",
+      "title": "Повна відомість матеріалів і демонтажу",
+      "sha256": "c619acd469e43d6bb742b5d1a8a026a12584e52b78d41d423df8fd54fdd53c0c",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/bill-of-materials.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/bill-of-materials.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/bill-of-materials.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/bill-of-materials.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/bill-of-materials.md"
+      },
+      "related": [
+        "work-quantities",
+        "roll-cut-plan",
+        "mastic-quantity",
+        "project-economics"
+      ]
+    },
+    {
+      "id": "contractor-comparison",
+      "path": "methods/uk/contractor-comparison.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Покажіть різницю обсягів і доказів перед вибором порівнюваної пропозиції.",
+      "sources": [
+        "roof-survey",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "sourceHash": "c901476acf61961969f7a68cf72ea56019c44f2445ab48a18d1e75d8b21b1232",
+      "title": "Порівняння підрядників за спільним обсягом",
+      "sha256": "0bf964e799eebb935d7ffc903085fb264c5f6b6cb4458d4ca0501fc2a2f77500",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/contractor-comparison.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/contractor-comparison.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/contractor-comparison.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/contractor-comparison.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/contractor-comparison.md"
+      },
+      "related": [
+        "quote-check",
+        "repair-strategy",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "diagnostic-review",
+      "path": "methods/uk/diagnostic-review.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "diagnosis",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Перетворіть історію протікань і фото на план перевірки, включно з повторними протіканнями й можливим конденсатом.",
+      "sources": [
+        "roof-survey",
+        "roof-safety",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "sourceHash": "9eb3721ece8deea4540884fd0402160987da11294782efc9f4479338aa55254f",
+      "title": "Аналіз проявів і обсяг обстеження",
+      "sha256": "8e07b220754d999b6ecd0d078ef9721f9e6fc2570b6b959344bfb858a2463034",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/diagnostic-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/diagnostic-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/diagnostic-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/diagnostic-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/diagnostic-review.md"
+      },
+      "related": [
+        "urgency-triage",
+        "leak-checklist",
+        "repair-strategy"
+      ]
+    },
+    {
+      "sources": [
+        "leak-observations",
+        "roof-safety"
       ],
       "path": "methods/uk/leak-checklist.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Що записати після появи протікання?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "diagnosis",
       "reviewer": null,
       "language": "uk",
@@ -1474,9 +2453,10 @@
       "updated": "2026-12-15",
       "id": "leak-checklist",
       "kind": "method",
-      "sourceHash": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2",
+      "sourceHash": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
+      "translationStatus": "editorial-draft",
       "title": "Що записати після появи протікання?",
-      "sha256": "bb33cfb22015c8e89d5a566c1757eeb6f320bbb3fab0b2b355f1520b86e3118a",
+      "sha256": "5975b575992b50ccb41e591bb5f398e3248c54b30926756a75744053adb1b155",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/leak-checklist.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/leak-checklist.md",
       "alternatives": {
@@ -1487,15 +2467,50 @@
       "related": []
     },
     {
+      "id": "maintenance-plan",
+      "path": "methods/uk/maintenance-plan.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "operation",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Створіть календар оглядів за вимогами встановленої системи й договору.",
+      "sources": [
+        "roof-safety",
+        "roof-survey"
+      ],
+      "examples": [],
+      "sourceHash": "1bcf10ab41dfa4cc44609ec8250afa85b73c7e3576e8384d9dbd5a229d37b0b0",
+      "title": "Огляди, перевірки після негоди й гарантійні записи",
+      "sha256": "7fbec15f0ba6daf4b3b746e826f0cdd2ef978dc5578d4737240517100d440b5e",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/maintenance-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/maintenance-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/maintenance-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/maintenance-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/maintenance-plan.md"
+      },
+      "related": [
+        "urgency-triage",
+        "warranty-review",
+        "scope-and-defect-record"
+      ]
+    },
+    {
       "sources": [
         "mastic-compatibility",
-        "mastic-coverage"
+        "mastic-coverage",
+        "roof-safety"
       ],
       "path": "methods/uk/mastic-quantity.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як розрахувати витрату покрівельної мастики?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1507,9 +2522,10 @@
       "updated": "2026-12-15",
       "id": "mastic-quantity",
       "kind": "method",
-      "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d",
+      "sourceHash": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
+      "translationStatus": "editorial-draft",
       "title": "Як розрахувати витрату покрівельної мастики?",
-      "sha256": "64f1160d344bc28422b744939864bf346d08f94bdda0238e5d2659516d528029",
+      "sha256": "f50ec8a4e7e9a32840aea5a1845280de81a388d338a2a96dfe104b730ae32f09",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/mastic-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/mastic-quantity.md",
       "alternatives": {
@@ -1521,13 +2537,14 @@
     },
     {
       "sources": [
-        "membrane-laps"
+        "membrane-laps",
+        "roof-safety"
       ],
       "path": "methods/uk/membrane-quantity.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Скільки євроруберойду потрібно на покрівлю?",
-      "version": "0.2",
+      "version": "0.3",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1538,9 +2555,10 @@
       "updated": "2026-12-15",
       "id": "membrane-quantity",
       "kind": "method",
-      "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283",
+      "sourceHash": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
+      "translationStatus": "editorial-draft",
       "title": "Скільки євроруберойду потрібно на покрівлю?",
-      "sha256": "691abdaf21027ded18404b43107f433d4c613bee6e7d4028d280f8723d8cedc1",
+      "sha256": "ccfdcab0df6222b5484b397375cdc905b8d861c4d11f4a4555fcdc615e193640",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/membrane-quantity.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/membrane-quantity.md",
       "alternatives": {
@@ -1551,14 +2569,49 @@
       "related": []
     },
     {
+      "id": "project-economics",
+      "path": "methods/uk/project-economics.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "budget",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Порівняйте допустимі варіанти за спільного обсягу й горизонту з явною невизначеністю.",
       "sources": [
-        "local-prices"
+        "life-cycle",
+        "roof-safety"
+      ],
+      "examples": [],
+      "sourceHash": "b299818748f93d2a02b19d1ee51112c0f79517f08fecc376c5e6ee8e1af9cd36",
+      "title": "Бюджет, вартість володіння та відкладення ремонту",
+      "sha256": "a3a3a3d2601c64b567fe9d0944ad145314f9898966b03c4a4e766b901c5ba487",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/project-economics.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/project-economics.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/project-economics.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/project-economics.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/project-economics.md"
+      },
+      "related": [
+        "repair-range",
+        "quote-check",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "sources": [
+        "local-prices",
+        "roof-safety"
       ],
       "path": "methods/uk/quote-check.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як перевірити кошторис ремонту даху?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "budget",
       "reviewer": null,
       "language": "uk",
@@ -1569,9 +2622,10 @@
       "updated": "2026-12-15",
       "id": "quote-check",
       "kind": "method",
-      "sourceHash": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5",
+      "sourceHash": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
+      "translationStatus": "editorial-draft",
       "title": "Як перевірити кошторис ремонту даху?",
-      "sha256": "2610b664d37601c9957009dc503c8405661b30980944051e2602783b8a2edeb3",
+      "sha256": "355fb75e56bec3ea481c467085187a8f9637c6b4980f89924d04184640911e81",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/quote-check.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/quote-check.md",
       "alternatives": {
@@ -1585,13 +2639,14 @@
     },
     {
       "sources": [
-        "local-prices"
+        "local-prices",
+        "roof-safety"
       ],
       "path": "methods/uk/repair-range.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як оцінити вартість ремонту покрівлі?",
-      "version": "0.7",
+      "version": "0.8",
       "cluster": "budget",
       "reviewer": null,
       "language": "uk",
@@ -1603,9 +2658,10 @@
       "updated": "2026-12-15",
       "id": "repair-range",
       "kind": "method",
-      "sourceHash": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b",
+      "sourceHash": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
+      "translationStatus": "editorial-draft",
       "title": "Як оцінити вартість ремонту покрівлі?",
-      "sha256": "8265424ceeaa8a8c1bc6c49f382858b190026f18851f088841318f63a5d2d0e6",
+      "sha256": "34852b78b701bee101f057c8b6da9bf7becc30b848a69d4a9cbbe4bcb267ec13",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/repair-range.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/repair-range.md",
       "alternatives": {
@@ -1616,12 +2672,46 @@
       "related": []
     },
     {
-      "sources": [],
+      "id": "roll-cut-plan",
+      "path": "methods/uk/roll-cut-plan.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "measurements",
+      "version": "0.2",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Порівняйте допустимі розкладки та облікуйте закупівлю, укладений матеріал, відходи й залишки.",
+      "sources": [
+        "membrane-laps"
+      ],
+      "examples": [],
+      "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4",
+      "title": "Розкрій і закупівля цілих рулонів",
+      "sha256": "29031ec445d6e84e08af8decbb9e42262afeac1d907d0c46671e74c0ebace201",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roll-cut-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/roll-cut-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/roll-cut-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roll-cut-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/roll-cut-plan.md"
+      },
+      "related": [
+        "membrane-quantity",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "sources": [
+        "roof-safety"
+      ],
       "path": "methods/uk/roof-area.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як розрахувати площу плоскої покрівлі?",
-      "version": "0.4",
+      "version": "0.5",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1633,9 +2723,10 @@
       "updated": "2026-12-15",
       "id": "roof-area",
       "kind": "method",
-      "sourceHash": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c",
+      "sourceHash": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
+      "translationStatus": "editorial-draft",
       "title": "Як розрахувати площу плоскої покрівлі?",
-      "sha256": "1963cc3907b9f440c209a33c17ba26132ccc47ccf0d0b789b9c5594251a2adf4",
+      "sha256": "3cb1615ddac5f82fc3f2305bf687cfcbbdad8809bca4845b989d4b412e5779ae",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roof-area.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/roof-area.md",
       "alternatives": {
@@ -1649,13 +2740,14 @@
     },
     {
       "sources": [
-        "leak-observations"
+        "leak-observations",
+        "roof-safety"
       ],
       "path": "methods/uk/roofer-enquiry.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як підготувати звернення до покрівельника?",
-      "version": "0.1",
+      "version": "0.2",
       "cluster": "diagnosis",
       "reviewer": null,
       "language": "uk",
@@ -1665,9 +2757,10 @@
       "updated": "2026-12-15",
       "id": "roofer-enquiry",
       "kind": "method",
-      "sourceHash": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf",
+      "sourceHash": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
+      "translationStatus": "editorial-draft",
       "title": "Як підготувати звернення до покрівельника?",
-      "sha256": "427a29f88a11da1cf948b774e089d8b3874f91da8e010d710938b4771ac22837",
+      "sha256": "a94a686b418046dbee7036783a2a5c82a03c3e5eed7a741e6bdb71282df24dd6",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/roofer-enquiry.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/roofer-enquiry.md",
       "alternatives": {
@@ -1680,14 +2773,82 @@
       ]
     },
     {
+      "id": "scope-and-defect-record",
+      "path": "methods/uk/scope-and-defect-record.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Відокремте спостережені дефекти, підтвердження огляду та запропоновані роботи в записі замовника.",
       "sources": [
-        "membrane-laps"
+        "roof-survey",
+        "ua-roof-code"
+      ],
+      "examples": [],
+      "sourceHash": "e3f9a263362d31eb37f2478b958c54e555506067619ca696ef83d0f270819be1",
+      "title": "Дефектний запис і технічне завдання",
+      "sha256": "4d1b207d1e72af21073a7c2b0c6467d2bfd92b2f8a2dda88fdf742ccaac08d45",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/scope-and-defect-record.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/scope-and-defect-record.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/scope-and-defect-record.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/scope-and-defect-record.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/scope-and-defect-record.md"
+      },
+      "related": [
+        "diagnostic-review",
+        "acceptance-review",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "warranty-review",
+      "path": "methods/uk/warranty-review.md",
+      "kind": "method",
+      "language": "uk",
+      "cluster": "customer-protection",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Визначте, хто й що обіцяє, для яких робіт і як документувати звернення.",
+      "sources": [
+        "case-shop"
+      ],
+      "examples": [],
+      "sourceHash": "14f964baefa59a5f2a52ab4ec1a1bdf1da78281c5efde64f67d4c03682d7aa34",
+      "title": "Практична перевірка гарантії на покрівлю",
+      "sha256": "76a21daaefb1e9e06f268d2235f8141f2a8de25909d1062f6d1fd928596f92f7",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/warranty-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/warranty-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/en/warranty-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/warranty-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/ru/warranty-review.md"
+      },
+      "related": [
+        "contractor-comparison",
+        "acceptance-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "sources": [
+        "membrane-laps",
+        "roof-safety"
       ],
       "path": "methods/uk/work-quantities.md",
       "status": "draft",
       "author": "Krop Roof reported practice; AI-assisted editorial preparation",
       "summary": "Як відокремити площу покриття від примикань?",
-      "version": "0.6",
+      "version": "0.7",
       "cluster": "measurements",
       "reviewer": null,
       "language": "uk",
@@ -1698,9 +2859,10 @@
       "updated": "2026-12-15",
       "id": "work-quantities",
       "kind": "method",
-      "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1",
+      "sourceHash": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
+      "translationStatus": "editorial-draft",
       "title": "Як відокремити площу покриття від примикань?",
-      "sha256": "788a28b9411ea1d3cad3f14a0342656f371f977f681d32c1db2b0c3f90cf02cb",
+      "sha256": "9502d6dba09300df6ff3013ba7540071722b91ebd2eecea5349f318e68bf9726",
       "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/methods/uk/work-quantities.md",
       "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/methods/uk/work-quantities.md",
       "alternatives": {
@@ -1797,6 +2959,787 @@
         "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/references/ru/roofing-terms.md"
       },
       "related": []
+    },
+    {
+      "id": "acceptance-and-operation",
+      "path": "workflows/en/acceptance-and-operation.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Evidence checklist, defects and responsibility, warranty start basis, maintenance calendar and reporting process.",
+      "sources": [],
+      "examples": [],
+      "title": "Accept the roof and plan operation",
+      "sha256": "4ebbe292d5f228ae9b0f1d216c1991421f8fdc07c404ccc5b8d00738b304d1cd",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/acceptance-and-operation.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/acceptance-and-operation.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/acceptance-and-operation.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/acceptance-and-operation.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/acceptance-and-operation.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "acceptance-review",
+        "warranty-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "association-budget",
+      "path": "workflows/en/association-budget.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Defect zones, agreed work brief, alternatives, known subtotal, reserves explicitly supplied and procurement questions.",
+      "sources": [],
+      "examples": [],
+      "title": "Prepare an apartment association budget",
+      "sha256": "8716faa73de7bd9ce211c113c0d8c1eade3d3ad0cfdd71b6c38c56aa55090126",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/association-budget.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/association-budget.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/association-budget.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/association-budget.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/association-budget.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "diagnostic-review",
+        "repair-strategy",
+        "bill-of-materials",
+        "project-economics",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "id": "compare-contractors",
+      "path": "workflows/en/compare-contractors.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Comparable scope matrix, arithmetic corrections, price differences, warranty gaps and decision conditions.",
+      "sources": [],
+      "examples": [],
+      "title": "Compare roof contractors",
+      "sha256": "589e6c0c40b9be6fb301922853db5a00a1de669320287cf2b2ffc1cfaff0f1c5",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/compare-contractors.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/compare-contractors.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/compare-contractors.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/compare-contractors.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/compare-contractors.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "quote-check",
+        "contractor-comparison",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "estimate-review",
+      "path": "workflows/en/estimate-review.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Supported subtotal, discrepancies, unpriced items, inclusions and questions before signing.",
+      "sources": [],
+      "examples": [],
+      "title": "Review a roof estimate",
+      "sha256": "178b83cb388cabca53fffc24b99ade9c0661c23d44895eb0e41d9d8e0202e530",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/estimate-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/estimate-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/estimate-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/estimate-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/estimate-review.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "quote-check",
+        "bill-of-materials",
+        "project-economics",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "garage-budget",
+      "path": "workflows/en/garage-budget.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Area basis, repair candidates, dated budget range, inclusions and ready-to-send enquiry.",
+      "sources": [],
+      "examples": [],
+      "title": "Budget a garage roof repair",
+      "sha256": "0114bd9d402e748a60efdf8f5dc4bda8c9486fdb8e62c3d6c9f98fef4b1e6225",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/garage-budget.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/garage-budget.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/garage-budget.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/garage-budget.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/garage-budget.md"
+      },
+      "related": [
+        "urgency-triage",
+        "roof-area",
+        "repair-strategy",
+        "repair-range",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "materials-plan",
+      "path": "workflows/en/materials-plan.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Measured surfaces, per-layer quantities, whole stock, packs, losses, leftovers and unresolved supplier inputs.",
+      "sources": [],
+      "examples": [],
+      "title": "Prepare a roof material schedule",
+      "sha256": "8ef15c161077ca2e64cefdd203a19dd1f7468ec50924ecd087e746ca6eeffc71",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/materials-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/materials-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/materials-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/materials-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/materials-plan.md"
+      },
+      "related": [
+        "roof-area",
+        "work-quantities",
+        "membrane-quantity",
+        "roll-cut-plan",
+        "mastic-quantity",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "id": "preliminary-diagnosis",
+      "path": "workflows/en/preliminary-diagnosis.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Urgency, observations, hypotheses, distinguishing evidence and proposed survey.",
+      "sources": [],
+      "examples": [],
+      "title": "Preliminary roof diagnosis",
+      "sha256": "66c47b802b453b6bde80968064ef104e4e4c6c16b2c0d29cb17542625a74842c",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/preliminary-diagnosis.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/preliminary-diagnosis.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/preliminary-diagnosis.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/preliminary-diagnosis.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/preliminary-diagnosis.md"
+      },
+      "related": [
+        "urgency-triage",
+        "leak-checklist",
+        "diagnostic-review",
+        "scope-and-defect-record"
+      ]
+    },
+    {
+      "id": "technology-selection",
+      "path": "workflows/en/technology-selection.md",
+      "kind": "workflow",
+      "language": "en",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "source-edition",
+      "summary": "Feasible options, survey gaps, assembly requirements, base/removal scope and cost sensitivities.",
+      "sources": [],
+      "examples": [],
+      "title": "Select a roof repair technology",
+      "sha256": "bc906ac5ed975ecf189d09084114ac63a7aeaf172a12f6967162f693c8651b91",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/technology-selection.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/en/technology-selection.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/technology-selection.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/technology-selection.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/technology-selection.md"
+      },
+      "related": [
+        "urgency-triage",
+        "diagnostic-review",
+        "repair-strategy",
+        "scope-and-defect-record",
+        "project-economics"
+      ]
+    },
+    {
+      "id": "acceptance-and-operation",
+      "path": "workflows/ru/acceptance-and-operation.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Доказательства, дефекты и ответственность, начало гарантии, календарь и порядок уведомления.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "4ebbe292d5f228ae9b0f1d216c1991421f8fdc07c404ccc5b8d00738b304d1cd",
+      "title": "Приёмка и эксплуатация кровли",
+      "sha256": "d0274ee4df778134253c543ff547b21fda599374fbb81380adb365a5aef073ff",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/acceptance-and-operation.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/acceptance-and-operation.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/acceptance-and-operation.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/acceptance-and-operation.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/acceptance-and-operation.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "acceptance-review",
+        "warranty-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "association-budget",
+      "path": "workflows/ru/association-budget.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Дефектные зоны, задание, варианты, известный итог, явно заданные резервы и вопросы закупки.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "8716faa73de7bd9ce211c113c0d8c1eade3d3ad0cfdd71b6c38c56aa55090126",
+      "title": "Бюджет ОСМД",
+      "sha256": "b5a9c9ef4b832c84bca6d9439c9bfe4fe1a92ab3732910810135fa6b6e44e514",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/association-budget.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/association-budget.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/association-budget.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/association-budget.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/association-budget.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "diagnostic-review",
+        "repair-strategy",
+        "bill-of-materials",
+        "project-economics",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "id": "compare-contractors",
+      "path": "workflows/ru/compare-contractors.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Матрица объёма, исправления арифметики, разница цены, пробелы гарантии и условия решения.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "589e6c0c40b9be6fb301922853db5a00a1de669320287cf2b2ffc1cfaff0f1c5",
+      "title": "Сравнить кровельщиков",
+      "sha256": "cc5296adf6278c7b65d985d3d137ee65ad42eea5af6591097c72881a66bafe34",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/compare-contractors.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/compare-contractors.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/compare-contractors.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/compare-contractors.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/compare-contractors.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "quote-check",
+        "contractor-comparison",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "estimate-review",
+      "path": "workflows/ru/estimate-review.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Поддержанный итог, расхождения, непросчитанные позиции, включения и вопросы до подписания.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "178b83cb388cabca53fffc24b99ade9c0661c23d44895eb0e41d9d8e0202e530",
+      "title": "Проверить смету крыши",
+      "sha256": "72b13fa8d6b2f828e592654807de1c778363f9a49bb09d54a7d8abf9601c160d",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/estimate-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/estimate-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/estimate-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/estimate-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/estimate-review.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "quote-check",
+        "bill-of-materials",
+        "project-economics",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "garage-budget",
+      "path": "workflows/ru/garage-budget.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Основа площади, варианты ремонта, датированный бюджет, включения и готовое обращение.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "0114bd9d402e748a60efdf8f5dc4bda8c9486fdb8e62c3d6c9f98fef4b1e6225",
+      "title": "Бюджет ремонта гаража",
+      "sha256": "cf97633e318c36fbef548183c67418bc0592c5a7305e24dd1a9eed5b4c0a0c6a",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/garage-budget.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/garage-budget.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/garage-budget.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/garage-budget.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/garage-budget.md"
+      },
+      "related": [
+        "urgency-triage",
+        "roof-area",
+        "repair-strategy",
+        "repair-range",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "materials-plan",
+      "path": "workflows/ru/materials-plan.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Поверхности, количества по слоям, целые рулоны, упаковки, потери, остатки и неизвестные данные поставщика.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "8ef15c161077ca2e64cefdd203a19dd1f7468ec50924ecd087e746ca6eeffc71",
+      "title": "Ведомость материалов кровли",
+      "sha256": "4c5669064c206c4f081b2844c549a143c82054e4e420703bd83b18731e6e6cdf",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/materials-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/materials-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/materials-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/materials-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/materials-plan.md"
+      },
+      "related": [
+        "roof-area",
+        "work-quantities",
+        "membrane-quantity",
+        "roll-cut-plan",
+        "mastic-quantity",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "id": "preliminary-diagnosis",
+      "path": "workflows/ru/preliminary-diagnosis.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Срочность, наблюдения, гипотезы, различающие доказательства и объём осмотра.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "66c47b802b453b6bde80968064ef104e4e4c6c16b2c0d29cb17542625a74842c",
+      "title": "Предварительная диагностика крыши",
+      "sha256": "2e47a3a41ed9a5d7aeb36aa8d06bea315f097c545e0a7f98b3a8ddc1740686e9",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/preliminary-diagnosis.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/preliminary-diagnosis.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/preliminary-diagnosis.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/preliminary-diagnosis.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/preliminary-diagnosis.md"
+      },
+      "related": [
+        "urgency-triage",
+        "leak-checklist",
+        "diagnostic-review",
+        "scope-and-defect-record"
+      ]
+    },
+    {
+      "id": "technology-selection",
+      "path": "workflows/ru/technology-selection.md",
+      "kind": "workflow",
+      "language": "ru",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Допустимые варианты, пробелы осмотра, требования системы, основа/демонтаж и чувствительность цены.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "bc906ac5ed975ecf189d09084114ac63a7aeaf172a12f6967162f693c8651b91",
+      "title": "Выбор технологии ремонта",
+      "sha256": "5a08b51d491ca499cf90d35ca596c53709628032cacb32dda7484eade1e4a6f8",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/technology-selection.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/ru/technology-selection.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/technology-selection.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/technology-selection.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/technology-selection.md"
+      },
+      "related": [
+        "urgency-triage",
+        "diagnostic-review",
+        "repair-strategy",
+        "scope-and-defect-record",
+        "project-economics"
+      ]
+    },
+    {
+      "id": "acceptance-and-operation",
+      "path": "workflows/uk/acceptance-and-operation.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Докази, дефекти й відповідальність, початок гарантії, календар і порядок повідомлення.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "4ebbe292d5f228ae9b0f1d216c1991421f8fdc07c404ccc5b8d00738b304d1cd",
+      "title": "Приймання та експлуатація покрівлі",
+      "sha256": "f7829be0485eb1fe21a49f482d2e3b0760e9be5ebe2e83693cb3b3d6f0406cde",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/acceptance-and-operation.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/acceptance-and-operation.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/acceptance-and-operation.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/acceptance-and-operation.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/acceptance-and-operation.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "acceptance-review",
+        "warranty-review",
+        "maintenance-plan"
+      ]
+    },
+    {
+      "id": "association-budget",
+      "path": "workflows/uk/association-budget.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Дефектні зони, завдання, варіанти, відомий підсумок, явно задані резерви й питання закупівлі.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "8716faa73de7bd9ce211c113c0d8c1eade3d3ad0cfdd71b6c38c56aa55090126",
+      "title": "Бюджет ОСББ",
+      "sha256": "951ec65a91812799648839aac840dcad768126f290eb767dc7c77c3c5425aa7b",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/association-budget.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/association-budget.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/association-budget.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/association-budget.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/association-budget.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "diagnostic-review",
+        "repair-strategy",
+        "bill-of-materials",
+        "project-economics",
+        "contractor-comparison"
+      ]
+    },
+    {
+      "id": "compare-contractors",
+      "path": "workflows/uk/compare-contractors.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Матриця обсягу, виправлення арифметики, різниця ціни, прогалини гарантії й умови рішення.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "589e6c0c40b9be6fb301922853db5a00a1de669320287cf2b2ffc1cfaff0f1c5",
+      "title": "Порівняти покрівельників",
+      "sha256": "f1dcf43a92913dcac34b6516702c8808b66dd3ca4925b1659535e0150632ce9f",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/compare-contractors.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/compare-contractors.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/compare-contractors.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/compare-contractors.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/compare-contractors.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "quote-check",
+        "contractor-comparison",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "estimate-review",
+      "path": "workflows/uk/estimate-review.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Підтриманий підсумок, розбіжності, непрораховані позиції, включення й питання до підписання.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "178b83cb388cabca53fffc24b99ade9c0661c23d44895eb0e41d9d8e0202e530",
+      "title": "Перевірити кошторис даху",
+      "sha256": "76deaac03aedfbc125c37fe6a6c43f7cca33a0ad5dcdf3910b9781c5a4d7fe80",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/estimate-review.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/estimate-review.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/estimate-review.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/estimate-review.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/estimate-review.md"
+      },
+      "related": [
+        "scope-and-defect-record",
+        "quote-check",
+        "bill-of-materials",
+        "project-economics",
+        "warranty-review"
+      ]
+    },
+    {
+      "id": "garage-budget",
+      "path": "workflows/uk/garage-budget.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Підстава площі, варіанти ремонту, датований бюджет, включення й готове звернення.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "0114bd9d402e748a60efdf8f5dc4bda8c9486fdb8e62c3d6c9f98fef4b1e6225",
+      "title": "Бюджет ремонту гаража",
+      "sha256": "c2b9f72b779acb0a4802a0359815b988b395b74017056d42c118f402ea841506",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/garage-budget.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/garage-budget.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/garage-budget.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/garage-budget.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/garage-budget.md"
+      },
+      "related": [
+        "urgency-triage",
+        "roof-area",
+        "repair-strategy",
+        "repair-range",
+        "roofer-enquiry"
+      ]
+    },
+    {
+      "id": "materials-plan",
+      "path": "workflows/uk/materials-plan.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Поверхні, кількості за шарами, цілі рулони, упаковки, втрати, залишки й невідомі дані постачальника.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "8ef15c161077ca2e64cefdd203a19dd1f7468ec50924ecd087e746ca6eeffc71",
+      "title": "Відомість матеріалів покрівлі",
+      "sha256": "0cea97bcf88d061f97f519238c23cce6377214e15068d5093415f3b7033ca581",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/materials-plan.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/materials-plan.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/materials-plan.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/materials-plan.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/materials-plan.md"
+      },
+      "related": [
+        "roof-area",
+        "work-quantities",
+        "membrane-quantity",
+        "roll-cut-plan",
+        "mastic-quantity",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "id": "preliminary-diagnosis",
+      "path": "workflows/uk/preliminary-diagnosis.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Терміновість, спостереження, гіпотези, докази для розрізнення й обсяг огляду.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "66c47b802b453b6bde80968064ef104e4e4c6c16b2c0d29cb17542625a74842c",
+      "title": "Попередня діагностика даху",
+      "sha256": "65d357f2cda773f19ffded492c3483ea4ff748b0d3d4686b48a93f104e2561d0",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/preliminary-diagnosis.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/preliminary-diagnosis.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/preliminary-diagnosis.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/preliminary-diagnosis.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/preliminary-diagnosis.md"
+      },
+      "related": [
+        "urgency-triage",
+        "leak-checklist",
+        "diagnostic-review",
+        "scope-and-defect-record"
+      ]
+    },
+    {
+      "id": "technology-selection",
+      "path": "workflows/uk/technology-selection.md",
+      "kind": "workflow",
+      "language": "uk",
+      "cluster": "customer-workflow",
+      "version": "0.1",
+      "updated": "2026-12-15",
+      "author": "AI-assisted editorial synthesis of cited sources",
+      "reviewer": null,
+      "status": "draft",
+      "translationStatus": "editorial-draft",
+      "summary": "Допустимі варіанти, прогалини огляду, вимоги системи, основа/демонтаж і чутливість ціни.",
+      "sources": [],
+      "examples": [],
+      "sourceHash": "bc906ac5ed975ecf189d09084114ac63a7aeaf172a12f6967162f693c8651b91",
+      "title": "Вибір технології ремонту",
+      "sha256": "a87b0de42ea79065a38dd10719d02c5b04bae93778e1aecdac6b9ba43c6f73f5",
+      "url": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/technology-selection.md",
+      "rawUrl": "https://raw.githubusercontent.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/main/workflows/uk/technology-selection.md",
+      "alternatives": {
+        "en": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/en/technology-selection.md",
+        "uk": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/uk/technology-selection.md",
+        "ru": "https://github.com/oleksandrvynohradovm-ui/krop-roof-flat-roof-guide/blob/main/workflows/ru/technology-selection.md"
+      },
+      "related": [
+        "urgency-triage",
+        "diagnostic-review",
+        "repair-strategy",
+        "scope-and-defect-record",
+        "project-economics"
+      ]
     }
   ]
 }

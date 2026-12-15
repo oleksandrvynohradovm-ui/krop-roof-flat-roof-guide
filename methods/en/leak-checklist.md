@@ -1,7 +1,7 @@
 # What should I record after a leak?
 
 **Editorial draft · Technical review pending**
-ID `leak-checklist` · Version 0.2 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `leak-checklist` · Version 0.3 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -46,10 +46,16 @@ Water can travel from the entry point before it becomes visible inside. See the 
 
 ## Document record
 
-ID leak-checklist · en · v0.2 · 2026-12-15
+ID leak-checklist · en · v0.3 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/leak-checklist.md) · [UK](../uk/leak-checklist.md) · [RU](../ru/leak-checklist.md)
 
 [leak-observations](https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli)
+
+## Input types and safe use
+
+Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+
+Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

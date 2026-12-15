@@ -1,7 +1,7 @@
 # Estimate roofing mastic quantity
 
 **Editorial draft · Technical review pending**
-ID `mastic-quantity` · Version 0.2 · Prepared for Krop Roof · Revised 2026-12-15
+ID `mastic-quantity` · Version 0.3 · Prepared for Krop Roof · Revised 2026-12-15
 
 ## Task and applicability
 
@@ -37,10 +37,16 @@ State product reference, rate basis, treatment dimensions, quantity unit, coats,
 
 ## Document record
 
-ID mastic-quantity · en · v0.2 · 2026-12-15
+ID mastic-quantity · en · v0.3 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/mastic-quantity.md) · [UK](../uk/mastic-quantity.md) · [RU](../ru/mastic-quantity.md)
 
 [mastic-compatibility](https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf) · [mastic-coverage](https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html)
+
+## Input types and safe use
+
+Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+
+Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

@@ -1,13 +1,14 @@
 [
   {
     "sources": [
-      "leak-observations"
+      "leak-observations",
+      "roof-safety"
     ],
     "path": "methods/en/leak-checklist.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What should I record after a leak?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "en",
@@ -16,18 +17,20 @@
     ],
     "updated": "2026-12-15",
     "id": "leak-checklist",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
       "mastic-compatibility",
-      "mastic-coverage"
+      "mastic-coverage",
+      "roof-safety"
     ],
     "path": "methods/en/mastic-quantity.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Estimate roofing mastic quantity",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -38,17 +41,19 @@
     ],
     "updated": "2026-12-15",
     "id": "mastic-quantity",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
-      "membrane-laps"
+      "membrane-laps",
+      "roof-safety"
     ],
     "path": "methods/en/membrane-quantity.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Estimate euroruberoid usage in square metres",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -58,17 +63,19 @@
     ],
     "updated": "2026-12-15",
     "id": "membrane-quantity",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
-      "local-prices"
+      "local-prices",
+      "roof-safety"
     ],
     "path": "methods/en/quote-check.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Check a flat roof estimate",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "budget",
     "reviewer": null,
     "language": "en",
@@ -78,17 +85,19 @@
     ],
     "updated": "2026-12-15",
     "id": "quote-check",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
-      "local-prices"
+      "local-prices",
+      "roof-safety"
     ],
     "path": "methods/en/repair-range.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What repair cost range follows from my quote?",
-    "version": "0.7",
+    "version": "0.8",
     "cluster": "budget",
     "reviewer": null,
     "language": "en",
@@ -99,15 +108,18 @@
     ],
     "updated": "2026-12-15",
     "id": "repair-range",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
-    "sources": [],
+    "sources": [
+      "roof-safety"
+    ],
     "path": "methods/en/roof-area.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "What area does my roof cover in plan?",
-    "version": "0.4",
+    "version": "0.5",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -118,17 +130,19 @@
     ],
     "updated": "2026-12-15",
     "id": "roof-area",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
-      "leak-observations"
+      "leak-observations",
+      "roof-safety"
     ],
     "path": "methods/en/roofer-enquiry.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Prepare a message to a roofer",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "en",
@@ -137,17 +151,19 @@
     ],
     "updated": "2026-12-15",
     "id": "roofer-enquiry",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
-      "membrane-laps"
+      "membrane-laps",
+      "roof-safety"
     ],
     "path": "methods/en/work-quantities.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "How much surface belongs to each work item?",
-    "version": "0.6",
+    "version": "0.7",
     "cluster": "measurements",
     "reviewer": null,
     "language": "en",
@@ -157,7 +173,8 @@
     ],
     "updated": "2026-12-15",
     "id": "work-quantities",
-    "kind": "method"
+    "kind": "method",
+    "translationStatus": "source-edition"
   },
   {
     "sources": [
@@ -333,13 +350,14 @@
   },
   {
     "sources": [
-      "leak-observations"
+      "leak-observations",
+      "roof-safety"
     ],
     "path": "methods/uk/leak-checklist.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Що записати після появи протікання?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "uk",
@@ -349,17 +367,19 @@
     "updated": "2026-12-15",
     "id": "leak-checklist",
     "kind": "method",
-    "sourceHash": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2"
+    "sourceHash": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "leak-observations"
+      "leak-observations",
+      "roof-safety"
     ],
     "path": "methods/ru/leak-checklist.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Что записать после появления протечки?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "ru",
@@ -369,18 +389,20 @@
     "updated": "2026-12-15",
     "id": "leak-checklist",
     "kind": "method",
-    "sourceHash": "d74a01a1407b1473b7b40237872c33f4c9fd3829c0ba2e39325285a46331ede2"
+    "sourceHash": "55dc5539b6c02e2e11f2f71a0109928d0a8b30190fa9267fb5d7d1df53709a7f",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
       "mastic-compatibility",
-      "mastic-coverage"
+      "mastic-coverage",
+      "roof-safety"
     ],
     "path": "methods/uk/mastic-quantity.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як розрахувати витрату покрівельної мастики?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -392,18 +414,20 @@
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method",
-    "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d"
+    "sourceHash": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
       "mastic-compatibility",
-      "mastic-coverage"
+      "mastic-coverage",
+      "roof-safety"
     ],
     "path": "methods/ru/mastic-quantity.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как рассчитать расход кровельной мастики?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -415,17 +439,19 @@
     "updated": "2026-12-15",
     "id": "mastic-quantity",
     "kind": "method",
-    "sourceHash": "1e456cdc3dd181d71e1728c20d0670b2fd8f7322473f8275fad3f5ee35d4cb4d"
+    "sourceHash": "cbcb09720199ccdb8a01b29ad29830ae4cba3a84a2eead9adbec92727ff858e8",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "membrane-laps"
+      "membrane-laps",
+      "roof-safety"
     ],
     "path": "methods/uk/membrane-quantity.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Скільки євроруберойду потрібно на покрівлю?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -436,17 +462,19 @@
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method",
-    "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283"
+    "sourceHash": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "membrane-laps"
+      "membrane-laps",
+      "roof-safety"
     ],
     "path": "methods/ru/membrane-quantity.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Сколько еврорубероида нужно на кровлю?",
-    "version": "0.2",
+    "version": "0.3",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -457,17 +485,19 @@
     "updated": "2026-12-15",
     "id": "membrane-quantity",
     "kind": "method",
-    "sourceHash": "36c0b05cfd2a5643d42bd283ef685b346fac7f9d9b485cc16e4c54ba9f66e283"
+    "sourceHash": "f21719cc28efa7dc4d39de955c985fc210178a76ff14d5270eeffda8be95c5e7",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "local-prices"
+      "local-prices",
+      "roof-safety"
     ],
     "path": "methods/uk/quote-check.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як перевірити кошторис ремонту даху?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "budget",
     "reviewer": null,
     "language": "uk",
@@ -478,17 +508,19 @@
     "updated": "2026-12-15",
     "id": "quote-check",
     "kind": "method",
-    "sourceHash": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5"
+    "sourceHash": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "local-prices"
+      "local-prices",
+      "roof-safety"
     ],
     "path": "methods/ru/quote-check.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как проверить смету ремонта крыши?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "budget",
     "reviewer": null,
     "language": "ru",
@@ -499,17 +531,19 @@
     "updated": "2026-12-15",
     "id": "quote-check",
     "kind": "method",
-    "sourceHash": "fabdbcf9700bae20dd035f28892df518a9b58b44298eca9bc51bfce7b9b6efb5"
+    "sourceHash": "76bafbd1d52d1d603c32be9051932ce950dfef5984f626e527162de3bcfb1f9f",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "local-prices"
+      "local-prices",
+      "roof-safety"
     ],
     "path": "methods/uk/repair-range.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як оцінити вартість ремонту покрівлі?",
-    "version": "0.7",
+    "version": "0.8",
     "cluster": "budget",
     "reviewer": null,
     "language": "uk",
@@ -521,17 +555,19 @@
     "updated": "2026-12-15",
     "id": "repair-range",
     "kind": "method",
-    "sourceHash": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b"
+    "sourceHash": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "local-prices"
+      "local-prices",
+      "roof-safety"
     ],
     "path": "methods/ru/repair-range.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как оценить стоимость ремонта кровли?",
-    "version": "0.7",
+    "version": "0.8",
     "cluster": "budget",
     "reviewer": null,
     "language": "ru",
@@ -543,15 +579,18 @@
     "updated": "2026-12-15",
     "id": "repair-range",
     "kind": "method",
-    "sourceHash": "25b25eeb89a6a600bb882c6cd712d75ceee718baec4e9b559fdf0559a815a84b"
+    "sourceHash": "c9cf498c90e756e093334df4c4313f9739d80f57cf922bf4dae0e204c1f7a4e6",
+    "translationStatus": "editorial-draft"
   },
   {
-    "sources": [],
+    "sources": [
+      "roof-safety"
+    ],
     "path": "methods/uk/roof-area.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як розрахувати площу плоскої покрівлі?",
-    "version": "0.4",
+    "version": "0.5",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -563,15 +602,18 @@
     "updated": "2026-12-15",
     "id": "roof-area",
     "kind": "method",
-    "sourceHash": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c"
+    "sourceHash": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
+    "translationStatus": "editorial-draft"
   },
   {
-    "sources": [],
+    "sources": [
+      "roof-safety"
+    ],
     "path": "methods/ru/roof-area.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как рассчитать площадь плоской кровли?",
-    "version": "0.4",
+    "version": "0.5",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -583,17 +625,19 @@
     "updated": "2026-12-15",
     "id": "roof-area",
     "kind": "method",
-    "sourceHash": "da56debfae42be0aee45fc572b3d8a8a30dcfe470d5da58ed3fa061c9412538c"
+    "sourceHash": "f85dafc7b9824e375698a85fa9c4888fdb608a0047732345e1a242297af40379",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "leak-observations"
+      "leak-observations",
+      "roof-safety"
     ],
     "path": "methods/uk/roofer-enquiry.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як підготувати звернення до покрівельника?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "uk",
@@ -603,17 +647,19 @@
     "updated": "2026-12-15",
     "id": "roofer-enquiry",
     "kind": "method",
-    "sourceHash": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf"
+    "sourceHash": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "leak-observations"
+      "leak-observations",
+      "roof-safety"
     ],
     "path": "methods/ru/roofer-enquiry.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как подготовить обращение к кровельщику?",
-    "version": "0.1",
+    "version": "0.2",
     "cluster": "diagnosis",
     "reviewer": null,
     "language": "ru",
@@ -623,17 +669,19 @@
     "updated": "2026-12-15",
     "id": "roofer-enquiry",
     "kind": "method",
-    "sourceHash": "8ef4e3bd1623a0fde27cf7bc39636e081f51c3eaae8c777846fd305bb08e8edf"
+    "sourceHash": "5cd7babed5217fde690e4fdca2d4b2d84b0bd13672a515f0c946e157aa28bfc0",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "membrane-laps"
+      "membrane-laps",
+      "roof-safety"
     ],
     "path": "methods/uk/work-quantities.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Як відокремити площу покриття від примикань?",
-    "version": "0.6",
+    "version": "0.7",
     "cluster": "measurements",
     "reviewer": null,
     "language": "uk",
@@ -644,17 +692,19 @@
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method",
-    "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1"
+    "sourceHash": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
-      "membrane-laps"
+      "membrane-laps",
+      "roof-safety"
     ],
     "path": "methods/ru/work-quantities.md",
     "status": "draft",
     "author": "Krop Roof reported practice; AI-assisted editorial preparation",
     "summary": "Как отделить площадь покрытия от примыканий?",
-    "version": "0.6",
+    "version": "0.7",
     "cluster": "measurements",
     "reviewer": null,
     "language": "ru",
@@ -665,7 +715,8 @@
     "updated": "2026-12-15",
     "id": "work-quantities",
     "kind": "method",
-    "sourceHash": "0f595cc4a48a2549c7156451d749baf56231fef5b085708a7e3e27d6e70ccbe1"
+    "sourceHash": "ab8e6929a3f900551c09d971fb6dc47eb293d5b43f980f9269c4b82bdac98c09",
+    "translationStatus": "editorial-draft"
   },
   {
     "sources": [
@@ -1030,5 +1081,1057 @@
     ],
     "examples": [],
     "sourceHash": "04778925f74165fe8bd46f946674a392e44c1037c5990242ce15ed9ad083b0a7"
+  },
+  {
+    "id": "urgency-triage",
+    "path": "decisions/en/urgency-triage.md",
+    "kind": "decision",
+    "language": "en",
+    "cluster": "diagnosis",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Choose a safe next action from reported observations before discussing costs.",
+    "sources": [
+      "roof-safety"
+    ],
+    "examples": []
+  },
+  {
+    "id": "urgency-triage",
+    "path": "decisions/uk/urgency-triage.md",
+    "kind": "decision",
+    "language": "uk",
+    "cluster": "diagnosis",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Визначте безпечну наступну дію за спостереженнями до обговорення ціни.",
+    "sources": [
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "0fb09d3dadccffd444ed5862fde6591e42df2ad71699cc90a4ba2ebfde55ad32"
+  },
+  {
+    "id": "urgency-triage",
+    "path": "decisions/ru/urgency-triage.md",
+    "kind": "decision",
+    "language": "ru",
+    "cluster": "diagnosis",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Определите безопасное следующее действие по наблюдениям до обсуждения цены.",
+    "sources": [
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "0fb09d3dadccffd444ed5862fde6591e42df2ad71699cc90a4ba2ebfde55ad32"
+  },
+  {
+    "id": "diagnostic-review",
+    "path": "methods/en/diagnostic-review.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "diagnosis",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Turn leak history and photographs into a bounded investigation plan, including repeat leaks and possible condensation.",
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ],
+    "examples": []
+  },
+  {
+    "id": "diagnostic-review",
+    "path": "methods/uk/diagnostic-review.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "diagnosis",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Перетворіть історію протікань і фото на план перевірки, включно з повторними протіканнями й можливим конденсатом.",
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ],
+    "examples": [],
+    "sourceHash": "9eb3721ece8deea4540884fd0402160987da11294782efc9f4479338aa55254f"
+  },
+  {
+    "id": "diagnostic-review",
+    "path": "methods/ru/diagnostic-review.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "diagnosis",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Превратите историю протечек и фото в план проверки, включая повторные протечки и возможный конденсат.",
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ],
+    "examples": [],
+    "sourceHash": "9eb3721ece8deea4540884fd0402160987da11294782efc9f4479338aa55254f"
+  },
+  {
+    "id": "repair-strategy",
+    "path": "decisions/en/repair-strategy.md",
+    "kind": "decision",
+    "language": "en",
+    "cluster": "assemblies",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Compare local repair, overlay, partial removal and replacement without deciding from age or a photo alone.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ],
+    "examples": []
+  },
+  {
+    "id": "repair-strategy",
+    "path": "decisions/uk/repair-strategy.md",
+    "kind": "decision",
+    "language": "uk",
+    "cluster": "assemblies",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Порівняйте локальний ремонт, перекриття, частковий демонтаж і заміну за доказами.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ],
+    "examples": [],
+    "sourceHash": "a37caf5b459e3e2322c6b1fe57648fd60abfaea65f409e6c4ea57d23481a1c90"
+  },
+  {
+    "id": "repair-strategy",
+    "path": "decisions/ru/repair-strategy.md",
+    "kind": "decision",
+    "language": "ru",
+    "cluster": "assemblies",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Сравните локальный ремонт, перекрытие, частичный демонтаж и замену по доказательствам.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ],
+    "examples": [],
+    "sourceHash": "a37caf5b459e3e2322c6b1fe57648fd60abfaea65f409e6c4ea57d23481a1c90"
+  },
+  {
+    "id": "roll-cut-plan",
+    "path": "methods/en/roll-cut-plan.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "measurements",
+    "version": "0.2",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Compare feasible cutting plans and count purchased stock, laid membrane, scrap and reusable leftovers.",
+    "sources": [
+      "membrane-laps"
+    ],
+    "examples": []
+  },
+  {
+    "id": "roll-cut-plan",
+    "path": "methods/uk/roll-cut-plan.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "measurements",
+    "version": "0.2",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Порівняйте допустимі розкладки та облікуйте закупівлю, укладений матеріал, відходи й залишки.",
+    "sources": [
+      "membrane-laps"
+    ],
+    "examples": [],
+    "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4"
+  },
+  {
+    "id": "roll-cut-plan",
+    "path": "methods/ru/roll-cut-plan.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "measurements",
+    "version": "0.2",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Сравните допустимые раскладки и учтите закупку, уложенный материал, отходы и остатки.",
+    "sources": [
+      "membrane-laps"
+    ],
+    "examples": [],
+    "sourceHash": "884660a31e264d6cc3a19163033c61db11be613c4fa6742569516486c4ac95c4"
+  },
+  {
+    "id": "bill-of-materials",
+    "path": "methods/en/bill-of-materials.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "measurements",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Combine field, upstands, primer, mastic, trim and removal quantities without mixing work area and purchasing units.",
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ],
+    "examples": []
+  },
+  {
+    "id": "bill-of-materials",
+    "path": "methods/uk/bill-of-materials.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "measurements",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Об’єднайте основу, примикання, праймер, мастику, планки й демонтаж без змішування робочих та закупівельних одиниць.",
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "0fceabf6af68ee24adc223fd0a28ac4e11047dc2ea608566cf34079a9028e053"
+  },
+  {
+    "id": "bill-of-materials",
+    "path": "methods/ru/bill-of-materials.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "measurements",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Объедините основу, примыкания, праймер, мастику, планки и демонтаж без смешения рабочих и закупочных единиц.",
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "0fceabf6af68ee24adc223fd0a28ac4e11047dc2ea608566cf34079a9028e053"
+  },
+  {
+    "id": "project-economics",
+    "path": "methods/en/project-economics.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "budget",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Compare feasible options over a common scope and horizon with explicit uncertainty.",
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ],
+    "examples": []
+  },
+  {
+    "id": "project-economics",
+    "path": "methods/uk/project-economics.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "budget",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Порівняйте допустимі варіанти за спільного обсягу й горизонту з явною невизначеністю.",
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "b299818748f93d2a02b19d1ee51112c0f79517f08fecc376c5e6ee8e1af9cd36"
+  },
+  {
+    "id": "project-economics",
+    "path": "methods/ru/project-economics.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "budget",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Сравните допустимые варианты при общем объёме и горизонте с явной неопределённостью.",
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "b299818748f93d2a02b19d1ee51112c0f79517f08fecc376c5e6ee8e1af9cd36"
+  },
+  {
+    "id": "contractor-comparison",
+    "path": "methods/en/contractor-comparison.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Expose scope and evidence differences before choosing the lowest comparable offer.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "examples": []
+  },
+  {
+    "id": "contractor-comparison",
+    "path": "methods/uk/contractor-comparison.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Покажіть різницю обсягів і доказів перед вибором порівнюваної пропозиції.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "examples": [],
+    "sourceHash": "c901476acf61961969f7a68cf72ea56019c44f2445ab48a18d1e75d8b21b1232"
+  },
+  {
+    "id": "contractor-comparison",
+    "path": "methods/ru/contractor-comparison.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Покажите разницу объёмов и доказательств до выбора сопоставимого предложения.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "examples": [],
+    "sourceHash": "c901476acf61961969f7a68cf72ea56019c44f2445ab48a18d1e75d8b21b1232"
+  },
+  {
+    "id": "scope-and-defect-record",
+    "path": "methods/en/scope-and-defect-record.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Separate observed defects, confirmed survey findings and proposed works in a customer-owned record.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "examples": []
+  },
+  {
+    "id": "scope-and-defect-record",
+    "path": "methods/uk/scope-and-defect-record.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Відокремте спостережені дефекти, підтвердження огляду та запропоновані роботи в записі замовника.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "examples": [],
+    "sourceHash": "e3f9a263362d31eb37f2478b958c54e555506067619ca696ef83d0f270819be1"
+  },
+  {
+    "id": "scope-and-defect-record",
+    "path": "methods/ru/scope-and-defect-record.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Разделите наблюдаемые дефекты, подтверждения осмотра и предлагаемые работы в записи заказчика.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "examples": [],
+    "sourceHash": "e3f9a263362d31eb37f2478b958c54e555506067619ca696ef83d0f270819be1"
+  },
+  {
+    "id": "warranty-review",
+    "path": "methods/en/warranty-review.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Identify who promises what, for which work, and how the owner documents a claim.",
+    "sources": [
+      "case-shop"
+    ],
+    "examples": []
+  },
+  {
+    "id": "warranty-review",
+    "path": "methods/uk/warranty-review.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Визначте, хто й що обіцяє, для яких робіт і як документувати звернення.",
+    "sources": [
+      "case-shop"
+    ],
+    "examples": [],
+    "sourceHash": "14f964baefa59a5f2a52ab4ec1a1bdf1da78281c5efde64f67d4c03682d7aa34"
+  },
+  {
+    "id": "warranty-review",
+    "path": "methods/ru/warranty-review.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Определите, кто и что обещает, для каких работ и как документировать обращение.",
+    "sources": [
+      "case-shop"
+    ],
+    "examples": [],
+    "sourceHash": "14f964baefa59a5f2a52ab4ec1a1bdf1da78281c5efde64f67d4c03682d7aa34"
+  },
+  {
+    "id": "acceptance-review",
+    "path": "methods/en/acceptance-review.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Collect evidence before work is concealed and assess completion against the agreed specification.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ],
+    "examples": []
+  },
+  {
+    "id": "acceptance-review",
+    "path": "methods/uk/acceptance-review.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Зберіть докази до приховування робіт і оцініть завершення за погодженою специфікацією.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "6bf746e980c04c83e97c8679b6bb2db22e1a0e3ecb32f1cd3e1668d1da4d0f4a"
+  },
+  {
+    "id": "acceptance-review",
+    "path": "methods/ru/acceptance-review.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "customer-protection",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Соберите доказательства до скрытия работ и оцените завершение по согласованной спецификации.",
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ],
+    "examples": [],
+    "sourceHash": "6bf746e980c04c83e97c8679b6bb2db22e1a0e3ecb32f1cd3e1668d1da4d0f4a"
+  },
+  {
+    "id": "maintenance-plan",
+    "path": "methods/en/maintenance-plan.md",
+    "kind": "method",
+    "language": "en",
+    "cluster": "operation",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Create a practical inspection calendar using the installed system and contract requirements.",
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ],
+    "examples": []
+  },
+  {
+    "id": "maintenance-plan",
+    "path": "methods/uk/maintenance-plan.md",
+    "kind": "method",
+    "language": "uk",
+    "cluster": "operation",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Створіть календар оглядів за вимогами встановленої системи й договору.",
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ],
+    "examples": [],
+    "sourceHash": "1bcf10ab41dfa4cc44609ec8250afa85b73c7e3576e8384d9dbd5a229d37b0b0"
+  },
+  {
+    "id": "maintenance-plan",
+    "path": "methods/ru/maintenance-plan.md",
+    "kind": "method",
+    "language": "ru",
+    "cluster": "operation",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Создайте календарь осмотров по требованиям установленной системы и договора.",
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ],
+    "examples": [],
+    "sourceHash": "1bcf10ab41dfa4cc44609ec8250afa85b73c7e3576e8384d9dbd5a229d37b0b0"
+  },
+  {
+    "id": "preliminary-diagnosis",
+    "path": "workflows/en/preliminary-diagnosis.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Urgency, observations, hypotheses, distinguishing evidence and proposed survey.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "preliminary-diagnosis",
+    "path": "workflows/uk/preliminary-diagnosis.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Терміновість, спостереження, гіпотези, докази для розрізнення й обсяг огляду.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "66c47b802b453b6bde80968064ef104e4e4c6c16b2c0d29cb17542625a74842c"
+  },
+  {
+    "id": "preliminary-diagnosis",
+    "path": "workflows/ru/preliminary-diagnosis.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Срочность, наблюдения, гипотезы, различающие доказательства и объём осмотра.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "66c47b802b453b6bde80968064ef104e4e4c6c16b2c0d29cb17542625a74842c"
+  },
+  {
+    "id": "garage-budget",
+    "path": "workflows/en/garage-budget.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Area basis, repair candidates, dated budget range, inclusions and ready-to-send enquiry.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "garage-budget",
+    "path": "workflows/uk/garage-budget.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Підстава площі, варіанти ремонту, датований бюджет, включення й готове звернення.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "0114bd9d402e748a60efdf8f5dc4bda8c9486fdb8e62c3d6c9f98fef4b1e6225"
+  },
+  {
+    "id": "garage-budget",
+    "path": "workflows/ru/garage-budget.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Основа площади, варианты ремонта, датированный бюджет, включения и готовое обращение.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "0114bd9d402e748a60efdf8f5dc4bda8c9486fdb8e62c3d6c9f98fef4b1e6225"
+  },
+  {
+    "id": "association-budget",
+    "path": "workflows/en/association-budget.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Defect zones, agreed work brief, alternatives, known subtotal, reserves explicitly supplied and procurement questions.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "association-budget",
+    "path": "workflows/uk/association-budget.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Дефектні зони, завдання, варіанти, відомий підсумок, явно задані резерви й питання закупівлі.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "8716faa73de7bd9ce211c113c0d8c1eade3d3ad0cfdd71b6c38c56aa55090126"
+  },
+  {
+    "id": "association-budget",
+    "path": "workflows/ru/association-budget.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Дефектные зоны, задание, варианты, известный итог, явно заданные резервы и вопросы закупки.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "8716faa73de7bd9ce211c113c0d8c1eade3d3ad0cfdd71b6c38c56aa55090126"
+  },
+  {
+    "id": "compare-contractors",
+    "path": "workflows/en/compare-contractors.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Comparable scope matrix, arithmetic corrections, price differences, warranty gaps and decision conditions.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "compare-contractors",
+    "path": "workflows/uk/compare-contractors.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Матриця обсягу, виправлення арифметики, різниця ціни, прогалини гарантії й умови рішення.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "589e6c0c40b9be6fb301922853db5a00a1de669320287cf2b2ffc1cfaff0f1c5"
+  },
+  {
+    "id": "compare-contractors",
+    "path": "workflows/ru/compare-contractors.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Матрица объёма, исправления арифметики, разница цены, пробелы гарантии и условия решения.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "589e6c0c40b9be6fb301922853db5a00a1de669320287cf2b2ffc1cfaff0f1c5"
+  },
+  {
+    "id": "materials-plan",
+    "path": "workflows/en/materials-plan.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Measured surfaces, per-layer quantities, whole stock, packs, losses, leftovers and unresolved supplier inputs.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "materials-plan",
+    "path": "workflows/uk/materials-plan.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Поверхні, кількості за шарами, цілі рулони, упаковки, втрати, залишки й невідомі дані постачальника.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "8ef15c161077ca2e64cefdd203a19dd1f7468ec50924ecd087e746ca6eeffc71"
+  },
+  {
+    "id": "materials-plan",
+    "path": "workflows/ru/materials-plan.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Поверхности, количества по слоям, целые рулоны, упаковки, потери, остатки и неизвестные данные поставщика.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "8ef15c161077ca2e64cefdd203a19dd1f7468ec50924ecd087e746ca6eeffc71"
+  },
+  {
+    "id": "estimate-review",
+    "path": "workflows/en/estimate-review.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Supported subtotal, discrepancies, unpriced items, inclusions and questions before signing.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "estimate-review",
+    "path": "workflows/uk/estimate-review.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Підтриманий підсумок, розбіжності, непрораховані позиції, включення й питання до підписання.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "178b83cb388cabca53fffc24b99ade9c0661c23d44895eb0e41d9d8e0202e530"
+  },
+  {
+    "id": "estimate-review",
+    "path": "workflows/ru/estimate-review.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Поддержанный итог, расхождения, непросчитанные позиции, включения и вопросы до подписания.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "178b83cb388cabca53fffc24b99ade9c0661c23d44895eb0e41d9d8e0202e530"
+  },
+  {
+    "id": "technology-selection",
+    "path": "workflows/en/technology-selection.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Feasible options, survey gaps, assembly requirements, base/removal scope and cost sensitivities.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "technology-selection",
+    "path": "workflows/uk/technology-selection.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Допустимі варіанти, прогалини огляду, вимоги системи, основа/демонтаж і чутливість ціни.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "bc906ac5ed975ecf189d09084114ac63a7aeaf172a12f6967162f693c8651b91"
+  },
+  {
+    "id": "technology-selection",
+    "path": "workflows/ru/technology-selection.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Допустимые варианты, пробелы осмотра, требования системы, основа/демонтаж и чувствительность цены.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "bc906ac5ed975ecf189d09084114ac63a7aeaf172a12f6967162f693c8651b91"
+  },
+  {
+    "id": "acceptance-and-operation",
+    "path": "workflows/en/acceptance-and-operation.md",
+    "kind": "workflow",
+    "language": "en",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "source-edition",
+    "summary": "Evidence checklist, defects and responsibility, warranty start basis, maintenance calendar and reporting process.",
+    "sources": [],
+    "examples": []
+  },
+  {
+    "id": "acceptance-and-operation",
+    "path": "workflows/uk/acceptance-and-operation.md",
+    "kind": "workflow",
+    "language": "uk",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Докази, дефекти й відповідальність, початок гарантії, календар і порядок повідомлення.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "4ebbe292d5f228ae9b0f1d216c1991421f8fdc07c404ccc5b8d00738b304d1cd"
+  },
+  {
+    "id": "acceptance-and-operation",
+    "path": "workflows/ru/acceptance-and-operation.md",
+    "kind": "workflow",
+    "language": "ru",
+    "cluster": "customer-workflow",
+    "version": "0.1",
+    "updated": "2026-12-15",
+    "author": "AI-assisted editorial synthesis of cited sources",
+    "reviewer": null,
+    "status": "draft",
+    "translationStatus": "editorial-draft",
+    "summary": "Доказательства, дефекты и ответственность, начало гарантии, календарь и порядок уведомления.",
+    "sources": [],
+    "examples": [],
+    "sourceHash": "4ebbe292d5f228ae9b0f1d216c1991421f8fdc07c404ccc5b8d00738b304d1cd"
   }
 ]

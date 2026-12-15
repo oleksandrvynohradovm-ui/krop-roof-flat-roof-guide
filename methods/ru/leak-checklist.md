@@ -14,10 +14,16 @@
 
 ## Запись документа
 
-ID leak-checklist · ru · v0.2 · 2026-12-15
+ID leak-checklist · ru · v0.3 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/leak-checklist.md) · [UK](../uk/leak-checklist.md) · [RU](../ru/leak-checklist.md)
 
 [leak-observations](https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli)
+
+## Типы данных и безопасное применение
+
+Размеры и ставки являются конечными числами в указанных единицах; количества являются целыми. Неизвестное остаётся неизвестным и отличается от нуля. Перед расчётом укажите основу замера или цены.
+
+Прекратите физическую самодиагностику при опасном или неподтверждённом доступе, хрупких поверхностях, электроопасности, деформациях или огневых работах. Нужен специалист. Расчёт в чате не разрешает выход на крышу или вскрытие. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

@@ -25,10 +25,16 @@
 
 ## Запись документа
 
-ID mastic-quantity · ru · v0.2 · 2026-12-15
+ID mastic-quantity · ru · v0.3 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/mastic-quantity.md) · [UK](../uk/mastic-quantity.md) · [RU](../ru/mastic-quantity.md)
 
 [mastic-compatibility](https://gbr.sika.com/dms/getdocument.get/03133954-33c2-49e0-897d-90092851879d/sika-black-jack-903bitumentrowelmastic.pdf) · [mastic-coverage](https://gbr.sika.com/en/distribution/roofing/bitumen/sika-black-jack-903bitumentrowelmastic.html)
+
+## Типы данных и безопасное применение
+
+Размеры и ставки являются конечными числами в указанных единицах; количества являются целыми. Неизвестное остаётся неизвестным и отличается от нуля. Перед расчётом укажите основу замера или цены.
+
+Прекратите физическую самодиагностику при опасном или неподтверждённом доступе, хрупких поверхностях, электроопасности, деформациях или огневых работах. Нужен специалист. Расчёт в чате не разрешает выход на крышу или вскрытие. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

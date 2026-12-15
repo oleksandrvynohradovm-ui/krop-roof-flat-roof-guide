@@ -1,7 +1,7 @@
 # What repair cost range follows from my quote?
 
 **Editorial draft · Technical review pending**
-ID `repair-range` · Version 0.7 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `repair-range` · Version 0.8 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -57,10 +57,16 @@ The example is illustrative. Technical reviewer and approval date are pending. V
 
 ## Document record
 
-ID repair-range · en · v0.7 · 2026-12-15
+ID repair-range · en · v0.8 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/repair-range.md) · [UK](../uk/repair-range.md) · [RU](../ru/repair-range.md)
 
 [local-prices](https://krop-roof.com/prices)
+
+## Input types and safe use
+
+Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+
+Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

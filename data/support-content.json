@@ -1,0 +1,652 @@
+[
+  {
+    "id": "urgency-triage",
+    "kind": "decision",
+    "cluster": "diagnosis",
+    "titles": [
+      "How urgent is this roof problem?",
+      "Наскільки термінова проблема даху?",
+      "Насколько срочна проблема крыши?"
+    ],
+    "purpose": [
+      "Choose a safe next action from reported observations before discussing costs.",
+      "Визначте безпечну наступну дію за спостереженнями до обговорення ціни.",
+      "Определите безопасное следующее действие по наблюдениям до обсуждения цены."
+    ],
+    "inputs": [
+      "Report electrical exposure, smoke or fire, ceiling deformation, falling material, active water and whether protected access is confirmed. Use true, false or unknown for each observation.",
+      "Вкажіть електричну небезпеку, дим або вогонь, деформацію стелі, падіння матеріалу, активну воду та підтверджений захищений доступ. Для кожного спостереження використовуйте так, ні або невідомо.",
+      "Укажите электрическую опасность, дым или огонь, деформацию потолка, падение материала, активную воду и подтверждённый защищённый доступ. Для каждого наблюдения используйте да, нет или неизвестно."
+    ],
+    "steps": [
+      [
+        "Immediate danger reported → keep people away from the affected area and seek the appropriate emergency response. Do not approach live electrical equipment or a failing ceiling.",
+        "Active ingress without reported immediate danger → arrange prompt competent inspection and safe temporary protection.",
+        "No active ingress or hazard reported → schedule inspection and document changes. Unknown access → no owner roof entry."
+      ],
+      [
+        "Повідомлена безпосередня небезпека → відведіть людей від ураженої зони й зверніться до відповідної аварійної служби. Не наближайтеся до електрообладнання під напругою чи пошкодженої стелі.",
+        "Активне затікання без повідомленої негайної небезпеки → організуйте оперативний професійний огляд і безпечний тимчасовий захист.",
+        "Немає активної води чи повідомленої небезпеки → заплануйте огляд і фіксуйте зміни. Доступ невідомий → власник на дах не виходить."
+      ],
+      [
+        "Сообщена непосредственная опасность → отведите людей от поражённой зоны и обратитесь в соответствующую аварийную службу. Не приближайтесь к электрооборудованию под напряжением или повреждённому потолку.",
+        "Активное затекание без сообщённой немедленной опасности → организуйте оперативный профессиональный осмотр и безопасную временную защиту.",
+        "Нет активной воды или сообщённой опасности → запланируйте осмотр и фиксируйте изменения. Доступ неизвестен → владелец на крышу не выходит."
+      ]
+    ],
+    "examples": [
+      "Water near an electrical fitting → emergency escalation before measuring area. A dry old stain → record and inspect, with cause unresolved. Unknown hazards → ask first and keep access restricted.",
+      "Вода біля електроприладу → аварійне реагування перед замірами. Стара суха пляма → запис і огляд із невідомою причиною. Невідомі небезпеки → спочатку уточнення та обмежений доступ.",
+      "Вода у электроприбора → аварийное реагирование перед замерами. Старое сухое пятно → запись и осмотр с неизвестной причиной. Неизвестные опасности → сначала уточнение и ограниченный доступ."
+    ],
+    "outputs": [
+      "Urgency category, observed trigger, immediate safe action, unknowns and inspection request. No countdown or cause probability is inferred.",
+      "Категорія терміновості, спостережена підстава, безпечна дія, невідомі дані й запит огляду. Час до відмови та ймовірність причини не визначаються.",
+      "Категория срочности, наблюдаемое основание, безопасное действие, неизвестные данные и запрос осмотра. Время до отказа и вероятность причины не определяются."
+    ],
+    "sources": [
+      "roof-safety"
+    ],
+    "related": [
+      "diagnostic-review",
+      "roofer-enquiry"
+    ]
+  },
+  {
+    "id": "diagnostic-review",
+    "kind": "method",
+    "cluster": "diagnosis",
+    "titles": [
+      "Review roof symptoms and define the survey",
+      "Аналіз проявів і обсяг обстеження",
+      "Анализ проявлений и объём обследования"
+    ],
+    "purpose": [
+      "Turn leak history and photographs into a bounded investigation plan, including repeat leaks and possible condensation.",
+      "Перетворіть історію протікань і фото на план перевірки, включно з повторними протіканнями й можливим конденсатом.",
+      "Превратите историю протечек и фото в план проверки, включая повторные протечки и возможный конденсат."
+    ],
+    "inputs": [
+      "Location, time relative to rain, heating and occupancy, recurrence, previous work, visible blister/crack/detachment/standing water and photograph date, viewpoint and scale when available. Unknowns are allowed; conflicting observations remain separate.",
+      "Місце, час відносно дощу, опалення й користування, повторення, попередні роботи, видимі здуття/тріщини/відшарування/вода та дата, ракурс і масштаб фото за наявності. Невідомі дані допустимі, суперечливі спостереження зберігаються окремо.",
+      "Место, время относительно дождя, отопления и использования, повторение, прежние работы, видимые вздутия/трещины/отслоения/вода и дата, ракурс и масштаб фото при наличии. Неизвестные данные допустимы, противоречивые наблюдения сохраняются отдельно."
+    ],
+    "steps": [
+      [
+        "Run urgency triage. Describe only features visible in a photograph; do not infer hidden moisture, thickness or structural capacity.",
+        "Rain-linked and dry-weather symptoms can have different mechanisms. Keep rain entry, indoor moisture and internal services as hypotheses until inspection distinguishes them.",
+        "Blister/crack/detachment → record extent and location; qualified inspection checks adhesion, substrate and moisture. Standing water → ask for duration, drainage and level survey. Repeat leak → compare prior repair boundary with connected interfaces and water paths.",
+        "Request covering and detail inspection, drainage review and, where justified, moisture mapping or targeted opening by a competent person. Record the question each test answers."
+      ],
+      [
+        "Проведіть оцінку терміновості. Описуйте лише видимі на фото ознаки; не визначайте приховану вологу, товщину чи несучу здатність.",
+        "Прояви під час дощу й сухої погоди можуть мати різні механізми. Дощову воду, внутрішню вологу й комунікації залишайте гіпотезами до перевірки.",
+        "Здуття/тріщина/відшарування → зафіксуйте розмір і місце; фахівець перевіряє зчеплення, основу й вологу. Застій води → уточніть тривалість, водовідведення та висотний огляд. Повторна вода → зіставте межу попереднього ремонту з вузлами й шляхами води.",
+        "Запросіть огляд покриття, вузлів, водовідведення й за обґрунтованої потреби карту вологості або контрольне розкриття фахівцем. Для кожного тесту вкажіть питання."
+      ],
+      [
+        "Проведите оценку срочности. Описывайте только видимые на фото признаки; не определяйте скрытую влагу, толщину или несущую способность.",
+        "Проявления во время дождя и сухой погоды могут иметь разные механизмы. Дождевую воду, внутреннюю влагу и коммуникации оставляйте гипотезами до проверки.",
+        "Вздутие/трещина/отслоение → зафиксируйте размер и место; специалист проверяет сцепление, основание и влагу. Застой воды → уточните длительность, водоотвод и высотный осмотр. Повторная вода → сопоставьте границу прежнего ремонта с узлами и путями воды.",
+        "Запросите осмотр покрытия, узлов, водоотвода и при обоснованной необходимости карту влажности либо контрольное вскрытие специалистом. Для каждого теста укажите вопрос."
+      ]
+    ],
+    "examples": [
+      "A blister photo supports a visible raised area, not a confirmed wet insulation diagnosis. A wet patch in dry weather with high indoor humidity leaves condensation and other sources unresolved. A leak after patching needs a wider connected-area review, not an automatic whole-roof replacement.",
+      "Фото здуття підтверджує підняту ділянку, а не мокрий утеплювач. Пляма в суху погоду за високої внутрішньої вологості залишає конденсат та інші джерела невизначеними. Повторне протікання після латки потребує перевірки пов’язаної ділянки, а не автоматичної заміни всього даху.",
+      "Фото вздутия подтверждает приподнятый участок, а не мокрый утеплитель. Пятно в сухую погоду при высокой внутренней влажности оставляет конденсат и другие источники неопределёнными. Повторная протечка после латки требует проверки связанного участка, а не автоматической замены всей крыши."
+    ],
+    "outputs": [
+      "Observation/hypothesis/evidence-needed table, proposed survey scope and limitations. Stop physical DIY diagnosis for unsafe access, electricity, structural movement or invasive tests.",
+      "Таблиця спостереження/гіпотеза/потрібні докази, обсяг огляду й обмеження. Припиніть фізичну самодіагностику за небезпечного доступу, електрики, деформацій або потреби розкриття.",
+      "Таблица наблюдение/гипотеза/нужные доказательства, объём осмотра и ограничения. Прекратите физическую самодиагностику при опасном доступе, электричестве, деформациях или необходимости вскрытия."
+    ],
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ],
+    "related": [
+      "urgency-triage",
+      "leak-checklist",
+      "repair-strategy"
+    ]
+  },
+  {
+    "id": "repair-strategy",
+    "kind": "decision",
+    "cluster": "assemblies",
+    "titles": [
+      "Choose a repair strategy from survey evidence",
+      "Вибір ремонту за результатами огляду",
+      "Выбор ремонта по результатам осмотра"
+    ],
+    "purpose": [
+      "Compare local repair, overlay, partial removal and replacement without deciding from age or a photo alone.",
+      "Порівняйте локальний ремонт, перекриття, частковий демонтаж і заміну за доказами.",
+      "Сравните локальный ремонт, перекрытие, частичный демонтаж и замену по доказательствам."
+    ],
+    "inputs": [
+      "Survey zones and defects, substrate condition, moisture evidence, existing assembly, added load assessment, drainage, compatibility and proposed system specification. Record each as confirmed, failed or unknown.",
+      "Зони й дефекти огляду, стан основи, дані про вологу, існуюча конструкція, оцінка додаткового навантаження, водовідведення, сумісність і специфікація системи. Стан кожного пункту — підтверджено, не відповідає або невідомо.",
+      "Зоны и дефекты осмотра, состояние основания, данные о влаге, существующая конструкция, оценка дополнительной нагрузки, водоотвод, совместимость и спецификация системы. Состояние каждого пункта — подтверждено, не соответствует или неизвестно."
+    ],
+    "steps": [
+      [
+        "Isolated defect with adequate surrounding system → retain local repair as a candidate. Widespread or hidden deterioration → define affected zones before pricing.",
+        "Overlay candidate → require survey and system approval of existing condition, moisture, adhesion, loads, compatibility and drainage. Unknown evidence → withhold approval and request investigation. Confirmed unsuitable layers → price selective or full removal according to measured zones.",
+        "One versus two layers follows the specified assembly and repair purpose. An observed one-layer garage repair does not establish a general new-roof design rule.",
+        "Compare sheet and liquid systems by compatibility, details, curing/weather limits, protection, maintenance and documented performance. Require base restoration where the survey and chosen system call for it.",
+        "Garage/private house → clarify adjoining roofs and occupied spaces. Association → define authority and common-property scope. Commercial/industrial → define access, equipment, rooflights, hazardous materials and operational continuity."
+      ],
+      [
+        "Окремий дефект і придатна навколишня система → розгляньте локальний ремонт. Поширений чи прихований знос → визначте зони до ціни.",
+        "Кандидат на перекриття → потрібні огляд і погодження системи щодо стану, вологи, зчеплення, навантаження, сумісності й водовідведення. Невідомі докази → погодження відкладають до перевірки. Непридатні шари → оцініть вибірковий або повний демонтаж за зонами.",
+        "Один чи два шари визначає специфікація та мета ремонту. Одношаровий кейс гаража не встановлює загальне правило для нового даху.",
+        "Порівняйте рулонні й рідкі системи за сумісністю, вузлами, погодними умовами, твердненням, захистом, обслуговуванням і документованими властивостями. Відновлення основи визначають огляд і система.",
+        "Гараж/будинок → уточніть сусідів і приміщення. ОСББ → повноваження й спільне майно. Бізнес/виробництво → доступ, обладнання, ліхтарі, небезпечні матеріали й безперервність роботи."
+      ],
+      [
+        "Отдельный дефект и пригодная окружающая система → рассмотрите локальный ремонт. Распространённый или скрытый износ → определите зоны до цены.",
+        "Кандидат на перекрытие → нужны осмотр и согласование системы по состоянию, влаге, сцеплению, нагрузке, совместимости и водоотводу. Неизвестные доказательства → согласование откладывают до проверки. Непригодные слои → оцените выборочный либо полный демонтаж по зонам.",
+        "Один или два слоя определяет спецификация и цель ремонта. Однослойный кейс гаража не устанавливает общее правило для новой крыши.",
+        "Сравните рулонные и жидкие системы по совместимости, узлам, погодным условиям, отверждению, защите, обслуживанию и документированным свойствам. Восстановление основания определяют осмотр и система.",
+        "Гараж/дом → уточните соседей и помещения. ОСМД → полномочия и общее имущество. Бизнес/производство → доступ, оборудование, фонари, опасные материалы и непрерывность работы."
+      ]
+    ],
+    "examples": [
+      "A dry-looking photo with unknown underlying moisture leaves overlay unapproved. A verified isolated seam defect can support a local option. Two quotes with different layer systems require performance and scope alignment before price comparison.",
+      "Сухе на вигляд фото за невідомої прихованої вологи не погоджує перекриття. Підтверджений окремий дефект шва дозволяє локальний варіант. Пропозиції з різними шарами потребують узгодження властивостей і обсягу перед порівнянням ціни.",
+      "Сухое на вид фото при неизвестной скрытой влаге не согласует перекрытие. Подтверждённый отдельный дефект шва допускает локальный вариант. Предложения с разными слоями требуют согласования свойств и объёма перед сравнением цены."
+    ],
+    "outputs": [
+      "Candidate options, evidence gates, reasons for excluding or postponing an option and questions for a qualified designer. No brand preference or generic layer prescription.",
+      "Варіанти, умови допуску, причини виключення чи відкладення та питання проєктувальнику. Без переваги бренду чи універсального числа шарів.",
+      "Варианты, условия допуска, причины исключения или отсрочки и вопросы проектировщику. Без предпочтения бренда или универсального числа слоёв."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ],
+    "related": [
+      "diagnostic-review",
+      "project-economics",
+      "contractor-comparison"
+    ]
+  },
+  {
+    "id": "roll-cut-plan",
+    "kind": "method",
+    "cluster": "measurements",
+    "titles": [
+      "Plan cuts and whole-roll purchases",
+      "Розкрій і закупівля цілих рулонів",
+      "Раскрой и закупка целых рулонов"
+    ],
+    "purpose": [
+      "Compare feasible cutting plans and count purchased stock, laid membrane, scrap and reusable leftovers.",
+      "Порівняйте допустимі розкладки та облікуйте закупівлю, укладений матеріал, відходи й залишки.",
+      "Сравните допустимые раскладки и учтите закупку, уложенный материал, отходы и остатки."
+    ],
+    "inputs": [
+      "Roof surface dimensions in m, roll width and length, allowed direction, layer count, lap specification and required cuts with widths. For exact fixed-cut packing supply at most 12 full-width cut lengths, each positive and no longer than stock. Splitting needs an approved joint layout.",
+      "Розміри поверхні в м, ширина й довжина рулону, допустимий напрямок, шари, напуски та відрізки з ширинами. Для точного пакування заданих відрізків подайте до 12 повноширинних довжин, кожна додатна й не довша рулону. Поділ потребує погоджених стиків.",
+      "Размеры поверхности в м, ширина и длина рулона, допустимое направление, слои, нахлёсты и отрезки с ширинами. Для точной упаковки заданных отрезков подайте до 12 полноширинных длин, каждая положительна и не длиннее рулона. Разделение требует согласованных стыков."
+    ],
+    "steps": [
+      [
+        "For continuous strips, N = max(1, ceiling((field width − side lap)/(sheet width − side lap))). For more than one strip, the final strip width is the remaining coverage plus its one overlap. A single strip has no side lap. Verify the finished width and cut lengths.",
+        "For each permitted orientation, list actual pieces, including specified end joints and staggering. Pack fixed full-width lengths into stock rolls by considering feasible assignments; the lowest valid count is optimal only for that fixed list. With more than 12 cuts use a documented heuristic and label optimality unproved.",
+        "Purchased area = whole rolls × roll width × length. Purchased area = laid cut area + discarded scrap + measured reusable offcuts. Side trimming can form a reusable offcut, not automatic scrap. Avoid counting leftover material as installed.",
+        "Compare both allowed directions and report differences in cuts, joints and leftover dimensions. Use each layer's own approved layout. This comparison cannot establish a global installation optimum."
+      ],
+      [
+        "Для суцільних смуг N = max(1, округлення вгору((ширина даху − напуск)/(ширина полотна − напуск))). За кількох смуг остання покриває залишок і один напуск. Єдина смуга не має бокового напуску. Перевірте готову ширину й довжини.",
+        "Для кожного дозволеного напрямку перелічіть відрізки з торцевими стиками й зміщенням. Пакуйте задані повноширинні довжини в рулони через допустимі розподіли; мінімум є оптимальним лише для цього списку. Понад 12 відрізків використовуйте описану евристику з непідтвердженою оптимальністю.",
+        "Закуплена площа = цілі рулони × ширина × довжина. Закупівля = укладена площа + відходи + виміряні придатні залишки. Обрізок ширини може бути придатним залишком. Не включайте залишок до укладеного.",
+        "Порівняйте обидва дозволені напрямки, стики й розміри залишків. Для кожного шару потрібна власна розкладка. Глобальна оптимальність монтажу не встановлюється."
+      ],
+      [
+        "Для непрерывных полос N = max(1, округление вверх((ширина крыши − нахлёст)/(ширина полотна − нахлёст))). При нескольких полосах последняя покрывает остаток и один нахлёст. Единственная полоса не имеет бокового нахлёста. Проверьте готовую ширину и длины.",
+        "Для каждого разрешённого направления перечислите отрезки с торцевыми стыками и смещением. Упакуйте заданные полноширинные длины в рулоны через допустимые распределения; минимум оптимален только для этого списка. Свыше 12 отрезков используйте описанную эвристику с неподтверждённой оптимальностью.",
+        "Закупленная площадь = целые рулоны × ширина × длина. Закупка = уложенная площадь + отходы + измеренные пригодные остатки. Обрезок ширины может быть пригодным остатком. Не включайте остаток в уложенное.",
+        "Сравните оба разрешённых направления, стыки и размеры остатков. Для каждого слоя нужна своя раскладка. Глобальная оптимальность монтажа не устанавливается."
+      ]
+    ],
+    "examples": [
+      "For the 6 × 5 m example with 1 × 10 m stock and 0.10 m side laps, seven 5 m cuts require four rolls: 40 m² purchased, 33 m² laid, and 7 m² split between a 5 m² full-width remainder and a 2 m² side offcut if both are retained. Fixed lengths [6,6,4,4] pack into two 10 m rolls. A cut longer than stock needs a joint plan.",
+      "Для прикладу 6 × 5 м, рулонів 1 × 10 м і напусків 0.10 м сім відрізків по 5 м потребують чотирьох рулонів: 40 м² закупівлі, 33 м² укладання та 7 м² залишків — 5 м² повноширинного й 2 м² бокового, якщо обидва збережені. Довжини [6,6,4,4] пакуються у два рулони по 10 м. Довший за рулон відрізок потребує плану стику.",
+      "Для примера 6 × 5 м, рулонов 1 × 10 м и нахлёстов 0.10 м семь отрезков по 5 м требуют четырёх рулонов: 40 м² закупки, 33 м² укладки и 7 м² остатков — 5 м² полноширинного и 2 м² бокового, если оба сохранены. Длины [6,6,4,4] упаковываются в два рулона по 10 м. Отрезок длиннее рулона требует плана стыка."
+    ],
+    "outputs": [
+      "Layout assumptions, piece list, whole rolls, laid area, scrap and dimensioned leftovers; exact or heuristic status. Round purchasing counts up to integers and keep material-area arithmetic unrounded until reporting.",
+      "Умови розкладки, список відрізків, цілі рулони, укладена площа, відходи й розмірні залишки; точний чи евристичний статус. Закупівлю округлюйте вгору до цілих, площу — після обчислень.",
+      "Условия раскладки, список отрезков, целые рулоны, уложенная площадь, отходы и размерные остатки; точный или эвристический статус. Закупку округляйте вверх до целых, площадь — после вычислений."
+    ],
+    "sources": [
+      "membrane-laps"
+    ],
+    "related": [
+      "membrane-quantity",
+      "bill-of-materials"
+    ],
+    "version": "0.2"
+  },
+  {
+    "id": "bill-of-materials",
+    "kind": "method",
+    "cluster": "measurements",
+    "titles": [
+      "Build a complete material and removal schedule",
+      "Повна відомість матеріалів і демонтажу",
+      "Полная ведомость материалов и демонтажа"
+    ],
+    "purpose": [
+      "Combine field, upstands, primer, mastic, trim and removal quantities without mixing work area and purchasing units.",
+      "Об’єднайте основу, примикання, праймер, мастику, планки й демонтаж без змішування робочих та закупівельних одиниць.",
+      "Объедините основу, примыкания, праймер, мастику, планки и демонтаж без смешения рабочих и закупочных единиц."
+    ],
+    "inputs": [
+      "Measured zones, specified layers and details, supplier consumption basis and pack sizes, removal area, layer thickness in m and density in kg/m³ if documented. Missing material identity or rate leaves its quantity unknown.",
+      "Виміряні зони, шари й вузли за специфікацією, норми та упаковки, площа демонтажу, товщина в м і густина в кг/м³ за документами. Невідомий виріб чи норма залишають кількість невідомою.",
+      "Измеренные зоны, слои и узлы по спецификации, нормы и упаковки, площадь демонтажа, толщина в м и плотность в кг/м³ по документам. Неизвестный состав или норма оставляют количество неизвестным."
+    ],
+    "steps": [
+      [
+        "Calculate field and vertical surfaces separately. List membrane by layer and cut plan, primer and mastic by product-specific treatment area or joint length, and trim by measured metres.",
+        "Apply per-coat consumption once per specified coat; apply a complete-build-up rate once. Convert m²/L by division. For uniform packs, packs = ceiling(required quantity/pack size). Keep kg and L separate without matching density.",
+        "Removal volume V = sum(area × thickness), in m³; mass = sum(volume × matching density), in kg. Unknown thickness or density prevents a confirmed disposal mass. Bulk transport volume is a separate supplied factor.",
+        "Record stock, usage, losses and reusable leftovers separately. Add setup, delivery and disposal as priced scope lines rather than invented material percentages."
+      ],
+      [
+        "Рахуйте основну й вертикальні поверхні окремо. Мембрану запишіть за шарами й розкроєм, праймер і мастику — за нормою конкретного виробу на площу чи стик, планки — за виміряними метрами.",
+        "Норму на шар застосуйте до кожного заданого шару, загальну — один раз. За м²/л діліть. Для однакових упаковок кількість = округлення вгору(витрата/упаковка). Без густини не змішуйте кг і л.",
+        "Демонтажний об’єм V = сума(площа × товщина), м³; маса = сума(об’єм × відповідна густина), кг. За невідомої товщини чи густини підтвердженої маси немає. Насипний об’єм транспорту задають окремо.",
+        "Відокремте закупівлю, використання, втрати й залишки. Підготовку, доставку й утилізацію додайте як погоджені позиції ціни."
+      ],
+      [
+        "Считайте основную и вертикальные поверхности отдельно. Мембрану запишите по слоям и раскрою, праймер и мастику — по норме конкретного состава на площадь или стык, планки — по измеренным метрам.",
+        "Норму на слой примените к каждому заданному слою, общую — один раз. При м²/л делите. Для одинаковых упаковок количество = округление вверх(расход/упаковка). Без плотности не смешивайте кг и л.",
+        "Демонтажный объём V = сумма(площадь × толщина), м³; масса = сумма(объём × соответствующая плотность), кг. При неизвестной толщине или плотности подтверждённой массы нет. Насыпной транспортный объём задают отдельно.",
+        "Разделите закупку, использование, потери и остатки. Подготовку, доставку и утилизацию добавьте как согласованные позиции цены."
+      ]
+    ],
+    "examples": [
+      "Synthetic schedule: 80 m² field plus 20 × 0.3 m gives 6 m² vertical. Primer at a supplied 0.3 L/m² over 80 m² gives 24 L and three 10 L packs. Removing 30 m² at 0.01 m gives 0.3 m³; at a supplied 1200 kg/m³, 360 kg. These are arithmetic inputs, not default consumption or density.",
+      "Навчально: 80 м² основи й 20 × 0.3 м дають 6 м² вертикалі. Праймер за заданих 0.3 л/м² на 80 м² — 24 л і три упаковки по 10 л. Демонтаж 30 м² по 0.01 м — 0.3 м³; за заданих 1200 кг/м³ — 360 кг. Це вихідні числа, а не типові норми.",
+      "Учебно: 80 м² основы и 20 × 0.3 м дают 6 м² вертикали. Праймер при заданных 0.3 л/м² на 80 м² — 24 л и три упаковки по 10 л. Демонтаж 30 м² по 0.01 м — 0.3 м³; при заданных 1200 кг/м³ — 360 кг. Это исходные числа, а не типовые нормы."
+    ],
+    "outputs": [
+      "Item, specification, measured quantity, allowance basis, purchase quantity, unit, source and unresolved data. Hazardous or structurally sensitive removal requires specialist assessment before pricing physical work.",
+      "Позиція, специфікація, виміряна кількість, підстава запасу, закупівля, одиниця, джерело та невідомі дані. Небезпечний або конструктивно чутливий демонтаж потребує фахівця.",
+      "Позиция, спецификация, измеренное количество, основание запаса, закупка, единица, источник и неизвестные данные. Опасный или конструктивно чувствительный демонтаж требует специалиста."
+    ],
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ],
+    "related": [
+      "work-quantities",
+      "roll-cut-plan",
+      "mastic-quantity",
+      "project-economics"
+    ]
+  },
+  {
+    "id": "project-economics",
+    "kind": "method",
+    "cluster": "budget",
+    "titles": [
+      "Compare full budgets, ownership cost and deferral",
+      "Бюджет, вартість володіння та відкладення ремонту",
+      "Бюджет, стоимость владения и отсрочка ремонта"
+    ],
+    "purpose": [
+      "Compare feasible options over a common scope and horizon with explicit uncertainty.",
+      "Порівняйте допустимі варіанти за спільного обсягу й горизонту з явною невизначеністю.",
+      "Сравните допустимые варианты при общем объёме и горизонте с явной неопределённостью."
+    ],
+    "inputs": [
+      "Itemised quantities and dated rates, setup/removal/base/detail/disposal/access/delivery lines, tax inclusion and discount order. For ownership cost supply yearly net cash flows, common horizon N and discount d > −1. Declare nominal or real price basis consistently. For deferral supply explicit scenarios and consequences; probabilities are optional only with evidence.",
+      "Кількості й датовані ставки, підготовка/демонтаж/основа/вузли/утилізація/доступ/доставка, податки й порядок знижок. Для володіння потрібні річні чисті витрати, спільний горизонт N і дисконт d > −1. Узгодьте номінальні чи реальні ціни. Для відкладення задайте сценарії й наслідки; ймовірності — лише з доказами.",
+      "Количества и датированные ставки, подготовка/демонтаж/основа/узлы/утилизация/доступ/доставка, налоги и порядок скидок. Для владения нужны годовые чистые затраты, общий горизонт N и дисконт d > −1. Согласуйте номинальные или реальные цены. Для отсрочки задайте сценарии и последствия; вероятности — только с доказательствами."
+    ],
+    "steps": [
+      [
+        "Normalise feasible options to the same performance and scope. Sum quantity × rate for non-overlapping items. Keep unpriced scope explicit. Apply only agreed discounts, taxes and contingency allowances.",
+        "LCC = sum(Ct/(1+d)^t), t = 0…N. Ct is net cash flow in the chosen currency in year t; salvage or credits are negative costs. Compare identical horizons. A missing future cost remains unknown; user-specified zero is valid.",
+        "For deferral, compare stated repair-now and repair-later cash-flow scenarios. Report the spread and break-even assumptions. Without evidenced probabilities do not calculate an expected damage loss.",
+        "Use ranges and sensitivity cases. Round monetary totals after computation, showing whole currency units and the input precision. Safety escalation prevents treating dangerous delay as an economic recommendation."
+      ],
+      [
+        "Узгодьте допустимі варіанти за властивостями й обсягом. Складіть кількість × ставку для неповторюваних позицій. Непрораховане зазначте. Знижки, податки й резерв застосуйте лише за погодженими даними.",
+        "LCC = сума(Ct/(1+d)^t), t = 0…N. Ct — чисті витрати в обраній валюті в році t; залишкова вартість чи повернення є від’ємними витратами. Порівнюйте однаковий горизонт. Невідомі майбутні витрати не дорівнюють нулю; заданий користувачем нуль допустимий.",
+        "Для відкладення порівняйте задані сценарії ремонту зараз і пізніше. Покажіть розкид і умови рівності. Без підтверджених ймовірностей не рахуйте очікуваний збиток.",
+        "Покажіть діапазони й чутливість. Грошовий підсумок округлюйте після обчислень до цілих з урахуванням точності даних. Небезпечне відкладення не обґрунтовується економією."
+      ],
+      [
+        "Согласуйте допустимые варианты по свойствам и объёму. Сложите количество × ставку для неповторяющихся позиций. Непросчитанное обозначьте. Скидки, налоги и резерв применяйте только по согласованным данным.",
+        "LCC = сумма(Ct/(1+d)^t), t = 0…N. Ct — чистые затраты в выбранной валюте в году t; остаточная стоимость или возврат являются отрицательными затратами. Сравнивайте одинаковый горизонт. Неизвестные будущие затраты не равны нулю; заданный пользователем ноль допустим.",
+        "Для отсрочки сравните заданные сценарии ремонта сейчас и позднее. Покажите разброс и условия равенства. Без подтверждённых вероятностей не считайте ожидаемый ущерб.",
+        "Покажите диапазоны и чувствительность. Денежный итог округляйте после вычислений до целых с учётом точности данных. Опасную отсрочку нельзя обосновать экономией."
+      ]
+    ],
+    "examples": [
+      "Synthetic option A costs 20,000 now and 2,000 in year 1. At d=0.10 its present value is 21,818.18, reported about 21,818. Option B costs 21,000 now with explicitly supplied zero later costs: B is lower on that scenario. Missing later costs prevents this conclusion. At d=0, sum the cash flows directly.",
+      "Навчально: варіант A — 20 000 зараз і 2 000 у році 1. За d=0.10 поточна вартість 21 818.18, приблизно 21 818. Варіант B — 21 000 зараз із явно заданими нульовими наступними витратами: за цим сценарієм B дешевший. Невідомі наступні витрати не дозволяють такого висновку. За d=0 складіть потоки.",
+      "Учебно: вариант A — 20 000 сейчас и 2 000 в году 1. При d=0.10 приведённая стоимость 21 818.18, примерно 21 818. Вариант B — 21 000 сейчас с явно заданными нулевыми последующими затратами: по этому сценарию B дешевле. Неизвестные последующие затраты не позволяют такой вывод. При d=0 сложите потоки."
+    ],
+    "outputs": [
+      "Comparable scope, known subtotal, unpriced lines, assumptions, scenario LCC, sensitivity and excluded risks. No guaranteed service life or predicted damage probability.",
+      "Спільний обсяг, відомий підсумок, непрораховані позиції, припущення, сценарний LCC, чутливість і виключені ризики. Без гарантованого строку служби чи прогнозної ймовірності шкоди.",
+      "Общий объём, известный итог, непросчитанные позиции, допущения, сценарный LCC, чувствительность и исключённые риски. Без гарантированного срока службы или прогнозной вероятности ущерба."
+    ],
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ],
+    "related": [
+      "repair-range",
+      "quote-check",
+      "contractor-comparison"
+    ]
+  },
+  {
+    "id": "contractor-comparison",
+    "kind": "method",
+    "cluster": "customer-protection",
+    "titles": [
+      "Compare contractor proposals on an equal scope",
+      "Порівняння підрядників за спільним обсягом",
+      "Сравнение подрядчиков по общему объёму"
+    ],
+    "purpose": [
+      "Expose scope and evidence differences before choosing the lowest comparable offer.",
+      "Покажіть різницю обсягів і доказів перед вибором порівнюваної пропозиції.",
+      "Покажите разницу объёмов и доказательств до выбора сопоставимого предложения."
+    ],
+    "inputs": [
+      "At least two dated proposals with measured area, system specification, product documents, layer count, preparation/removal, details, access, disposal, tax and warranty terms. Missing items remain unpriced or unverified.",
+      "Щонайменше дві датовані пропозиції з площею, системою, документами матеріалів, шарами, підготовкою/демонтажем, вузлами, доступом, утилізацією, податками й гарантією. Відсутнє залишається непрорахованим чи неперевіреним.",
+      "Не менее двух датированных предложений с площадью, системой, документами материалов, слоями, подготовкой/демонтажем, узлами, доступом, утилизацией, налогами и гарантией. Отсутствующее остаётся непросчитанным или непроверенным."
+    ],
+    "steps": [
+      [
+        "Check each quote's arithmetic and identify exclusions. Build one scope row per work item and one column per offer.",
+        "Match declared product, reinforcement, designated layer, thickness and performance to the actual data sheet and proposed assembly. A generic material name or warranty duration alone cannot establish equivalence.",
+        "For missing work request a priced clarification. Compare complete equal-scope totals; retain unknown totals when additions are unpriced. Avoid an invented weighted score.",
+        "Choose on supported trade-offs and the client's priorities. Another contractor or a smaller repair may be the preferable option. Flag conditions requiring specialist verification before award."
+      ],
+      [
+        "Перевірте арифметику й виключення. Створіть рядок для кожної роботи та стовпець для пропозиції.",
+        "Зіставте виріб, армування, призначення шару, товщину й властивості з технічним листом та системою. Загальна назва чи довжина гарантії не підтверджує еквівалентності.",
+        "Для відсутніх робіт запросіть ціну. Порівнюйте повні суми спільного обсягу; невідомі додавання залишають суму невідомою. Не вигадуйте ваговий рейтинг.",
+        "Вибір спирається на підтверджені відмінності й пріоритети клієнта. Інший підрядник чи менший ремонт можуть бути кращими. Перед договором позначте потрібну перевірку фахівця."
+      ],
+      [
+        "Проверьте арифметику и исключения. Создайте строку для каждой работы и столбец для предложения.",
+        "Сопоставьте состав, армирование, назначение слоя, толщину и свойства с техническим листом и системой. Общее название или длина гарантии не подтверждают эквивалентность.",
+        "Для отсутствующих работ запросите цену. Сравнивайте полные суммы общего объёма; неизвестные добавления оставляют сумму неизвестной. Не придумывайте взвешенный рейтинг.",
+        "Выбор основан на подтверждённых отличиях и приоритетах клиента. Другой подрядчик или меньший ремонт могут быть лучше. Перед договором отметьте нужную проверку специалиста."
+      ]
+    ],
+    "examples": [
+      "A is 24,000 including delivery. B is 22,000 plus confirmed 3,000 delivery: B totals 25,000 for the same scope. If B's disposal remains unpriced, the final comparison stays open. Different layer systems need a technical equivalence check first.",
+      "A — 24 000 з доставкою. B — 22 000 і підтверджена доставка 3 000: B становить 25 000 за однакового обсягу. Якщо утилізація B не оцінена, порівняння лишається відкритим. Різні системи шарів потребують технічної перевірки.",
+      "A — 24 000 с доставкой. B — 22 000 и подтверждённая доставка 3 000: B составляет 25 000 при одинаковом объёме. Если утилизация B не оценена, сравнение остаётся открытым. Разные системы слоёв требуют технической проверки."
+    ],
+    "outputs": [
+      "Scope matrix, verified comparable totals, document gaps, conditions and client-facing trade-offs. Escalate legal disputes or system suitability to the appropriate specialist.",
+      "Матриця обсягу, перевірені порівнювані суми, відсутні документи, умови й компроміси для клієнта. Правові спори й придатність системи потребують відповідного фахівця.",
+      "Матрица объёма, проверенные сопоставимые суммы, отсутствующие документы, условия и компромиссы для клиента. Правовые споры и пригодность системы требуют соответствующего специалиста."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "related": [
+      "quote-check",
+      "repair-strategy",
+      "warranty-review"
+    ]
+  },
+  {
+    "id": "scope-and-defect-record",
+    "kind": "method",
+    "cluster": "customer-protection",
+    "titles": [
+      "Prepare a defect record and work brief",
+      "Дефектний запис і технічне завдання",
+      "Дефектная запись и техническое задание"
+    ],
+    "purpose": [
+      "Separate observed defects, confirmed survey findings and proposed works in a customer-owned record.",
+      "Відокремте спостережені дефекти, підтвердження огляду та запропоновані роботи в записі замовника.",
+      "Разделите наблюдаемые дефекты, подтверждения осмотра и предлагаемые работы в записи заказчика."
+    ],
+    "inputs": [
+      "De-identified building and zone IDs, dates, photos, measured dimensions, observer, survey evidence, chosen performance requirements, access and occupation constraints. Unknown cause and missing dimensions are allowed.",
+      "Знеособлені ID будівлі й зон, дати, фото, розміри, спостерігач, докази огляду, потрібні властивості, доступ і умови користування. Невідома причина та відсутні розміри допустимі.",
+      "Обезличенные ID здания и зон, даты, фото, размеры, наблюдатель, доказательства осмотра, требуемые свойства, доступ и условия использования. Неизвестная причина и отсутствующие размеры допустимы."
+    ],
+    "steps": [
+      [
+        "Assign a stable defect ID and zone. Record symptom, measured extent, evidence and unresolved cause separately.",
+        "For the work brief state repair boundary, performance target, system specification to be approved, removal/base/detail scope, material documents, inspection hold points and acceptance evidence.",
+        "Separate confirmed quantities from provisional allowances. Require change authorisation and updated pricing when opening reveals new work.",
+        "For associations define the representative's authority and shared-property scope. For business premises record downtime, equipment protection and safe coordination."
+      ],
+      [
+        "Призначте ID дефекту й зону. Окремо запишіть прояв, розмір, докази та невідому причину.",
+        "У завданні вкажіть межу ремонту, цільові властивості, систему для погодження, демонтаж/основу/вузли, документи матеріалів, зупинки для огляду й докази приймання.",
+        "Відділіть підтверджені обсяги від попередніх резервів. Нові роботи після розкриття потребують погодження змін і ціни.",
+        "Для ОСББ визначте повноваження представника й спільне майно. Для бізнесу — простої, захист обладнання й безпечну координацію."
+      ],
+      [
+        "Назначьте ID дефекта и зону. Отдельно запишите проявление, размер, доказательства и неизвестную причину.",
+        "В задании укажите границу ремонта, целевые свойства, систему для согласования, демонтаж/основу/узлы, документы материалов, остановки для осмотра и доказательства приёмки.",
+        "Отделите подтверждённые объёмы от предварительных резервов. Новые работы после вскрытия требуют согласования изменений и цены.",
+        "Для ОСМД определите полномочия представителя и общее имущество. Для бизнеса — простои, защиту оборудования и безопасную координацию."
+      ]
+    ],
+    "examples": [
+      "D-01: damp ceiling after rain, roof entry point unknown. This supports an investigation item, not an invented 2 m² roof repair. A measured failed 4 m seam can become a defined line after competent confirmation.",
+      "D-01: мокра стеля після дощу, вхід води невідомий. Це позиція перевірки, а не вигаданий ремонт 2 м² даху. Виміряний дефект шва 4 м стає роботою після підтвердження фахівцем.",
+      "D-01: мокрый потолок после дождя, вход воды неизвестен. Это позиция проверки, а не выдуманный ремонт 2 м² крыши. Измеренный дефект шва 4 м становится работой после подтверждения специалистом."
+    ],
+    "outputs": [
+      "Defect table and work brief with evidence, quantities, unknowns, approvals and acceptance criteria. A customer draft is not a signed engineering inspection or a legal finding.",
+      "Таблиця дефектів і завдання з доказами, обсягами, невідомим, погодженнями й критеріями приймання. Чернетка замовника не є підписаним інженерним оглядом чи правовим висновком.",
+      "Таблица дефектов и задание с доказательствами, объёмами, неизвестным, согласованиями и критериями приёмки. Черновик заказчика не является подписанным инженерным осмотром или правовым заключением."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ],
+    "related": [
+      "diagnostic-review",
+      "acceptance-review",
+      "roofer-enquiry"
+    ]
+  },
+  {
+    "id": "warranty-review",
+    "kind": "method",
+    "cluster": "customer-protection",
+    "titles": [
+      "Review the practical scope of a roof warranty",
+      "Практична перевірка гарантії на покрівлю",
+      "Практическая проверка гарантии на кровлю"
+    ],
+    "purpose": [
+      "Identify who promises what, for which work, and how the owner documents a claim.",
+      "Визначте, хто й що обіцяє, для яких робіт і як документувати звернення.",
+      "Определите, кто и что обещает, для каких работ и как документировать обращение."
+    ],
+    "inputs": [
+      "Actual contract text, covered area, issuer, commencement event, duration, exclusions, maintenance obligations, notification process and material/workmanship distinction. Missing text is unknown; no legal default is inferred.",
+      "Текст договору, охоплена площа, гарант, подія початку, строк, виключення, обслуговування, порядок повідомлення й розмежування матеріалу та роботи. Відсутнє невідоме; правовий строк за замовчуванням не визначається.",
+      "Текст договора, охваченная площадь, гарант, событие начала, срок, исключения, обслуживание, порядок уведомления и разделение материала и работы. Отсутствующее неизвестно; правовой срок по умолчанию не определяется."
+    ],
+    "steps": [
+      [
+        "Extract each term with its contract section. Separate manufacturer's product cover from installer workmanship cover.",
+        "Match the covered zone and commencement evidence to the accepted works. Flag ambiguous exclusions, unavailable claim contacts and owner obligations.",
+        "Prepare questions before signing and a record checklist for a later claim: notice, dated photographs, inspection records and correspondence.",
+        "For disputed legal meaning or statutory rights seek qualified legal advice in the applicable jurisdiction. A longer stated term alone does not establish better coverage."
+      ],
+      [
+        "Випишіть умови з розділами договору. Відокремте гарантію виробника на виріб від гарантії монтажника.",
+        "Зіставте охоплену зону й початок строку з прийнятими роботами. Позначте неоднозначні виключення, відсутні контакти й обов’язки власника.",
+        "Підготуйте питання до підписання та перелік доказів звернення: повідомлення, датовані фото, огляди й листування.",
+        "Спірне правове значення та законні права потребують юриста відповідної юрисдикції. Довший заявлений строк сам по собі не встановлює кращого покриття."
+      ],
+      [
+        "Выпишите условия с разделами договора. Разделите гарантию производителя на изделие и гарантию монтажника.",
+        "Сопоставьте охваченную зону и начало срока с принятыми работами. Отметьте неоднозначные исключения, отсутствующие контакты и обязанности владельца.",
+        "Подготовьте вопросы до подписания и перечень доказательств обращения: уведомление, датированные фото, осмотры и переписка.",
+        "Спорное правовое значение и законные права требуют юриста соответствующей юрисдикции. Более долгий заявленный срок сам по себе не устанавливает лучшее покрытие."
+      ]
+    ],
+    "examples": [
+      "A ten-year clause covering only the renewed zone leaves untouched areas outside that stated promise. An advert without commencement and exclusions cannot establish complete terms. Preserve the actual clause before comparing offers.",
+      "Умова на десять років лише для відновленої зони залишає неремонтоване поза цією обіцянкою. Реклама без початку й виключень не визначає повні умови. Збережіть фактичний пункт до порівняння.",
+      "Условие на десять лет только для восстановленной зоны оставляет неремонтированное вне этого обещания. Реклама без начала и исключений не определяет полные условия. Сохраните фактический пункт до сравнения."
+    ],
+    "outputs": [
+      "Clause/effect/unknown/question matrix and claim record checklist. No invented guarantee, legal interpretation or claim outcome.",
+      "Матриця пункт/наслідок/невідоме/питання та докази звернення. Без вигаданої гарантії, правового тлумачення чи результату спору.",
+      "Матрица пункт/следствие/неизвестное/вопрос и доказательства обращения. Без выдуманной гарантии, правового толкования или результата спора."
+    ],
+    "sources": [
+      "case-shop"
+    ],
+    "related": [
+      "contractor-comparison",
+      "acceptance-review",
+      "maintenance-plan"
+    ]
+  },
+  {
+    "id": "acceptance-review",
+    "kind": "method",
+    "cluster": "customer-protection",
+    "titles": [
+      "Check hidden works and prepare roof acceptance",
+      "Приховані роботи та приймання покрівлі",
+      "Скрытые работы и приёмка кровли"
+    ],
+    "purpose": [
+      "Collect evidence before work is concealed and assess completion against the agreed specification.",
+      "Зберіть докази до приховування робіт і оцініть завершення за погодженою специфікацією.",
+      "Соберите доказательства до скрытия работ и оцените завершение по согласованной спецификации."
+    ],
+    "inputs": [
+      "Approved scope and drawings, actual material and batch records, base and moisture checks, agreed inspection hold points, dated zone photos, detail records, test plan and signed changes. Missing concealed-work evidence remains unresolved.",
+      "Погоджені обсяг і креслення, матеріали й партії, перевірки основи та вологості, зупинки для огляду, датовані фото зон, вузли, план випробувань і підписані зміни. Відсутні докази прихованого лишаються невизначеними.",
+      "Согласованные объём и чертежи, материалы и партии, проверки основания и влажности, остановки для осмотра, датированные фото зон, узлы, план испытаний и подписанные изменения. Отсутствующие доказательства скрытого остаются неопределёнными."
+    ],
+    "steps": [
+      [
+        "Agree hold points before substrate, reinforcement, insulation or membrane layers become inaccessible. Record who checked which zone against which specification.",
+        "At completion reconcile installed scope, seams, terminations, drainage interfaces, penetrations and approved changes. Verify labels and product documents against the specification.",
+        "Classify each item as evidenced, nonconforming or unresolved. Request proportionate specialist verification where evidence is missing. Photos alone cannot certify hidden adhesion or moisture.",
+        "Record outstanding defects, corrective action, responsible person and due date. Handover includes as-built records, warranty terms and maintenance instructions. Any water test needs an authorised engineered plan; do not block outlets or flood a roof as an owner test."
+      ],
+      [
+        "Узгодьте зупинки до приховування основи, підсилення, утеплення чи шарів. Запишіть, хто перевірив яку зону за якою специфікацією.",
+        "При завершенні звірте обсяг, шви, завершення, водовідвід, проходи й погоджені зміни. Перевірте етикетки й документи матеріалів.",
+        "Кожний пункт має стан підтверджено, невідповідність або невідомо. За відсутніх доказів потрібна пропорційна перевірка фахівця. Фото не підтверджує приховане зчеплення чи вологість.",
+        "Запишіть дефекти, виправлення, відповідального й дату. Передайте фактичні креслення, гарантію й обслуговування. Водне випробування потребує погодженого інженерного плану; власнику не слід перекривати стоки чи заливати дах."
+      ],
+      [
+        "Согласуйте остановки до скрытия основания, усиления, утепления или слоёв. Запишите, кто проверил какую зону по какой спецификации.",
+        "При завершении сверьте объём, швы, завершения, водоотвод, проходы и согласованные изменения. Проверьте этикетки и документы материалов.",
+        "Каждый пункт имеет состояние подтверждено, несоответствие или неизвестно. При отсутствующих доказательствах нужна пропорциональная проверка специалиста. Фото не подтверждает скрытое сцепление или влажность.",
+        "Запишите дефекты, исправления, ответственного и дату. Передайте фактические чертежи, гарантию и обслуживание. Водное испытание требует согласованного инженерного плана; владельцу не следует перекрывать стоки или заливать крышу."
+      ]
+    ],
+    "examples": [
+      "No photo before covering insulation leaves that inspection point unresolved. A final dry-looking surface does not prove hidden layers dry. Missing evidence calls for agreed verification, not an automatic pass or automatic demolition.",
+      "Відсутність запису перед закриттям утеплення залишає пункт невідомим. Суха на вигляд поверхня не доводить сухість шарів. Відсутній доказ потребує погодженої перевірки, а не автоматичного приймання чи демонтажу.",
+      "Отсутствие записи до закрытия утепления оставляет пункт неизвестным. Сухая на вид поверхность не доказывает сухость слоёв. Отсутствующий факт требует согласованной проверки, а не автоматической приёмки или демонтажа."
+    ],
+    "outputs": [
+      "Evidence and defect register, unresolved hold points, corrective plan and handover checklist. A chat review cannot issue a signed compliance certificate.",
+      "Реєстр доказів і дефектів, невирішені огляди, план виправлення та передача. Чат не видає підписаного сертифіката відповідності.",
+      "Реестр доказательств и дефектов, нерешённые осмотры, план исправления и передача. Чат не выдаёт подписанного сертификата соответствия."
+    ],
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ],
+    "related": [
+      "scope-and-defect-record",
+      "warranty-review",
+      "maintenance-plan"
+    ]
+  },
+  {
+    "id": "maintenance-plan",
+    "kind": "method",
+    "cluster": "operation",
+    "titles": [
+      "Plan inspections, storm checks and warranty records",
+      "Огляди, перевірки після негоди й гарантійні записи",
+      "Осмотры, проверки после непогоды и гарантийные записи"
+    ],
+    "purpose": [
+      "Create a practical inspection calendar using the installed system and contract requirements.",
+      "Створіть календар оглядів за вимогами встановленої системи й договору.",
+      "Создайте календарь осмотров по требованиям установленной системы и договора."
+    ],
+    "inputs": [
+      "Installed system, handover date, manufacturer's maintenance instructions, warranty obligations, site hazards, drainage and equipment zones, last inspection and observed changes. Missing intervals need confirmation.",
+      "Система, дата передачі, інструкція обслуговування, гарантійні обов’язки, небезпеки, водовідвід і обладнання, останній огляд і зміни. Відсутню періодичність потрібно підтвердити.",
+      "Система, дата передачи, инструкция обслуживания, гарантийные обязанности, опасности, водоотвод и оборудование, последний осмотр и изменения. Отсутствующую периодичность нужно подтвердить."
+    ],
+    "steps": [
+      [
+        "Schedule inspections at the documented interval and add a review after severe weather, new leaks or other trades' roof work. Treat an unknown interval as a question, not a fabricated contractual requirement.",
+        "Owners record indoor symptoms from safe locations. Competent protected inspection checks drains, debris, seams, details, plant interfaces and newly damaged areas under the system instructions.",
+        "Use stable defect IDs, dated photos, zone and measured extent. Compare with previous records and track response, corrective work and recurrence.",
+        "Record warranty notification dates, receipt and agreed actions. Avoid unapproved changes that may affect the stated warranty; seek clarification before physical intervention."
+      ],
+      [
+        "Заплануйте огляди за документованим інтервалом і після сильної негоди, нових протікань чи робіт інших підрядників. Невідомий інтервал є питанням, а не вигаданою умовою договору.",
+        "Власник записує внутрішні прояви з безпечних місць. Захищений огляд фахівця перевіряє стоки, сміття, шви, вузли, обладнання й нові пошкодження за інструкцією системи.",
+        "Використовуйте ID дефектів, датовані фото, зони й розміри. Порівнюйте записи, відстежуйте реакцію, виправлення й повторення.",
+        "Фіксуйте дати гарантійного звернення, отримання й погоджених дій. Зміни, що можуть вплинути на гарантію, уточнюйте до фізичного втручання."
+      ],
+      [
+        "Запланируйте осмотры по документированному интервалу и после сильной непогоды, новых протечек или работ других подрядчиков. Неизвестный интервал является вопросом, а не выдуманным условием договора.",
+        "Владелец записывает внутренние проявления из безопасных мест. Защищённый осмотр специалиста проверяет стоки, мусор, швы, узлы, оборудование и новые повреждения по инструкции системы.",
+        "Используйте ID дефектов, датированные фото, зоны и размеры. Сравнивайте записи, отслеживайте реакцию, исправления и повторение.",
+        "Фиксируйте даты гарантийного обращения, получения и согласованных действий. Изменения, способные повлиять на гарантию, уточняйте до физического вмешательства."
+      ]
+    ],
+    "examples": [
+      "A supplied six-month interval sets the next inspection six months after the last completed one. A severe storm triggers an additional review. An unknown interval leaves the recurring calendar provisional while safe observation and hazard reporting continue.",
+      "Заданий інтервал шість місяців визначає наступний огляд через шість місяців від виконаного. Сильна негода додає перевірку. Невідомий інтервал залишає календар попереднім, а безпечне спостереження й повідомлення про небезпеку тривають.",
+      "Заданный интервал шесть месяцев определяет следующий осмотр через шесть месяцев от выполненного. Сильная непогода добавляет проверку. Неизвестный интервал оставляет календарь предварительным, а безопасное наблюдение и сообщение об опасности продолжаются."
+    ],
+    "outputs": [
+      "Calendar with confirmed/provisional dates, task owner, evidence record, escalation and warranty deadlines. Unsafe access or new danger returns to urgency triage.",
+      "Календар підтверджених/попередніх дат, відповідальний, докази, ескалація й гарантійні строки. Небезпечний доступ чи нова небезпека повертають до терміновості.",
+      "Календарь подтверждённых/предварительных дат, ответственный, доказательства, эскалация и гарантийные сроки. Опасный доступ или новая опасность возвращают к срочности."
+    ],
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ],
+    "related": [
+      "urgency-triage",
+      "warranty-review",
+      "scope-and-defect-record"
+    ]
+  }
+]

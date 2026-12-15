@@ -23,10 +23,16 @@
 
 ## Запис документа
 
-ID roof-area · uk · v0.4 · 2026-12-15
+ID roof-area · uk · v0.5 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/roof-area.md) · [UK](../uk/roof-area.md) · [RU](../ru/roof-area.md)
 
 [Measurement inputs and provenance](../../DATA_DICTIONARY.md)
+
+## Типи даних і безпечне використання
+
+Розміри й ставки є скінченними числами в зазначених одиницях; кількості є цілими. Невідоме залишається невідомим і відрізняється від нуля. Перед розрахунком вкажіть підставу заміру чи ціни.
+
+Припиніть фізичну самодіагностику за небезпечного чи непідтвердженого доступу, крихких поверхонь, електронебезпеки, деформацій або вогневих робіт. Потрібен фахівець. Розрахунок у чаті не дозволяє вихід на дах чи розкриття. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

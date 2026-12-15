@@ -1,7 +1,7 @@
 # Prepare a message to a roofer
 
 **Editorial draft · Technical review pending**
-ID `roofer-enquiry` · Version 0.1 · Prepared for Krop Roof · Revised 2026-12-15
+ID `roofer-enquiry` · Version 0.2 · Prepared for Krop Roof · Revised 2026-12-15
 
 ## Task and applicability
 
@@ -37,10 +37,16 @@ Return the ready-to-send text and a short list of unresolved questions. [Observa
 
 ## Document record
 
-ID roofer-enquiry · en · v0.1 · 2026-12-15
+ID roofer-enquiry · en · v0.2 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/roofer-enquiry.md) · [UK](../uk/roofer-enquiry.md) · [RU](../ru/roofer-enquiry.md)
 
 [leak-observations](https://krop-roof.com/blog/yak-znaity-mistse-protikannia-ploskoi-pokrivli)
+
+## Input types and safe use
+
+Measurements and rates are finite numbers in the stated units; counts are integers. Unknown means unknown and remains separate from zero. State the measurement or quote basis before calculating.
+
+Stop owner-led physical diagnosis for unsafe or unconfirmed roof access, fragile surfaces, electrical exposure, structural movement or hot work. Arrange competent assessment. A chat calculation does not authorise roof entry or invasive testing. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

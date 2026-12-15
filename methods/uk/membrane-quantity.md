@@ -23,10 +23,16 @@
 
 ## Запис документа
 
-ID membrane-quantity · uk · v0.2 · 2026-12-15
+ID membrane-quantity · uk · v0.3 · 2026-12-15
 
 Draft; technical approval pending. Krop Roof reported practice; AI-assisted editorial preparation.
 
 [EN](../en/membrane-quantity.md) · [UK](../uk/membrane-quantity.md) · [RU](../ru/membrane-quantity.md)
 
 [membrane-laps](https://sweetondale.ua/wp-content/uploads/2026/04/12345zb.pdf)
+
+## Типи даних і безпечне використання
+
+Розміри й ставки є скінченними числами в зазначених одиницях; кількості є цілими. Невідоме залишається невідомим і відрізняється від нуля. Перед розрахунком вкажіть підставу заміру чи ціни.
+
+Припиніть фізичну самодіагностику за небезпечного чи непідтвердженого доступу, крихких поверхонь, електронебезпеки, деформацій або вогневих робіт. Потрібен фахівець. Розрахунок у чаті не дозволяє вихід на дах чи розкриття. [HSE](https://www.hse.gov.uk/construction/safetytopics/roofwork.htm)

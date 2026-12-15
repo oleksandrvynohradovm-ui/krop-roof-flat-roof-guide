@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "leak-checklist",
+    "version": "0.3",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "What should I record after a leak?",
+      "uk": "Що записати після появи протікання?",
+      "ru": "Что записать после появления протечки?"
+    },
+    "inputFields": {
+      "location": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discovery_time": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "observation": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "rain_relation": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/leak-checklist.md",
+      "uk": "methods/uk/leak-checklist.md",
+      "ru": "methods/ru/leak-checklist.md"
+    },
+    "sources": [
+      "leak-observations",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "mastic-quantity",
+    "version": "0.3",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Estimate roofing mastic quantity",
+      "uk": "Як розрахувати витрату покрівельної мастики?",
+      "ru": "Как рассчитать расход кровельной мастики?"
+    },
+    "inputFields": {
+      "treatment_area": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m2"
+      },
+      "product": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "source_edition": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "rate": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "specified-unit"
+      },
+      "basis": {
+        "enum": [
+          "per-coat",
+          "complete",
+          null
+        ]
+      },
+      "coats": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "pack_size": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "same-as-rate-unit"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/mastic-quantity.md",
+      "uk": "methods/uk/mastic-quantity.md",
+      "ru": "methods/ru/mastic-quantity.md"
+    },
+    "sources": [
+      "mastic-compatibility",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "membrane-quantity",
+    "version": "0.3",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Estimate euroruberoid usage in square metres",
+      "uk": "Скільки євроруберойду потрібно на покрівлю?",
+      "ru": "Сколько еврорубероида нужно на кровлю?"
+    },
+    "inputFields": {
+      "field": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m2"
+      },
+      "layout": {
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "layers": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "side_lap": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m"
+      },
+      "end_lap": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/membrane-quantity.md",
+      "uk": "methods/uk/membrane-quantity.md",
+      "ru": "methods/ru/membrane-quantity.md"
+    },
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "quote-check",
+    "version": "0.2",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Check a flat roof estimate",
+      "uk": "Як перевірити кошторис ремонту даху?",
+      "ru": "Как проверить смету ремонта крыши?"
+    },
+    "inputFields": {
+      "quote_date": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "currency": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "lines": {
+        "type": "array"
+      },
+      "tax_basis": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discount_order": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "inclusions": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/quote-check.md",
+      "uk": "methods/uk/quote-check.md",
+      "ru": "methods/ru/quote-check.md"
+    },
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "repair-range",
+    "version": "0.8",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "What repair cost range follows from my quote?",
+      "uk": "Як оцінити вартість ремонту покрівлі?",
+      "ru": "Как оценить стоимость ремонта кровли?"
+    },
+    "inputFields": {
+      "scenario": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "quantity": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "quoted-unit"
+      },
+      "unit": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "low_rate": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "UAH/unit"
+      },
+      "high_rate": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "UAH/unit"
+      },
+      "quote_date": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "valid_until": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "inclusions": {
+        "type": "array",
+        "items": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/repair-range.md",
+      "uk": "methods/uk/repair-range.md",
+      "ru": "methods/ru/repair-range.md"
+    },
+    "sources": [
+      "local-prices",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roof-area",
+    "version": "0.5",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "What area does my roof cover in plan?",
+      "uk": "Як розрахувати площу плоскої покрівлі?",
+      "ru": "Как рассчитать площадь плоской кровли?"
+    },
+    "inputFields": {
+      "length": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m"
+      },
+      "width": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m"
+      },
+      "opening": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m2"
+      },
+      "measurement_basis": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/roof-area.md",
+      "uk": "methods/uk/roof-area.md",
+      "ru": "methods/ru/roof-area.md"
+    },
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "roofer-enquiry",
+    "version": "0.2",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Prepare a message to a roofer",
+      "uk": "Як підготувати звернення до покрівельника?",
+      "ru": "Как подготовить обращение к кровельщику?"
+    },
+    "inputFields": {
+      "building_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "approximate_location": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "problem": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "observations": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/roofer-enquiry.md",
+      "uk": "methods/uk/roofer-enquiry.md",
+      "ru": "methods/ru/roofer-enquiry.md"
+    },
+    "sources": [
+      "leak-observations",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "work-quantities",
+    "version": "0.7",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "How much surface belongs to each work item?",
+      "uk": "Як відокремити площу покриття від примикань?",
+      "ru": "Как отделить площадь покрытия от примыканий?"
+    },
+    "inputFields": {
+      "field": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m2"
+      },
+      "segments": {
+        "type": "array",
+        "items": {
+          "length": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "unit": "m"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "unit": "m"
+          }
+        }
+      },
+      "layers": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/work-quantities.md",
+      "uk": "methods/uk/work-quantities.md",
+      "ru": "methods/ru/work-quantities.md"
+    },
+    "sources": [
+      "membrane-laps",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "urgency-triage",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Choose a safe next action from reported observations before discussing costs.",
+      "uk": "Визначте безпечну наступну дію за спостереженнями до обговорення ціни.",
+      "ru": "Определите безопасное следующее действие по наблюдениям до обсуждения цены."
+    },
+    "inputFields": {
+      "electrical": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "fire": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "structural": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "active_water": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "protected_access": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "decisions/en/urgency-triage.md",
+      "uk": "decisions/uk/urgency-triage.md",
+      "ru": "decisions/ru/urgency-triage.md"
+    },
+    "sources": [
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "diagnostic-review",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Turn leak history and photographs into a bounded investigation plan, including repeat leaks and possible condensation.",
+      "uk": "Перетворіть історію протікань і фото на план перевірки, включно з повторними протіканнями й можливим конденсатом.",
+      "ru": "Превратите историю протечек и фото в план проверки, включая повторные протечки и возможный конденсат."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/diagnostic-review.md",
+      "uk": "methods/uk/diagnostic-review.md",
+      "ru": "methods/ru/diagnostic-review.md"
+    },
+    "sources": [
+      "roof-survey",
+      "roof-safety",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "repair-strategy",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Compare local repair, overlay, partial removal and replacement without deciding from age or a photo alone.",
+      "uk": "Порівняйте локальний ремонт, перекриття, частковий демонтаж і заміну за доказами.",
+      "ru": "Сравните локальный ремонт, перекрытие, частичный демонтаж и замену по доказательствам."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "decisions/en/repair-strategy.md",
+      "uk": "decisions/uk/repair-strategy.md",
+      "ru": "decisions/ru/repair-strategy.md"
+    },
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "roll-cut-plan",
+    "version": "0.2",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Compare feasible cutting plans and count purchased stock, laid membrane, scrap and reusable leftovers.",
+      "uk": "Порівняйте допустимі розкладки та облікуйте закупівлю, укладений матеріал, відходи й залишки.",
+      "ru": "Сравните допустимые раскладки и учтите закупку, уложенный материал, отходы и остатки."
+    },
+    "inputFields": {
+      "stock_width": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m"
+      },
+      "stock_length": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "unit": "m"
+      },
+      "cuts": {
+        "type": "array",
+        "maxItems": 12,
+        "items": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "unit": "m"
+        }
+      },
+      "layout": {
+        "type": [
+          "object",
+          "null"
+        ]
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/roll-cut-plan.md",
+      "uk": "methods/uk/roll-cut-plan.md",
+      "ru": "methods/ru/roll-cut-plan.md"
+    },
+    "sources": [
+      "membrane-laps"
+    ]
+  },
+  {
+    "id": "bill-of-materials",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Combine field, upstands, primer, mastic, trim and removal quantities without mixing work area and purchasing units.",
+      "uk": "Об’єднайте основу, примикання, праймер, мастику, планки й демонтаж без змішування робочих та закупівельних одиниць.",
+      "ru": "Объедините основу, примыкания, праймер, мастику, планки и демонтаж без смешения рабочих и закупочных единиц."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/bill-of-materials.md",
+      "uk": "methods/uk/bill-of-materials.md",
+      "ru": "methods/ru/bill-of-materials.md"
+    },
+    "sources": [
+      "membrane-laps",
+      "mastic-coverage",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "project-economics",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Compare feasible options over a common scope and horizon with explicit uncertainty.",
+      "uk": "Порівняйте допустимі варіанти за спільного обсягу й горизонту з явною невизначеністю.",
+      "ru": "Сравните допустимые варианты при общем объёме и горизонте с явной неопределённостью."
+    },
+    "inputFields": {
+      "currency": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "price_basis": {
+        "enum": [
+          "real",
+          "nominal",
+          null
+        ]
+      },
+      "discount": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "exclusiveMinimum": -1
+      },
+      "cashflows": {
+        "type": "array",
+        "items": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "unit": "currency/year"
+        }
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/project-economics.md",
+      "uk": "methods/uk/project-economics.md",
+      "ru": "methods/ru/project-economics.md"
+    },
+    "sources": [
+      "life-cycle",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "contractor-comparison",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Expose scope and evidence differences before choosing the lowest comparable offer.",
+      "uk": "Покажіть різницю обсягів і доказів перед вибором порівнюваної пропозиції.",
+      "ru": "Покажите разницу объёмов и доказательств до выбора сопоставимого предложения."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/contractor-comparison.md",
+      "uk": "methods/uk/contractor-comparison.md",
+      "ru": "methods/ru/contractor-comparison.md"
+    },
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "scope-and-defect-record",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Separate observed defects, confirmed survey findings and proposed works in a customer-owned record.",
+      "uk": "Відокремте спостережені дефекти, підтвердження огляду та запропоновані роботи в записі замовника.",
+      "ru": "Разделите наблюдаемые дефекты, подтверждения осмотра и предлагаемые работы в записи заказчика."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/scope-and-defect-record.md",
+      "uk": "methods/uk/scope-and-defect-record.md",
+      "ru": "methods/ru/scope-and-defect-record.md"
+    },
+    "sources": [
+      "roof-survey",
+      "ua-roof-code"
+    ]
+  },
+  {
+    "id": "warranty-review",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Identify who promises what, for which work, and how the owner documents a claim.",
+      "uk": "Визначте, хто й що обіцяє, для яких робіт і як документувати звернення.",
+      "ru": "Определите, кто и что обещает, для каких работ и как документировать обращение."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/warranty-review.md",
+      "uk": "methods/uk/warranty-review.md",
+      "ru": "methods/ru/warranty-review.md"
+    },
+    "sources": [
+      "case-shop"
+    ]
+  },
+  {
+    "id": "acceptance-review",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Collect evidence before work is concealed and assess completion against the agreed specification.",
+      "uk": "Зберіть докази до приховування робіт і оцініть завершення за погодженою специфікацією.",
+      "ru": "Соберите доказательства до скрытия работ и оцените завершение по согласованной спецификации."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/acceptance-review.md",
+      "uk": "methods/uk/acceptance-review.md",
+      "ru": "methods/ru/acceptance-review.md"
+    },
+    "sources": [
+      "roof-survey",
+      "ua-roof-code",
+      "roof-safety"
+    ]
+  },
+  {
+    "id": "maintenance-plan",
+    "version": "0.1",
+    "status": "draft",
+    "technicalReviewer": null,
+    "translationReview": "pending",
+    "intents": {
+      "en": "Create a practical inspection calendar using the installed system and contract requirements.",
+      "uk": "Створіть календар оглядів за вимогами встановленої системи й договору.",
+      "ru": "Создайте календарь осмотров по требованиям установленной системы и договора."
+    },
+    "inputFields": {
+      "observations": {
+        "type": "array"
+      },
+      "evidence": {
+        "type": "array"
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unknowns": {
+        "type": "array"
+      }
+    },
+    "validation": "Null denotes unknown. Required values, positive measurement rules, cross-field checks and stopping gates are specified in the linked method. Unknown fields cannot produce confirmed outputs.",
+    "assumptions": "Only explicitly labelled supplied assumptions. No invented measurements, probabilities, validity or approvals.",
+    "outputSchema": "schemas/decision-output.schema.json",
+    "documents": {
+      "en": "methods/en/maintenance-plan.md",
+      "uk": "methods/uk/maintenance-plan.md",
+      "ru": "methods/ru/maintenance-plan.md"
+    },
+    "sources": [
+      "roof-safety",
+      "roof-survey"
+    ]
+  }
+]
