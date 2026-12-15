@@ -10,4 +10,4 @@ questions:
     cases: []
   - id: question-leak-checklist
     method: methods/en/leak-checklist.md
-    cases: []
+    cases: [apartment-building-roof-renewal]
