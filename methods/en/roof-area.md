@@ -1,7 +1,7 @@
 # What area does my roof cover in plan?
 
 **Editorial draft · Technical review pending**
-ID `roof-area` · Version 0.1 · Draft prepared for Krop Roof · Revised 2026-12-15
+ID `roof-area` · Version 0.2 · Draft prepared for Krop Roof · Revised 2026-12-15
 
 ## Task
 
@@ -29,6 +29,10 @@ Deduct measured openings only when excluded from the requested scope. State any 
 ## Worked example and incomplete inputs
 
 10 m × 8 m = 80 m². A width of zero needs correction. With only interior floor area, request roof dimensions.
+
+### Garage estimate before measurement
+
+For a garage described as 24 m² inside, the roofer gave a preliminary estimate of 30–35 m² of covering. That figure already allows for the wall thickness and, where feasible, a strip extending onto the adjoining roof. Adding the strip again would double-count it. The roofer normally measures the roof itself to establish the working area. The example has no recorded roof measurement from which to derive a general conversion factor.
 
 ## Reporting the result
 

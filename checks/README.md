@@ -5,6 +5,7 @@ Give a reader and two independent chat systems a direct worksheet link and the e
 | Worksheet | Input | Expected |
 | --- | --- | --- |
 | Roof area | Exterior plan 10 m × 8 m | 80 m² projected |
+| Garage example | 24 m² inside, roofer estimates 30–35 m² including the adjoining strip | Keep the preliminary range, count the strip once and obtain roof measurements for the working area |
 | Work quantities | Field 80 m², 20 m of upstand at 0.3 m | 80 m² field and 6 m² vertical |
 | Repair range | 80 m² at a hypothetical 100–150 UAH/m² | 8,000–12,000 UAH for the stated item |
 | Leak checklist | Wet patch after rain, no inspection | Record observation and unknown cause |
